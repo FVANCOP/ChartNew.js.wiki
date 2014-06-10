@@ -1,9 +1,42 @@
-<center><nowiki>ChartNew.js</nowiki></center>
-<BR>
-<BR>
-DON’T BLAME ME ! DOCUMENTATION IS AVAILABLE THAT’S THE MOST IMPORTANT… MY ENGLISH IS REALLY NOT SUFFICIENT AND THIS DOCUMENT HAS TO BE REVIEWED BY NATIVE ENGLISH PEOPLE. IF A COUPLE OF USER OF THIS TOOL CORRECT A PART OF THE DOCUMENTION, THIS CAN BE QUICKLY REVIEWED AND THE WHOLE PROJECT WILL BE MORE ATTRACTIVE. 
+[[Previous Page|Home]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|010_Introduction]]<BR>
 
-<div align="right">Vancoppenolle François</div>
-<BR>
-<BR>
-Will be soon available !!!!!
+# ChartNew.js documentation
+
+## Index
+
+[[Introduction|010_Introduction]]<BR>
+[[1. Source location – Contribute to the project|020_source_contribute]]<BR>
+[[2. History – Purpose of the project|030_History]]<BR>
+[[3. Pre-requisites|040_prerequisites]]<BR>
+[[4. Available graph types|050_available_graphs]]<BR>
+[[5. How to produce a simple graph|060_produce_simple_graph]]<BR>
+[[6. Data structure (source : http://www.chartjs.org)|070_Data_structure]]<BR>
+* [[Line|070_010_Line]]
+* [[Bar/StackedBar/HorizontalBar/StackedHorizontalBar|070_020_Bar]]
+* [[Pie/Doughnut/PolarArea|070_030_Pie]]
+* [[Radar|070_040_Radar]]<BR>
+
+[[7. Configure your graph through options|080_options]]<BR>
+[[8. Changing the default value of an option|090_change_options]]<BR>
+[[9. Available options|100_Available_options]]	
+* [[Animation|100_010_Animation]]
+* [[Annotations|100_020_Annotations]]
+* [[Axis|100_030_Axis]]
+* [[CrossText|100_040_CrossText]]
+* [[Format|100_050_Format]]
+* [[General Layout|100_060_General_Layout]]
+* [[Graph Layout|100_070_Graph_Layout]]
+* [[In Graph Data|100_080_In_Graph_Data]]
+* [[Legend|100_090_Legend]]
+* [[Save to Png file|100_100_Save_to_Png]]
+* [[Scale|100_110_Scale]]
+* [[Spacing Layout|100_120_Spacing_Layout]]<BR>
+
+[[10. Templates|110_Templates]]<BR>
+[[11. Templates Values|120_Template_values]]<BR>
+[[12. Color functions|130_color_functions]]<BR>
+[[13. Standard Values for options|140_Standard_Values]]<BR>
+[[14. Missing Values|150_Missing_Values]]<BR>
+
+
+[[Previous Page|Home]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|010_Introduction]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|Home]]<BR>
