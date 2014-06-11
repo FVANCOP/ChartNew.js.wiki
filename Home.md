@@ -2,7 +2,7 @@
 
 # ChartNew.js documentation
 
-## Index
+## table of content
 
 [[Introduction|010_Introduction]]<BR>
 [[1. Source location – Contribute to the project|020_source_contribute]]<BR>
