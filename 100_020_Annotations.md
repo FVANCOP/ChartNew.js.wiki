@@ -1,0 +1,222 @@
+[[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_010_Animation]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
+
+# Annotations
+
+
+If you want that more information are displayed when the mouse is hover a part of the graph, use the options described in this chapter.
+
+REMARK : this option is not working correctly on all devices. On some devices, the graphs are not displayed at all when those options are activated.
+
+If you set the option “annotateDisplay” to true, the annotations will be activated with their default values.
+
+
+## annotateBackgroundColor
+
+Description : background color of the annotations
+
+Graph types : All
+
+Values : any color
+
+Default value : 'rgba(0,0,0,0.8)'
+
+Sample : annotateBackgroundColor : 'rgba(0,0,0,0.8)'
+
+See Also : 
+
+
+##annotateBorder
+
+
+Description : specify the border style of the annotations.
+
+Graph types : All
+
+Values : see http://www.w3schools.com/jsref/prop_style_border.asp
+
+Default value : ‘none’
+
+Sample : annotateBorder: 'thick dotted red'
+
+See Also : 
+
+
+## annotateBorderRadius
+
+
+Description : use this option to round the corner of the annotations
+
+Graph types : All
+
+Values : a pixel value (0px <=> no rounding)
+
+Default value : ‘2px’
+
+Sample : annotateBorderRadius : ‘2px’
+
+See Also : 
+
+
+## annotateClassName
+
+
+Description : through several options, you can define the layout of the annotation; If you prefer, you can define the layout through a CSS description; If you want to proceed so, define the name of the CSS in option annotateClassName.
+
+Graph types : All
+
+Values : a CSS name
+
+Default value : “”
+
+Sample :<BR> 
+&nbsp;&nbsp;&nbsp;&nbsp;`<style type="text/css">`<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`.tooltip { `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`position: absolute;`<BR> 
+&nbsp;&nbsp;&nbsp;&nbsp;`z-index: 999; `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`left: -9999px; `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`word-wrap: break-word;`<BR> 
+&nbsp;&nbsp;&nbsp;&nbsp;`max-width: 350px; `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`padding: 0 0.2em; `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`color: #333; `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`background: #fff; `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`border: 1px solid #aaa;`<BR> 
+&nbsp;&nbsp;&nbsp;&nbsp;`border-radius: 4px 4px 4px 4px;`<BR> 
+&nbsp;&nbsp;&nbsp;&nbsp;`box-shadow: 1px 2px 4px rgba(0,0,0,0.2), 0 0px 10px rgba(0,0,0,0.05) inset; `<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`}`<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`</style>`<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`(…)`<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;`annotateClassName : "tooltip"`<BR>
+
+See Also : 
+
+
+## annotateDisplay
+
+
+Description : set this option to true if you want to activate the annotations.
+
+Graph types : All
+
+Values : true or false
+
+Default value : false
+
+Sample : annotateDisplay : true
+
+See Also : 
+
+
+## annotateFontColor
+
+
+Description : Font color of the annotations.
+
+Graph types : All
+
+Values : any color
+
+Default value : ‘white’
+
+Sample : annotateFontColor : "white"
+
+See Also : 
+
+
+## annotateFontFamily
+
+
+Description : font of the annotations
+
+Graph types : All
+
+Values : any available font (see chapter “Font Family”)
+
+Default value : “’Arial’”
+
+Sample : annotateFontFamily : “’Arial’”
+
+See Also : 
+
+
+## annotateFontSize
+
+
+Description : size of the annotations font
+
+Graph types : All
+
+Values : any positive value
+
+Default value : 4
+
+Sample : annotateFontSize : 4
+
+See Also : 
+
+
+## annotateFontStyle
+
+
+Description : style of the font in the annotations
+
+Graph types : All
+
+Values : any available font style(see chapter “Font Style”)
+
+Default value : “normal”
+
+Sample : annotateFontStyle : “normal”
+
+See Also : 
+
+
+## annotateFunction
+
+
+Description : By default, the annotations appears the the mouse is hover a part of the graph. If you prefer that the annotation appears when another action is performed with the mouse (for instance a right click), specify the function here.
+
+Graph types : All
+
+Values : any mouse action (see chapter “Mouse Actions”)
+
+Default value : “mousemove”
+
+Sample : annotateFunction : “mousemove”
+
+See Also : 
+
+
+## annotateLabel
+
+
+Description : the text displayed in the annotation can be fully specified by the user through a template description that uses available variables. 
+Template usage is described in chapter “Templates”;
+Available variables are described in chapter “Template variables”;
+
+Graph types : All
+
+Values : a template text description (see chapter “Templates”).
+
+Default value : The default value is different for all graph type… Try and adapt if you want 
+
+Sample : annotateLabel : “<%=v3%>
+
+See Also : 
+
+
+## annotatePadding
+
+
+Description : padding of the text in the annotations (<=> space between the border of the annotation and the text in the annotation)
+
+Graph types : All
+
+Values : see http://www.w3schools.com/jsref/prop_style_padding.asp
+
+Default value : ‘3px’
+
+Sample : annotatePadding : ‘3px 10px 20px 30px’
+
+See Also : 
+
+[[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_010_Animation]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_020_Annotations]]<BR>
