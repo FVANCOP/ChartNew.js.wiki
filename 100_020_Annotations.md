@@ -12,63 +12,63 @@ If you set the option “annotateDisplay” to true, the annotations will be act
 
 ## annotateBackgroundColor
 
-Description : background color of the annotations
+__Description__ : background color of the annotations
 
-Graph types : All
+**Graph types** : All
 
-Values : any color
+**Values** : any color
 
-Default value : 'rgba(0,0,0,0.8)'
+**Default value** : 'rgba(0,0,0,0.8)'
 
-Sample : annotateBackgroundColor : 'rgba(0,0,0,0.8)'
+**Sample** : annotateBackgroundColor : 'rgba(0,0,0,0.8)'
 
-See Also : 
+**See also** : 
 
 
 ##annotateBorder
 
 
-Description : specify the border style of the annotations.
+__Description__ : specify the border style of the annotations.
 
-Graph types : All
+**Graph types** : All
 
-Values : see http://www.w3schools.com/jsref/prop_style_border.asp
+**Values** : see http://www.w3schools.com/jsref/prop_style_border.asp
 
-Default value : ‘none’
+**Default value** : ‘none’
 
-Sample : annotateBorder: 'thick dotted red'
+**Sample** : annotateBorder: 'thick dotted red'
 
-See Also : 
+**See also** : 
 
 
 ## annotateBorderRadius
 
 
-Description : use this option to round the corner of the annotations
+__Description__ : use this option to round the corner of the annotations
 
-Graph types : All
+**Graph types** : All
 
-Values : a pixel value (0px <=> no rounding)
+**Values** : a pixel value (0px <=> no rounding)
 
-Default value : ‘2px’
+**Default value** : ‘2px’
 
-Sample : annotateBorderRadius : ‘2px’
+**Sample** : annotateBorderRadius : ‘2px’
 
-See Also : 
+**See also** : 
 
 
 ## annotateClassName
 
 
-Description : through several options, you can define the layout of the annotation; If you prefer, you can define the layout through a CSS description; If you want to proceed so, define the name of the CSS in option annotateClassName.
+__Description__ : through several options, you can define the layout of the annotation; If you prefer, you can define the layout through a CSS description; If you want to proceed so, define the name of the CSS in option annotateClassName.
 
-Graph types : All
+**Graph types** : All
 
-Values : a CSS name
+**Values** : a CSS name
 
-Default value : “”
+**Default value** : “”
 
-Sample :<BR> 
+**Sample** :<BR> 
 &nbsp;&nbsp;&nbsp;&nbsp;`<style type="text/css">`<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;`.tooltip { `<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;`position: absolute;`<BR> 
@@ -87,136 +87,136 @@ Sample :<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;`(…)`<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;`annotateClassName : "tooltip"`<BR>
 
-See Also : 
+**See also** : 
 
 
 ## annotateDisplay
 
 
-Description : set this option to true if you want to activate the annotations.
+__Description__ : set this option to true if you want to activate the annotations.
 
-Graph types : All
+**Graph types** : All
 
-Values : true or false
+**Values** : true or false
 
-Default value : false
+**Default value** : false
 
-Sample : annotateDisplay : true
+**Sample** : annotateDisplay : true
 
-See Also : 
+**See also** : 
 
 
 ## annotateFontColor
 
 
-Description : Font color of the annotations.
+__Description__ : Font color of the annotations.
 
-Graph types : All
+**Graph types** : All
 
-Values : any color
+**Values** : any color
 
-Default value : ‘white’
+**Default value** : ‘white’
 
-Sample : annotateFontColor : "white"
+**Sample** : annotateFontColor : "white"
 
-See Also : 
+**See also** : 
 
 
 ## annotateFontFamily
 
 
-Description : font of the annotations
+__Description__ : font of the annotations
 
-Graph types : All
+**Graph types** : All
 
-Values : any available font (see chapter “Font Family”)
+**Values** : any available font (see chapter “Font Family”)
 
-Default value : “’Arial’”
+**Default value** : “’Arial’”
 
-Sample : annotateFontFamily : “’Arial’”
+**Sample** : annotateFontFamily : “’Arial’”
 
-See Also : 
+**See also** : 
 
 
 ## annotateFontSize
 
 
-Description : size of the annotations font
+__Description__ : size of the annotations font
 
-Graph types : All
+**Graph types** : All
 
-Values : any positive value
+**Values** : any positive value
 
-Default value : 4
+**Default value** : 4
 
-Sample : annotateFontSize : 4
+**Sample** : annotateFontSize : 4
 
-See Also : 
+**See also** : 
 
 
 ## annotateFontStyle
 
 
-Description : style of the font in the annotations
+__Description__ : style of the font in the annotations
 
-Graph types : All
+**Graph types** : All
 
-Values : any available font style(see chapter “Font Style”)
+**Values** : any available font style(see chapter “Font Style”)
 
-Default value : “normal”
+**Default value** : “normal”
 
-Sample : annotateFontStyle : “normal”
+**Sample** : annotateFontStyle : “normal”
 
-See Also : 
+**See also** : 
 
 
 ## annotateFunction
 
 
-Description : By default, the annotations appears the the mouse is hover a part of the graph. If you prefer that the annotation appears when another action is performed with the mouse (for instance a right click), specify the function here.
+__Description__ : By default, the annotations appears the the mouse is hover a part of the graph. If you prefer that the annotation appears when another action is performed with the mouse (for instance a right click), specify the function here.
 
-Graph types : All
+**Graph types** : All
 
-Values : any mouse action (see chapter “Mouse Actions”)
+**Values** : any mouse action (see chapter “Mouse Actions”)
 
-Default value : “mousemove”
+**Default value** : “mousemove”
 
-Sample : annotateFunction : “mousemove”
+**Sample** : annotateFunction : “mousemove”
 
-See Also : 
+**See also** : 
 
 
 ## annotateLabel
 
 
-Description : the text displayed in the annotation can be fully specified by the user through a template description that uses available variables. 
+__Description__ : the text displayed in the annotation can be fully specified by the user through a template description that uses available variables. 
 Template usage is described in chapter “Templates”;
 Available variables are described in chapter “Template variables”;
 
-Graph types : All
+**Graph types** : All
 
-Values : a template text description (see chapter “Templates”).
+**Values** : a template text description (see chapter “Templates”).
 
-Default value : The default value is different for all graph type… Try and adapt if you want 
+**Default value** : The default value is different for all graph type… Try and adapt if you want 
 
-Sample : annotateLabel : “<%=v3%>
+**Sample** : annotateLabel : “<%=v3%>
 
-See Also : 
+**See also** : 
 
 
 ## annotatePadding
 
 
-Description : padding of the text in the annotations (<=> space between the border of the annotation and the text in the annotation)
+__Description__ : padding of the text in the annotations (<=> space between the border of the annotation and the text in the annotation)
 
-Graph types : All
+**Graph types** : All
 
-Values : see http://www.w3schools.com/jsref/prop_style_padding.asp
+**Values** : see http://www.w3schools.com/jsref/prop_style_padding.asp
 
-Default value : ‘3px’
+**Default value** : ‘3px’
 
-Sample : annotatePadding : ‘3px 10px 20px 30px’
+**Sample** : annotatePadding : ‘3px 10px 20px 30px’
 
-See Also : 
+**See also** : 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_010_Animation]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_020_Annotations]]<BR>
