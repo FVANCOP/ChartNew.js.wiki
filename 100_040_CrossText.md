@@ -61,7 +61,7 @@ If the assigned value is “default”, the position will depend on the paramete
 
 **Sample** : crossTextAlign : [“center”,”center”,”left”,”right”,”center”]
 
-**See also** : [crossTextBaseline](#crossTextBaseline)
+**See also** : [crossTextBaseline](#crosstextbaseline)
 
 
 ## crossTextAngle
@@ -94,7 +94,7 @@ If the assigned value is “default”, the position will depend on the paramete
 
 **Sample** : crossTextBaseline : [“middle”,”middle”,”top”,”bottom”,”bottom”]
 
-**See also** : crossTextAlign
+**See also** : [crossTextAlign](#crosstextalign)
 
 
 ## crossTextFontColor
@@ -274,7 +274,7 @@ Try and analyse the following code ; I think that it is a good sample to underst
 
 **Sample** : crossTextFunction : myCrossTextFunction,
 
-**See also** : crossText, crossTextIter, crossTextOverlay.
+**See also** : [crossText](#crosstext), [crossTextIter](#crosstextiter), [crossTextOverlay](#crosstextoverlay).
 
 
 ## crossTextIter
@@ -322,7 +322,7 @@ __Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY
 
 **Sample** : 
 
-**See also** : crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
+**See also** : [crossTextPosY](#crosstextposy), [crossTextRelativePosX](#crosstextrelativeposx), [crossTextRelativePosY](#crosstextrelativeposy)
 
 
 ## crossTextPosY
@@ -338,7 +338,7 @@ __Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY
 
 **Sample** : 
 
-**See also** : crossTextPosX, crossTextRelativePosX, crossTextRelativePosY
+**See also** : [crossTextPosX](#crosstextposx), [crossTextRelativePosX](#crosstextrelativeposx), [crossTextRelativePosY](#crosstextrelativeposy)
 
 
 ## crossTextRelativePosX
@@ -370,7 +370,7 @@ Sample 2 :
       crossTextRelativePosX : [0,-2,4,0,-2,4,0,-2,4],
       crossTextRelativePosY : [0,0,0,-2,-2,-2,4,4,4],
 
-**See also** : crossTextPosX, crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
+**See also** : [crossTextPosX](#crosstextposx),[crossTextPosY](#crosstextposy), [crossTextRelativePosX](#crosstextrelativeposx), [crossTextRelativePosY](#crosstextrelativeposy)
 
 
 ## crossTextRelativePosY
@@ -401,7 +401,7 @@ Sample 2 :
       crossTextRelativePosX : [0,-2,4,0,-2,4,0,-2,4],
       crossTextRelativePosY : [0,0,0,-2,-2,-2,4,4,4],
 
-**See also** : crossTextPosX, crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
+**See also** : [crossTextPosX](#crosstextposx),[crossTextPosY](#crosstextposy), [crossTextRelativePosX](#crosstextrelativeposx), [crossTextRelativePosY](#crosstextrelativeposy)
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_050_Format]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_040_CrossText]]<BR>
