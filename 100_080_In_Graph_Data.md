@@ -25,7 +25,7 @@ For the explanations of the  “In Graph Data” options, we will proceed differ
 
 __Description__ : Per default, “in Graph Data” are not displayed; set option inGraphDataShow to true if you want to display the “in Graph Data”.
 
-Graph type : all graph types
+**Graph types** : All
 
 **Values** : true of false
 
