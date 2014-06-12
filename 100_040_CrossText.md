@@ -61,7 +61,7 @@ If the assigned value is “default”, the position will depend on the paramete
 
 **Sample** : crossTextAlign : [“center”,”center”,”left”,”right”,”center”]
 
-**See also** : crossTextBaseline
+**See also** : [crossTextBaseline](#crossTextBaseline)
 
 
 ## crossTextAngle
