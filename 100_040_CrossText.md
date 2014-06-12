@@ -33,18 +33,18 @@ crossText is really a powerfull set of options…. but really difficult to expla
 ## crossText
 
 
-Description : in the crossText option, specify – in the form of an array - the texts that has to be printed in your graph.
+__Description__ : in the crossText option, specify – in the form of an array - the texts that has to be printed in your graph.
 In some case, it could be that you want to specify a text that is changing during the animation. Example : in the middle of an animated doughnut graph, you want to display a value that increases with the animation. The last value to display (when the animation is terminated) is the first value of the doughnut element. If you want to do this, specify “%” as text value and specify a function in crossTextFunction option. See crossTextFunction for more explanations.
 
-Graph types : All
+**Graph types** : All
 
-Values : an array of text values.
+**Values** : an array of text values.
 
-Default value : [“”]
+**Default value** : [“”]
 
-Sample : crossText : [“first Text”,”second Text”,”Third Text”]
+**Sample** : crossText : [“first Text”,”second Text”,”Third Text”]
 
-See Also : title, subtitle, footNote, xAxisLabel, yAxisLabel
+**See also** : title, subtitle, footNote, xAxisLabel, yAxisLabel
 
 
 ## crossTextAlign
@@ -53,31 +53,31 @@ See Also : title, subtitle, footNote, xAxisLabel, yAxisLabel
 Description: Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the graph. Associated to this position, through option crossTextAlign, you can specify the horizontal alignment of the text.
 If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosX.
 
-Graph types : All
+**Graph types** : All
 
-Values : “left”, “center”, “right” or “default”
+**Values** : “left”, “center”, “right” or “default”
 
-Default value : [“center”]
+**Default value** : [“center”]
 
-Sample : crossTextAlign : [“center”,”center”,”left”,”right”,”center”]
+**Sample** : crossTextAlign : [“center”,”center”,”left”,”right”,”center”]
 
-See Also : crossTextBaseline
+**See also** : crossTextBaseline
 
 
 ## crossTextAngle
 
 
-Description : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the graph. Specify the rotation angle to apply for the text through the crossTextAngle option.
+__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the graph. Specify the rotation angle to apply for the text through the crossTextAngle option.
 
-Graph types : All
+**Graph types** : All
 
-Values : 0->360
+**Values** : 0->360
 
-Default value : [0]
+**Default value** : [0]
 
-Sample : crossTextAngle : [90,180,270,0]
+**Sample** : crossTextAngle : [90,180,270,0]
 
-See Also : 
+**See also** : 
 
 
 ## crossTextBaseline
@@ -86,85 +86,85 @@ See Also :
 Description: Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position for the text on the graph. Associated to this position, through option crossTextBaseline, you can specify the vertical alignment of the text.
 If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosY.
 
-Graph types : All
+**Graph types** : All
 
-Values : “bottom”, “middle”, “top” or “default”
+**Values** : “bottom”, “middle”, “top” or “default”
 
-Default value : [“middle”]
+**Default value** : [“middle”]
 
-Sample : crossTextBaseline : [“middle”,”middle”,”top”,”bottom”,”bottom”]
+**Sample** : crossTextBaseline : [“middle”,”middle”,”top”,”bottom”,”bottom”]
 
-See Also : crossTextAlign
+**See also** : crossTextAlign
 
 
 ## crossTextFontColor
 
 
-Description : specify the font color with the option crossTextFontColor
+__Description__ : specify the font color with the option crossTextFontColor
 
-Graph types : All
+**Graph types** : All
 
-Values : an array of colors
+**Values** : an array of colors
 
-Default value : ["rgba(220,220,220,1)"]
+**Default value** : ["rgba(220,220,220,1)"]
 
-Sample : crossTextFontColor : [“white”,”black”];
+**Sample** : crossTextFontColor : [“white”,”black”];
 
-See Also : 
+**See also** : 
 
 
 ## crossTextFontFamily
 
 
-Description : specify the font of the texts with option crossTextFontFamily.
+__Description__ : specify the font of the texts with option crossTextFontFamily.
 
-Graph types : All
+**Graph types** : All
 
-Values : an array of available font.
+**Values** : an array of available font.
 
-Default value : ["'Arial'"]
+**Default value** : ["'Arial'"]
 
-Sample : crossTextFontFamily : [“’Arial’”]
+**Sample** : crossTextFontFamily : [“’Arial’”]
 
-See Also : 
+**See also** : 
 
 
 ## crossTextFontSize
 
 
-Description : Specify the font size with option crossTextFontSize
+__Description__ : Specify the font size with option crossTextFontSize
 
-Graph types : All
+**Graph types** : All
 
-Values : an array of positive integer.
+**Values** : an array of positive integer.
 
-Default value : [12]
+**Default value** : [12]
 
-Sample : crossTextFontSize : [10,8,20]
+**Sample** : crossTextFontSize : [10,8,20]
 
-See Also : 
+**See also** : 
 
 
 ## crossTextFontStyle
 
 
-Description : specify the font style of the texts with option crossTextFontStyle.
+__Description__ : specify the font style of the texts with option crossTextFontStyle.
 
-Graph types : All
+**Graph types** : All
 
-Values : 
+**Values** : 
 
-Default value : [“normal”]
+**Default value** : [“normal”]
 
-Sample : crossTestFontStyle : [“normal”,”italic”]
+**Sample** : crossTestFontStyle : [“normal”,”italic”]
 
-See Also : 
+**See also** : 
 
 
 ## crossTextFunction
 
 
-Description : crossText can be a variable text defined through a function. For instanstance, you can display the date, the time  or even the data them self.
+__Description__ : crossText can be a variable text defined through a function. For instanstance, you can display the date, the time  or even the data them self.
 In following sample, the date is printed on the top left corner, the time on the bottom right corner and the percentage of the data of the first slice is displayed in the middle of the doughnut.
 
 
@@ -266,15 +266,15 @@ Try and analyse the following code ; I think that it is a good sample to underst
     </html>
 
 
-Graph types : All
+**Graph types** : All
 
-Values : the name of a function written by you.
+**Values** : the name of a function written by you.
 
-Default value : null
+**Default value** : null
 
-Sample : crossTextFunction : myCrossTextFunction,
+**Sample** : crossTextFunction : myCrossTextFunction,
 
-See Also : crossText, crossTextIter, crossTextOverlay.
+**See also** : crossText, crossTextIter, crossTextOverlay.
 
 
 ## crossTextIter
@@ -282,69 +282,69 @@ See Also : crossText, crossTextIter, crossTextOverlay.
 
 Description:  Each crossText can be displayed at each iteration or at a specific iteration of the animation.
 If you specify “all”, the text will be displayed at each iteration; if you specify “first”, the text will be displayed at first iteration; If you specify “last”, the text will be displayed at last iteration; If you specify a number, the text will be displayed at this iteration of the animation.
-Graph types : All
+**Graph types** : All
 
-Values : “all”, “first”, “last” or an integer.
+**Values** : “all”, “first”, “last” or an integer.
 
-Default value : [“all”]
+**Default value** : [“all”]
 
-Sample : crossTextIter : [“first”,”last”,”all”,4, 1]
+**Sample** : crossTextIter : [“first”,”last”,”all”,4, 1]
 
-See Also : crossText
+**See also** : crossText
 
 
 ## crossTextOverlay
 
 
-Description : the text can be written over the graph or under the graph. Specify true if the text is displayed over the graph; false otherwise.
+__Description__ : the text can be written over the graph or under the graph. Specify true if the text is displayed over the graph; false otherwise.
 
-Graph types : All
+**Graph types** : All
 
-Values :true or false
+**Values** :true or false
 
-Default value : [true]
+**Default value** : [true]
 
-Sample : crossTextOverlay : [true,true,true, false]
+**Sample** : crossTextOverlay : [true,true,true, false]
 
-See Also : 
+**See also** : 
 
 
 ## crossTextPosX
 
 
-Description : whith the options crossTextRelativePosX, crossTextRelativePosY you can specify a relative position for the text; The crossTextPosX specifies the horizontal padding position of the text in pixels.
+__Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY you can specify a relative position for the text; The crossTextPosX specifies the horizontal padding position of the text in pixels.
 
-Graph types : All
+**Graph types** : All
 
-Values : 
+**Values** : 
 
-Default value : [0]
+**Default value** : [0]
 
-Sample : 
+**Sample** : 
 
-See Also : crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
+**See also** : crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
 
 
 ## crossTextPosY
 
 
-Description : whith the options crossTextRelativePosX, crossTextRelativePosY you can specify a relative position for the text; The crossTextPoY specifies the vertical padding position of the text in pixels.
+__Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY you can specify a relative position for the text; The crossTextPoY specifies the vertical padding position of the text in pixels.
 
-Graph types : All
+**Graph types** : All
 
-Values : 
+**Values** : 
 
-Default value : [0]
+**Default value** : [0]
 
-Sample : 
+**Sample** : 
 
-See Also : crossTextPosX, crossTextRelativePosX, crossTextRelativePosY
+**See also** : crossTextPosX, crossTextRelativePosX, crossTextRelativePosY
 
 
 ## crossTextRelativePosX
 
 
-Description : with option crossTextRelativePosX, you specifiy the horizontal position of the text in the canvas :<BR> 
+__Description__ : with option crossTextRelativePosX, you specifiy the horizontal position of the text in the canvas :<BR> 
 *&nbsp;&nbsp;&nbsp;&nbsp;0 : on the left of the canvas;<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;1 : on the left of the graph (-> potistion of the Y left Axis)<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;2 : on the center of the graph<BR>
@@ -352,11 +352,11 @@ Description : with option crossTextRelativePosX, you specifiy the horizontal pos
 *&nbsp;&nbsp;&nbsp;&nbsp;3 : on the right of the graph (-> position of the Y right Axis)<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;4 : on the right of the canvas<BR>
 
-Graph types : All
+**Graph types** : All
 
-Values : 0,1,2, -2, 3, 4
+**Values** : 0,1,2, -2, 3, 4
 
-Default value : [2]
+**Default value** : [2]
 
 Sample 1 :<BR> 
 
@@ -370,12 +370,12 @@ Sample 2 :
       crossTextRelativePosX : [0,-2,4,0,-2,4,0,-2,4],
       crossTextRelativePosY : [0,0,0,-2,-2,-2,4,4,4],
 
-See Also : crossTextPosX, crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
+**See also** : crossTextPosX, crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
 
 
 ## crossTextRelativePosY
 
-Description : with option crossTextRelativePosY, you specifiy the vertical position of the text in the canvas : <BR>
+__Description__ : with option crossTextRelativePosY, you specifiy the vertical position of the text in the canvas : <BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;0 : at the top of the canvas;<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;1 : at the top of the graph (-> position of the X top Axis)<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;2 : on the center of the graph<BR>
@@ -383,11 +383,11 @@ Description : with option crossTextRelativePosY, you specifiy the vertical posit
 *&nbsp;&nbsp;&nbsp;&nbsp;3 : at the bottom of the graph (-> position of the X bottom Axis)<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;4 : at the bottom of the canvas<BR>
 
-Graph types : All
+**Graph types** : All
 
-Values : 0, 1, 2, -2, 3, 4
+**Values** : 0, 1, 2, -2, 3, 4
 
-Default value : [2]
+**Default value** : [2]
 
 Sample 1: 
 
@@ -401,7 +401,7 @@ Sample 2 :
       crossTextRelativePosX : [0,-2,4,0,-2,4,0,-2,4],
       crossTextRelativePosY : [0,0,0,-2,-2,-2,4,4,4],
 
-See Also : crossTextPosX, crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
+**See also** : crossTextPosX, crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_050_Format]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_040_CrossText]]<BR>
