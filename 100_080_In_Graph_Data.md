@@ -23,35 +23,35 @@ For the explanations of the  “In Graph Data” options, we will proceed differ
 ### inGraphDataShow
 
 
-Description : Per default, “in Graph Data” are not displayed; set option inGraphDataShow to true if you want to display the “in Graph Data”.
+__Description__ : Per default, “in Graph Data” are not displayed; set option inGraphDataShow to true if you want to display the “in Graph Data”.
 
 Graph type : all graph types
 
-Values : true of false
+**Values** : true of false
 
-Default Value : false
+**Default value** : false
 
-Sample : inGraphDataShow : true
+**Sample** : inGraphDataShow : true
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataTmpl
 
 
-Description : the text displayed in the “in Graph Data” can be fully specified by the user through a template description that uses available variables. 
+__Description__ : the text displayed in the “in Graph Data” can be fully specified by the user through a template description that uses available variables. 
 Template usage is described in chapter “Templates”;
 Available variables are described in chapter “Template variables”;
 
-Graph types : All
+**Graph types** : All
 
-Values : a template text description (see chapter “Templates”).
+**Values** : a template text description (see chapter “Templates”).
 
-Default value : The default value is different for all graph type… Try and adapt if you want 
+**Default value** : The default value is different for all graph type… Try and adapt if you want 
 
-Sample : inGraphDataTmpl : “<%=v3%>
+**Sample** : inGraphDataTmpl : “<%=v3%>
 
-See Also : 
+**See also** : 
 
 Text layout options
 
@@ -59,65 +59,65 @@ Text layout options
 ### inGraphDataFontColor
 
 
-Description : specify the color of the font in the “in Graph Data” with option inGraphDataFontColor
+__Description__ : specify the color of the font in the “in Graph Data” with option inGraphDataFontColor
 
 Graph type : all
 
-Values : any valid color
+**Values** : any valid color
 
-Default Value : “#666”
+**Default value** : “#666”
 
-Sample : inGraphDataFontColor : “black”
+**Sample** : inGraphDataFontColor : “black”
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataFontFamily
 
 
-Description : specify the font for the text in the “in Graph Data” with option inGraphDataFontFamily
+__Description__ : specify the font for the text in the “in Graph Data” with option inGraphDataFontFamily
 
 Graph type : all
 
-Values : any valid font
+**Values** : any valid font
 
-Default Value : "'Arial'"
+**Default value** : "'Arial'"
 
-Sample : 
+**Sample** : 
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataFontSize
 
 
-Description : specify the size of the font for the text in the “In Graph Data” with option inGraphDataFontSize
+__Description__ : specify the size of the font for the text in the “In Graph Data” with option inGraphDataFontSize
 
 Graph type : all
 
-Values : any positive integer
+**Values** : any positive integer
 
-Default Value : 12
+**Default value** : 12
 
-Sample : inGraphDataFontSize : 10
+**Sample** : inGraphDataFontSize : 10
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataFontStyle
 
 
-Description :specify the style of the font for the text in the « in Graph Data » with option inGraphDataFontStyle 
+__Description__ :specify the style of the font for the text in the « in Graph Data » with option inGraphDataFontStyle 
 
 Graph type : all
 
-Values : any vallid font style
+**Values** : any vallid font style
 
-Default Value : “normal”
+**Default value** : “normal”
 
-Sample : inGraphDataFontStyle : “italic”
+**Sample** : inGraphDataFontStyle : “italic”
 
-See also : 
+**See also** : 
 
 
 ## In Graph Data position for “Line” graph
@@ -136,71 +136,71 @@ First of all, through the options inGraphDataPaddingX and inGraphDataPaddingY, y
 ### inGraphDataPaddingX
 
 
-Description : With option inGraphDataPaddingX, you can specify the space in pixel on the X axis between the point on the line and the “In Graph Position”
+__Description__ : With option inGraphDataPaddingX, you can specify the space in pixel on the X axis between the point on the line and the “In Graph Position”
 
-Values : any integer (positive or negative)
+**Values** : any integer (positive or negative)
 
-Default Value : 3
+**Default value** : 3
 
-Sample : inGraphDataPaddingX : 6
+**Sample** : inGraphDataPaddingX : 6
 
-See also : inGraphDataPaddingY
+**See also** : inGraphDataPaddingY
 
 
 ### inGraphDataPaddingY
 
 
-Description : With option inGraphDataPaddingY, you can specify the space in pixel on the Y axis between the point on the line and the “In Graph Position”
+__Description__ : With option inGraphDataPaddingY, you can specify the space in pixel on the Y axis between the point on the line and the “In Graph Position”
 
-Values : any integer (positive or negative)
+**Values** : any integer (positive or negative)
 
-Default Value : -3 (negative values if you want to display the text over the point)
+**Default value** : -3 (negative values if you want to display the text over the point)
 
-Sample : inGraphDataPaddingX : -6
+**Sample** : inGraphDataPaddingX : -6
 
-See also : inGraphDataPaddingX
+**See also** : inGraphDataPaddingX
 
 
 ### inGraphDataRotate
 
 
-Description : the “In graph data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
+__Description__ : the “In graph data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
 
-Values : any real value
+**Values** : any real value
 
-Default Value : 0 ( no rotation)
+**Default value** : 0 ( no rotation)
 
-Sample : inGraphDataRotate : 45
+**Sample** : inGraphDataRotate : 45
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataAlign
 
 
-Description : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph Position”
+__Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph Position”
 
-Values : “left”, “center”, “right”
+**Values** : “left”, “center”, “right”
 
-Default Value : “left”
+**Default value** : “left”
 
-Sample : inGraphDataAlign : “center”
+**Sample** : inGraphDataAlign : “center”
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataVAlign
 
 
-Description : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph Position”
+__Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph Position”
 
-Values : “top”, “middle”, “bottom”
+**Values** : “top”, “middle”, “bottom”
 
-Default Value : “bottom”
+**Default value** : “bottom”
 
-Sample : inGraphDataVAlign : “middle”
+**Sample** : inGraphDataVAlign : “middle”
 
-See also : 
+**See also** : 
 
 
 ## In Graph Data position for “Bar”/”HorizontalBar”/”StackedBar”/”HorizontalStackedBar” graph
@@ -220,120 +220,120 @@ First of all, through the options inGraphDataXposition and inGraphDataYPosition 
 ### inGraphDataXPosition
 
 
-Description : with inGraphDataXPosition, you specify where is the “In Graph Position” horizontally in the bar.
+__Description__ : with inGraphDataXPosition, you specify where is the “In Graph Position” horizontally in the bar.
 
-Values : 1, 2 or 3<BR>
+**Values** : 1, 2 or 3<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : the left border of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : the center of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;3 : the right of the bar
 
-Default Value : <BR>
+**Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;2 for bar and stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for horizontalBar and horizontalStackedBar
 
-Sample : inGraphDataXPosition : 1
+**Sample** : inGraphDataXPosition : 1
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataYPosition
 
 
-Description : with inGraphDataYPosition, you specify where is the “In Graph Position” vertically in the bar.
+__Description__ : with inGraphDataYPosition, you specify where is the “In Graph Position” vertically in the bar.
 
-Values : 1, 2 or 3<BR>
+**Values** : 1, 2 or 3<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : the bottom border of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : the middle of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;3 : the top of the bar
 
-Default Value : <BR>
+**Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for bar and stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;2 for horizontalBar and horizontalStackedBar
 
-Sample : inGraphDataYPosition : 2
+**Sample** : inGraphDataYPosition : 2
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataPaddingX
 
 
-Description : with options inGraphDataXPosition and inGraphDataYPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of pixel on the right or on the left with option inGraphDataPaddingX
-Values : any integer (positive for a shift on the right or negative for a shift on the left)
+__Description__ : with options inGraphDataXPosition and inGraphDataYPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of pixel on the right or on the left with option inGraphDataPaddingX
+**Values** : any integer (positive for a shift on the right or negative for a shift on the left)
 
-Default Value : <BR>
+**Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;0 for bar and stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for horizontalBar 
 * &nbsp;&nbsp;&nbsp;&nbsp;-3 for horizontalStackedBar
 
-Sample : inGraphDataPaddingX : 3
+**Sample** : inGraphDataPaddingX : 3
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataPaddingY
 
 
-Description : with options inGraphDataXPosition and inGraphDataYPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of pixel to the top or to the bottom with option inGraphDataPaddingY
+__Description__ : with options inGraphDataXPosition and inGraphDataYPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of pixel to the top or to the bottom with option inGraphDataPaddingY
 
-Values : any integer (positive for a shift to the bottom or negative for a shift on the top)
+**Values** : any integer (positive for a shift to the bottom or negative for a shift on the top)
 
-Default Value : <BR>
+**Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for bar
 * &nbsp;&nbsp;&nbsp;&nbsp;-3 for stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;0 for horizontalBar and horizontalStackedBar
 
-Sample : inGraphDataPaddingY : -3
+**Sample** : inGraphDataPaddingY : -3
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataRotate
 
 
-Description : the “In graph data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
+__Description__ : the “In graph data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
 
-Values : any real value
+**Values** : any real value
 
-Default Value : 0 (<=> no rotation)
+**Default value** : 0 (<=> no rotation)
 
-Sample : inGraphDataRotate : 45
+**Sample** : inGraphDataRotate : 45
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataAlign
 
 
-Description : with options options inGraphDataXposition and inGraphDataYPosition (and inGraphDataPaddingX and inGraphDataPaddingY), you determine the “In Graph Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph Position”
+__Description__ : with options options inGraphDataXposition and inGraphDataYPosition (and inGraphDataPaddingX and inGraphDataPaddingY), you determine the “In Graph Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph Position”
 
-Values : “left”, “center”, “right”
+**Values** : “left”, “center”, “right”
 
-Default Value : <BR>
+**Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;“center ” for bar and stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;“right” for horizontalSstackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;“left” for horizontalBar
 
-Sample : inGraphDataAlign : “left”
+**Sample** : inGraphDataAlign : “left”
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataVAlign
 
 
-Description : with options options inGraphDataXposition and inGraphDataYPosition (and inGraphDataPaddingX and inGraphDataPaddingY), you determine the “In Graph Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph Position”
+__Description__ : with options options inGraphDataXposition and inGraphDataYPosition (and inGraphDataPaddingX and inGraphDataPaddingY), you determine the “In Graph Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph Position”
 
-Values : “top”, “middle”, “bottom”
+**Values** : “top”, “middle”, “bottom”
 
-Default Value : <BR>
+**Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;“bottom” for bar
 * &nbsp;&nbsp;&nbsp;&nbsp;“top” for stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;“middle” for horizontalBar and horizontalStackeBar
 
-Sample : inGraphDataVAlign : “center”
+**Sample** : inGraphDataVAlign : “center”
 
-See also : 
+**See also** : 
 
 
 ## In Graph Data position for “Pie”/”DoughtNut”/”PolarArea” graph
@@ -348,71 +348,71 @@ First of all, through the options inGraphDataAnglePosition and inGraphDataRadius
 ### inGraphDataAnglePosition
 
 
-Description : with inGraphDataAnglePosition, you specify the position of  “In Graph Position” in the angle of the piece of cake.
+__Description__ : with inGraphDataAnglePosition, you specify the position of  “In Graph Position” in the angle of the piece of cake.
 
-Values : 1, 2 or 3<BR>
+**Values** : 1, 2 or 3<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : at the beginning of the angle
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : the center of the angle
 * &nbsp;&nbsp;&nbsp;&nbsp;3 : at the end of the angle
 
-Default Value :  2
+**Default value** :  2
 
-Sample : inGraphDataAnglePosition : 1
+**Sample** : inGraphDataAnglePosition : 1
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataRadiusPosition
 
 
-Description : with inGraphDataRadiusPosition, you specify where is the “In Graph Position” ont the radius.
+__Description__ : with inGraphDataRadiusPosition, you specify where is the “In Graph Position” ont the radius.
 
-Values : 0 (for doughtnut only), 1, 2 or 3<BR>
+**Values** : 0 (for doughtnut only), 1, 2 or 3<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;0 : at the center of the doughtnut
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : at the center of the circle (for doughnut : at the inside border of the doughnut)
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : at the center of the piece of cacke (for doughnut : at the center of the piece of the dougthnut ) 
 * &nbsp;&nbsp;&nbsp;&nbsp;3 : at the outside border of the piece of cake
 
-Default Value : 3
+**Default value** : 3
 
-Sample : inGraphDataRadiusPosition : 2
+**Sample** : inGraphDataRadiusPosition : 2
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataPaddingAngle
 
 
-Description : with options inGraphDataAnglePosition and inGraphDataRadiusPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of degres in the angle with option inGraphDataPaddingAngle
+__Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of degres in the angle with option inGraphDataPaddingAngle
 
-Values : any integer (positive for a shift inside the piece of cake or negative for a shift outside the piece of cake)
+**Values** : any integer (positive for a shift inside the piece of cake or negative for a shift outside the piece of cake)
 
-Default Value : 0
+**Default value** : 0
 
-Sample : inGraphDataPaddingRadius : 3
+**Sample** : inGraphDataPaddingRadius : 3
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataPaddingRadius
 
 
-Description : with options inGraphDataAnglePosition and inGraphDataRadiusPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of pixels in the radius with option inGraphDataPaddingRadius
-Values : any integer (positive for a shift to the external part of the piece of cake or negative for a shift to the center of the circle)
+__Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPosition, you have defined a relative position; You can shift the “in graph position” with a specific amount of pixels in the radius with option inGraphDataPaddingRadius
+**Values** : any integer (positive for a shift to the external part of the piece of cake or negative for a shift to the center of the circle)
 
-Default Value : 0
+**Default value** : 0
 
-Sample : inGraphDataPaddingRadius : -3
+**Sample** : inGraphDataPaddingRadius : -3
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataRotate
 
 
-Description : the “In graph data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
+__Description__ : the “In graph data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
 
-Values : any real value , "inRadiusAxis" or "inRadiusAxisRotateLabels"
+**Values** : any real value , "inRadiusAxis" or "inRadiusAxisRotateLabels"
 “inRadiusAxis”/”inRadiusAxisRotateLabels” : If you want to display the in Graph Data in the angle of the piece of cake, set “inGraphDataRotate to value “inRadiusAxis” or, probably better, “inRadiusAxisRotateLabels”.
 
 Example :
@@ -428,20 +428,20 @@ Example :
 ![Pie_3](http://www.favomo.be/graphjs/canvas/100_080_Pie_3.png)
 
  
-Default Value : 0 (<=> no rotation)
+**Default value** : 0 (<=> no rotation)
 
-Sample : inGraphDataRotate : “inRadiusAxisRotateLabels”
+**Sample** : inGraphDataRotate : “inRadiusAxisRotateLabels”
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataAlign
 
 
-Description : with options options inGraphDataAnglePosition and inGraphDataRadiusPosition (and inGraphDataPaddingAngle and inGraphDataPaddingRadius), you determine the “In 
+__Description__ : with options options inGraphDataAnglePosition and inGraphDataRadiusPosition (and inGraphDataPaddingAngle and inGraphDataPaddingRadius), you determine the “In 
 Graph Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph Position”
 
-Values : “left”, “center”, “right”, “off-center” or “to-center”
+**Values** : “left”, “center”, “right”, “off-center” or “to-center”
 “off-center” <=> “right” for the pieces of cakes on the right and “left” for the pieces of cakes on the left.
 
 Example : 
@@ -478,26 +478,26 @@ Example :
 ![Pie_5](http://www.favomo.be/graphjs/canvas/100_080_Pie_5.png)
 
 
-Default Value : “off-center”
+**Default value** : “off-center”
 
-Sample : inGraphDataAlign : “left”
+**Sample** : inGraphDataAlign : “left”
 
-See also : 
+**See also** : 
 
 
 ### inGraphDataVAlign
 
-Description : with options options inGraphDataAnglePosition and inGraphDataRadiusPosition (and inGraphDataPaddingAngle and inGraphDataPaddingRadius), you determine the “In Graph Position”. Now with option inGraphDataVAlign, you specify how to vertically align the text to the “In Graph Position”
+__Description__ : with options options inGraphDataAnglePosition and inGraphDataRadiusPosition (and inGraphDataPaddingAngle and inGraphDataPaddingRadius), you determine the “In Graph Position”. Now with option inGraphDataVAlign, you specify how to vertically align the text to the “In Graph Position”
 
-Values : “top”, “middle”, “bottom”, “off-center” or “to-center”
+**Values** : “top”, “middle”, “bottom”, “off-center” or “to-center”
 “off-center” <=> “bottom” for the pieces of cakes on the top and “top” for the pieces of cakes on the bottom.
 “to-center” <=> “top” for the pieces of cakes on the top and “bottom” for the pieces of cakes on the bottom.
 
-Default Value : “off-center”
+**Default value** : “off-center”
 
-Sample : inGraphDataVAlign : “center”
+**Sample** : inGraphDataVAlign : “center”
 
-See also :  inGraphDataAlign
+**See also** :  inGraphDataAlign
 
 
 ## In Graph Data position for “radar” graph
