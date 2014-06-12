@@ -5,7 +5,7 @@
 On several part of the graph, you can put text : title, sub-title, footnote, axis labels, etc… CrossText is another possibility to add text on your graph. With CrossText, you can put text where ever you want! For instance, if you want to write the text “SPECIMEN” or “TEST” through your graph, it is possible with the crossText options.
 
 
-![Pie](http://www.favomo.be/graphjs/canvas/110_40_Pie.png)
+![Pie](http://www.favomo.be/graphjs/canvas/100_040_Pie.png)
 
 
 With crossText options, you put more than one text on the graph : the values for all options related to crossText are arrays of values. 
@@ -168,7 +168,7 @@ __Description__ : crossText can be a variable text defined through a function. F
 In following sample, the date is printed on the top left corner, the time on the bottom right corner and the percentage of the data of the first slice is displayed in the middle of the doughnut.
 
 
-![Doughnut](http://www.favomo.be/graphjs/canvas/110_40_Doughnut.png)
+![Doughnut](http://www.favomo.be/graphjs/canvas/100_040_Doughnut.png)
 
 
 How to achieve such a result ?
