@@ -50,7 +50,7 @@ In some case, it could be that you want to specify a text that is changing durin
 ## crossTextAlign
 
 
-Description: Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the graph. Associated to this position, through option crossTextAlign, you can specify the horizontal alignment of the text.
+__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the graph. Associated to this position, through option crossTextAlign, you can specify the horizontal alignment of the text.
 If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosX.
 
 **Graph types** : All
@@ -280,7 +280,7 @@ Try and analyse the following code ; I think that it is a good sample to underst
 ## crossTextIter
 
 
-Description:  Each crossText can be displayed at each iteration or at a specific iteration of the animation.
+__Description__ :  Each crossText can be displayed at each iteration or at a specific iteration of the animation.
 If you specify “all”, the text will be displayed at each iteration; if you specify “first”, the text will be displayed at first iteration; If you specify “last”, the text will be displayed at last iteration; If you specify a number, the text will be displayed at this iteration of the animation.
 **Graph types** : All
 
