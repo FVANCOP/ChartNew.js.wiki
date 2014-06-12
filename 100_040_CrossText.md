@@ -83,7 +83,7 @@ __Description__ : Through other options – see crossTextRelativePosX, crossText
 ## crossTextBaseline
 
 
-Description: Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position for the text on the graph. Associated to this position, through option crossTextBaseline, you can specify the vertical alignment of the text.
+__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position for the text on the graph. Associated to this position, through option crossTextBaseline, you can specify the vertical alignment of the text.
 If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosY.
 
 **Graph types** : All
