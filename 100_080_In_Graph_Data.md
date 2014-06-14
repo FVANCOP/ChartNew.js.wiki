@@ -31,7 +31,7 @@ __Description__ : Per default, “in Graph Data” are not displayed; set option
 
 **Default value** : false
 
-**Sample** : inGraphDataShow : true
+**Sample** : `inGraphDataShow : true`
 
 **See also** : 
 
@@ -68,9 +68,9 @@ Graph type : all
 
 **Values** : any valid color
 
-**Default value** : “#666”
+**Default value** : "#666"
 
-**Sample** : inGraphDataFontColor : “black”
+**Sample** : `inGraphDataFontColor : "black"`
 
 **See also** : 
 
@@ -102,7 +102,7 @@ Graph type : all
 
 **Default value** : 12
 
-**Sample** : inGraphDataFontSize : 10
+**Sample** : `inGraphDataFontSize : 10`
 
 **See also** : 
 
@@ -116,9 +116,9 @@ Graph type : all
 
 **Values** : any vallid font style
 
-**Default value** : “normal”
+**Default value** : "normal"
 
-**Sample** : inGraphDataFontStyle : “italic”
+**Sample** : `inGraphDataFontStyle : "italic"`
 
 **See also** : 
 
@@ -173,7 +173,7 @@ __Description__ : the “In graph data” text can be rotated in the canvas. Use
 
 **Default value** : 0 ( no rotation)
 
-**Sample** : inGraphDataRotate : 45
+**Sample** : `inGraphDataRotate : 45`
 
 **See also** : 
 
@@ -183,11 +183,11 @@ __Description__ : the “In graph data” text can be rotated in the canvas. Use
 
 __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph Position”
 
-**Values** : “left”, “center”, “right”
+**Values** : "left", "center", "right"
 
-**Default value** : “left”
+**Default value** : "left"
 
-**Sample** : inGraphDataAlign : “center”
+**Sample** : `inGraphDataAlign : "center"`
 
 **See also** : 
 
@@ -197,11 +197,11 @@ __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you 
 
 __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph Position”
 
-**Values** : “top”, “middle”, “bottom”
+**Values** : "top", "middle", "bottom"
 
-**Default value** : “bottom”
+**Default value** : "bottom"
 
-**Sample** : inGraphDataVAlign : “middle”
+**Sample** : `inGraphDataVAlign : "middle"`
 
 **See also** : 
 
@@ -234,7 +234,7 @@ __Description__ : with inGraphDataXPosition, you specify where is the “In Grap
 * &nbsp;&nbsp;&nbsp;&nbsp;2 for bar and stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for horizontalBar and horizontalStackedBar
 
-**Sample** : inGraphDataXPosition : 1
+**Sample** : `inGraphDataXPosition : 1`
 
 **See also** : 
 
@@ -253,7 +253,7 @@ __Description__ : with inGraphDataYPosition, you specify where is the “In Grap
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for bar and stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;2 for horizontalBar and horizontalStackedBar
 
-**Sample** : inGraphDataYPosition : 2
+**Sample** : `inGraphDataYPosition : 2`
 
 **See also** : 
 
@@ -269,7 +269,7 @@ __Description__ : with options inGraphDataXPosition and inGraphDataYPosition, yo
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for horizontalBar 
 * &nbsp;&nbsp;&nbsp;&nbsp;-3 for horizontalStackedBar
 
-**Sample** : inGraphDataPaddingX : 3
+**Sample** : `inGraphDataPaddingX : 3`
 
 **See also** : 
 
@@ -286,7 +286,7 @@ __Description__ : with options inGraphDataXPosition and inGraphDataYPosition, yo
 * &nbsp;&nbsp;&nbsp;&nbsp;-3 for stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;0 for horizontalBar and horizontalStackedBar
 
-**Sample** : inGraphDataPaddingY : -3
+**Sample** : `inGraphDataPaddingY : -3`
 
 **See also** : 
 
@@ -300,7 +300,7 @@ __Description__ : the “In graph data” text can be rotated in the canvas. Use
 
 **Default value** : 0 (<=> no rotation)
 
-**Sample** : inGraphDataRotate : 45
+**Sample** : `inGraphDataRotate : 45`
 
 **See also** : 
 
@@ -317,7 +317,7 @@ __Description__ : with options options inGraphDataXposition and inGraphDataYPosi
 * &nbsp;&nbsp;&nbsp;&nbsp;“right” for horizontalSstackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;“left” for horizontalBar
 
-**Sample** : inGraphDataAlign : “left”
+**Sample** : `inGraphDataAlign : "left"`
 
 **See also** : 
 
@@ -334,7 +334,7 @@ __Description__ : with options options inGraphDataXposition and inGraphDataYPosi
 * &nbsp;&nbsp;&nbsp;&nbsp;“top” for stackedBar
 * &nbsp;&nbsp;&nbsp;&nbsp;“middle” for horizontalBar and horizontalStackeBar
 
-**Sample** : inGraphDataVAlign : “center”
+**Sample** : `inGraphDataVAlign : "center"`
 
 **See also** : 
 
@@ -360,7 +360,7 @@ __Description__ : with inGraphDataAnglePosition, you specify the position of  �
 
 **Default value** :  2
 
-**Sample** : inGraphDataAnglePosition : 1
+**Sample** : `inGraphDataAnglePosition : 1`
 
 **See also** : 
 
@@ -378,7 +378,7 @@ __Description__ : with inGraphDataRadiusPosition, you specify where is the “In
 
 **Default value** : 3
 
-**Sample** : inGraphDataRadiusPosition : 2
+**Sample** : `inGraphDataRadiusPosition : 2`
 
 **See also** : 
 
@@ -392,7 +392,7 @@ __Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPos
 
 **Default value** : 0
 
-**Sample** : inGraphDataPaddingRadius : 3
+**Sample** : `inGraphDataPaddingRadius : 3`
 
 **See also** : 
 
@@ -405,7 +405,7 @@ __Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPos
 
 **Default value** : 0
 
-**Sample** : inGraphDataPaddingRadius : -3
+**Sample** : `inGraphDataPaddingRadius : -3`
 
 **See also** : 
 
@@ -433,7 +433,7 @@ Example :
  
 **Default value** : 0 (<=> no rotation)
 
-**Sample** : inGraphDataRotate : “inRadiusAxisRotateLabels”
+**Sample** : `inGraphDataRotate : "inRadiusAxisRotateLabels"`
 
 **See also** : 
 
@@ -481,9 +481,9 @@ Example :
 ![Pie_5](http://www.favomo.be/graphjs/canvas/100_080_Pie_5.png)
 
 
-**Default value** : “off-center”
+**Default value** : "off-center"
 
-**Sample** : inGraphDataAlign : “left”
+**Sample** : `inGraphDataAlign : "left"`
 
 **See also** : 
 
@@ -498,7 +498,7 @@ __Description__ : with options options inGraphDataAnglePosition and inGraphDataR
 
 **Default value** : “off-center”
 
-**Sample** : inGraphDataVAlign : “center”
+**Sample** : `inGraphDataVAlign : "center"`
 
 **See also** :  inGraphDataAlign
 
