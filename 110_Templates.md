@@ -6,9 +6,12 @@ Several options have to get a “template” value. A template is a kind of form
 
 In a template, the formula has to be surrounded by “<%=” and “%>”
 
-Example : 
+Examples : 
 
-	scaleLabel : “<%=value+’ km/h’%>
+* `scaleLabel : "<%=value+' km/h'%>"`
+* `scaleLabel : "<%=value%> km/h"`
+
+
 
 If you specify this value for the scaleLabel options of the line chart, the graph will appear like this : 
 
