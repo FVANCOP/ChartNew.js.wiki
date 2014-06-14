@@ -6,187 +6,187 @@
 ## angleLineColor
 
 
-Description : In radar chart, lines are drawn from the center to the external part of the graph; With option angleLineColor you can set the color of the line.
+__Description__ : In radar chart, lines are drawn from the center to the external part of the graph; With option angleLineColor you can set the color of the line.
 
-Graph Type : radar
+**Graph types** : radar
 
-Values : any valid color
+**Values** : any valid color
 
-Default Value : "rgba(0,0,0,.1)"
+**Default value** : "rgba(0,0,0,.1)"
 
-Sample : scaleLineColor : “yellow”
+**Sample** : scaleLineColor : “yellow”
 
-See also : angleLineWidth,scaleLineColor, scaleLineWidth
+**See also** : angleLineWidth,scaleLineColor, scaleLineWidth
 
 
 ## angleLineWidth
 
 
-Description : In radar chart, lines are drawn from the center to the external part of the graph; With option angleLineWidth you can set the width of the line.
+__Description__ : In radar chart, lines are drawn from the center to the external part of the graph; With option angleLineWidth you can set the width of the line.
 
-Graph Type : radar
+**Graph types** : radar
 
-Values : any positive integer
+**Values** : any positive integer
 
-Default Value :1
+**Default value** :1
 
-Sample : angleLineWidth : 3
+**Sample** : angleLineWidth : 3
 
-See also : angleLineColor,angleShowLineOut, scaleLineColor, scaleLineWidth
+**See also** : angleLineColor,angleShowLineOut, scaleLineColor, scaleLineWidth
 
 
 ## angleShowLineOut
 
 
-Description : In radar chart, lines are drawn from the center to the external part of the graph; With option angleShowLineOut you can decide if those lines have to be displayed or not.
+__Description__ : In radar chart, lines are drawn from the center to the external part of the graph; With option angleShowLineOut you can decide if those lines have to be displayed or not.
 
-Graph Type : radar
+**Graph types** : radar
 
-Values : true or false
+**Values** : true or false
 
-Default Value : true
+**Default value** : true
 
-Sample : angleShowLineOut : false
+**Sample** : angleShowLineOut : false
 
-See also : angleLineColor,angleLineWidth, scaleLineColor, scaleLineWidth
+**See also** : angleLineColor,angleLineWidth, scaleLineColor, scaleLineWidth
 
 
 ## barBorderRadius
 
 
-Description : Bars and horizontalBars ends can be rounded. Therefor use option barBorderRadius.
+__Description__ : Bars and horizontalBars ends can be rounded. Therefor use option barBorderRadius.
 
-Graph Type : bar, HorizontalBar
+**Graph types** : bar, HorizontalBar
 
-Values : any positive integer
+**Values** : any positive integer
 
-Default Value : 0
+**Default value** : 0
 
-Sample : barBorderRadius:3
+**Sample** : barBorderRadius:3
 
-See also :
+**See also** :
 
 
 ## barDatasetSpacing
 
 
-Description : with the barDatasetSpacing, you can define the free space (in pixel) after each bars.
+__Description__ : with the barDatasetSpacing, you can define the free space (in pixel) after each bars.
 
-Graph Type : bar, horizontalBar, stackedBar, horizontalStackedBar
+**Graph types** : bar, horizontalBar, stackedBar, horizontalStackedBar
 
-Values : any positive integer.
+**Values** : any positive integer.
 
-Default Value : 1
+**Default value** : 1
 
-Sample : barDatasetSpacing : 20
+**Sample** : barDatasetSpacing : 20
 
-See also : barValueSpacing
+**See also** : barValueSpacing
 
 
 ## barShowStroke
 
 
-Description : bars can be rouned or not by lines. Set option barShowStroke to true if you want to drawn those lines.
+__Description__ : bars can be rouned or not by lines. Set option barShowStroke to true if you want to drawn those lines.
 
-Graph Type : bar, horizontalBar, stackedBar, horizontalStackedBar
+**Graph types** : bar, horizontalBar, stackedBar, horizontalStackedBar
 
-Values : true or false
+**Values** : true or false
 
-Default Value :true
+**Default value** :true
 
-Sample : barShowStroke : false
+**Sample** : barShowStroke : false
 
-See also : barStrokeWidth
+**See also** : barStrokeWidth
 
 
 ## barStrokeWidth
 
 
-Description : Specify the width of the lines rounding the bars with option barStrokeWidth 
+__Description__ : Specify the width of the lines rounding the bars with option barStrokeWidth 
 
-Graph Type : bar, horizontalBar, stackedBar, horizontalStackedBar
+**Graph types** : bar, horizontalBar, stackedBar, horizontalStackedBar
 
-Values : any positive value.
+**Values** : any positive value.
 
-Default Value : 1
+**Default value** : 1
 
-Sample : barStrokeWidth : 5
+**Sample** : barStrokeWidth : 5
 
-See also : barShowStroke
+**See also** : barShowStroke
 
 
 ## barValueSpacing
 
 
-Description : with option barDatasetSpacing, you can define the free space after each bar; With option barValueSpacing, you can define an additional free space after a group of bar (for stackedBar and horizontalStackedBar each bar is a group of bar…)
+__Description__ : with option barDatasetSpacing, you can define the free space after each bar; With option barValueSpacing, you can define an additional free space after a group of bar (for stackedBar and horizontalStackedBar each bar is a group of bar…)
 
-Graph Type : bar, horizontalBar, stackedBar, horizontalStackedBar
+**Graph types** : bar, horizontalBar, stackedBar, horizontalStackedBar
 
-Values : any positive value.
+**Values** : any positive value.
 
-Default Value : 5
+**Default value** : 5
 
-Sample : barValueSpacing : 10
+**Sample** : barValueSpacing : 10
 
-See also :barDatasetSpacing
+**See also** :barDatasetSpacing
 
 
 ## bezierCurve
 
 
-Description : in line graph, you can round the lines between two points or drawn line segments. Use option bezierCurve for defining your choice.
+__Description__ : in line graph, you can round the lines between two points or drawn line segments. Use option bezierCurve for defining your choice.
 
 ![Line](http://www.favomo.be/graphjs/canvas/100_070_Line.png)
 
 ![Line_2](http://www.favomo.be/graphjs/canvas/100_070_Line_2.png)
       
 
-Graph Type : line
+**Graph types** : line
 
-Values : true or false
+**Values** : true or false
 
-Default Value :true ( round the lines)
+**Default value** :true ( round the lines)
 
-Sample : bezierCurve : false
+**Sample** : bezierCurve : false
 
-See also :
+**See also** :
 
 
 ## datasetFill
 
 
-Description : in line graph, the space between the X Axis (on position 0) can be filled or not. In radar graph, the area can be filled or not. 
+__Description__ : in line graph, the space between the X Axis (on position 0) can be filled or not. In radar graph, the area can be filled or not. 
 
 ![Line_3](http://www.favomo.be/graphjs/canvas/100_070_Line_3.png)
        
 ![Line_4](http://www.favomo.be/graphjs/canvas/100_070_Line_4.png)
 
 
-Graph Type : line,radar
+**Graph types** : line,radar
 
-Values : true or false
+**Values** : true or false
 
-Default Value : true ( line are filled)
+**Default value** : true ( line are filled)
 
-Sample : datasetFill : false
+**Sample** : datasetFill : false
 
-See also :
+**See also** :
 
 
 ## datasetStrokeWidth
 
 
-Description : specify the width of the lines with option datasetStrokeWidth
+__Description__ : specify the width of the lines with option datasetStrokeWidth
 
-Graph Type : radar, line
+**Graph types** : radar, line
 
-Values : any positive integer
+**Values** : any positive integer
 
-Default Value : 2
+**Default value** : 2
 
-Sample : datasetStrokeWidth : 10
+**Sample** : datasetStrokeWidth : 10
 
-See also :
+**See also** :
 
 
 ## defaultFillColor
@@ -194,15 +194,15 @@ See also :
 
 Description: for some graphs, you have to define the filling color. If you omit to specify a fillColor, thedefaultFillColor will be used.
 
-Graph Type : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar
+**Graph types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar
 
-Values : any valid color
+**Values** : any valid color
 
-Default value : “rgba(220,220,220,0,5)”
+**Default value** : “rgba(220,220,220,0,5)”
 
 Sample: defaultFillColor : “green”
 
-See also : defaultStrokeColor
+**See also** : defaultStrokeColor
 
 
 ## defaultStrokeColor
@@ -210,289 +210,289 @@ See also : defaultStrokeColor
 
 Description: for some graphs, you have to define the stroke color. If you omit to specify a strokeColor, thedefaultStrokeColor will be used.
 
-Graph Type : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar
+**Graph types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar
 
-Values : any valid color
+**Values** : any valid color
 
-Default value : “rgba(220,220,220,1)”
+**Default value** : “rgba(220,220,220,1)”
 
 Sample: defaultFillColor : “green”
 
-See also : defaultFillColor
+**See also** : defaultFillColor
 
 
 ## graphMax
 
 
-Description : by default, the maximum value of the Y Axis is computed on basis of your data. You can forcethe maximum value with option graphMax.
+__Description__ : by default, the maximum value of the Y Axis is computed on basis of your data. You can forcethe maximum value with option graphMax.
 
-Graph Type : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+**Graph types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
-Values : any real value.
+**Values** : any real value.
 
-Default Value : (none)
+**Default value** : (none)
 
-Sample : graphMax : 100
+**Sample** : graphMax : 100
 
-See also :graphMin
+**See also** :graphMin
 
 
 ## graphMaximized
 
 
-Description : The graph part in radar charts is not maximized : it most of the case, it can be greater if it is not centered. With option graphMaximized, the graph is maximized (and not centered in the canvas). 
+__Description__ : The graph part in radar charts is not maximized : it most of the case, it can be greater if it is not centered. With option graphMaximized, the graph is maximized (and not centered in the canvas). 
 
-Graph Type : radar
+**Graph types** : radar
 
-Values : true or false
+**Values** : true or false
 
-Default Value : false
+**Default value** : false
 
-Sample : graphMaximized : true
+**Sample** : graphMaximized : true
 
-See also :
+**See also** :
 
 
 ## graphMin
 
 
-Description : by default, the minimum value of the Y Axis is computed on basis of your data. You can force the minimum value with option graphMin.
+__Description__ : by default, the minimum value of the Y Axis is computed on basis of your data. You can force the minimum value with option graphMin.
 REMARK : By default, the minimum value is not forced to 0 in radar and polarArea (It was not the case in Nick’s version and has been kept so in these version). But I think that it should be set to 0 for those graphs.
 
-Graph Type : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+**Graph types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
-Values : any real value.
+**Values** : any real value.
 
-Default Value : (none)
+**Default value** : (none)
 
-Sample : graphMin : 0
+**Sample** : graphMin : 0
 
-See also :graphMax
+**See also** :graphMax
 
 
 ## percentageInnerCutout
 
 
-Description : with option percentageInnerCutout you specify the size of the hole in the doughNut.
+__Description__ : with option percentageInnerCutout you specify the size of the hole in the doughNut.
 
-Graph Type : doughNut
+**Graph types** : doughNut
 
-Values :  a value between 0 and 100 (0  no hole  pie chart)
+**Values** :  a value between 0 and 100 (0  no hole  pie chart)
 
-Default Value : 50
+**Default value** : 50
 
-Sample : percentageInnerCutout : 25
+**Sample** : percentageInnerCutout : 25
 
-See also :
+**See also** :
 
 
 ## pointDot
 
 
-Description : In line and radar charts, a circle is displayed at each (x,y) value; To remove those (small) circles, set option pointDot to false.
+__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; To remove those (small) circles, set option pointDot to false.
 Remark : The color of the circle is defined in the data passed to the graph function through variable pointColor; the color of the border of the point is also defined in the data passed to the graph function through variable pointStrokeColor.
-Graph Type : line, radar
+**Graph types** : line, radar
 
-Values : true or false
+**Values** : true or false
 
-Default Value :true
+**Default value** :true
 
-Sample : pointDot : false
+**Sample** : pointDot : false
 
-See also : pointDotRadius, pointDotStrokeWidth
+**See also** : pointDotRadius, pointDotStrokeWidth
 
 
 
 ## pointDotRadius
 
 
-Description : In line and radar charts, a circle is displayed at each (x,y) value; specify the radius of the circle with option pointDotRadius
+__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the radius of the circle with option pointDotRadius
 
-Graph Type : line, radar
+**Graph types** : line, radar
 
-Values : any positive integer
+**Values** : any positive integer
 
-Default Value :<BR>
+**Default value** :<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for  radar
 * &nbsp;&nbsp;&nbsp;&nbsp;4 for lines.
 
-Sample : pointDotRadius : 5
+**Sample** : pointDotRadius : 5
 
-See also : pointDot, pointDotStrokeWidth
+**See also** : pointDot, pointDotStrokeWidth
 
 
 ## pointDotStrokeWidth
 
 
-Description : In line and radar charts, a circle is displayed at each (x,y) value; specify the width of the line around the circle with option pointDotStrokeWidth
+__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the width of the line around the circle with option pointDotStrokeWidth
 
-Graph Type : line, radar
+**Graph types** : line, radar
 
-Values : any positive integer
+**Values** : any positive integer
 
-Default Value :<BR>
+**Default value** :<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 for radar
 * &nbsp;&nbsp;&nbsp;&nbsp;2 for lines
 
-Sample : pointDotStrokeWidth : 3
+**Sample** : pointDotStrokeWidth : 3
 
-See also : pointDot, pointDotRadius
+**See also** : pointDot, pointDotRadius
 
 
 ## pointLabelFontColor
 
 
-Description : in radar charts, the value associated to the data are displayed in the graph (in following sample : January, February, … July). Specify the color of the font of those labels with option pointLabelFontColor. 
+__Description__ : in radar charts, the value associated to the data are displayed in the graph (in following **Sample** : January, February, … July). Specify the color of the font of those labels with option pointLabelFontColor. 
 
 ![Radar](http://www.favomo.be/graphjs/canvas/100_070_Radar.png)
 
 
-Graph Type : radar 
+**Graph types** : radar 
 
-Values : any valid color
+**Values** : any valid color
 
-Default Value : "#666"
+**Default value** : "#666"
 
-Sample : pointLabelFontColor : “black”
+**Sample** : pointLabelFontColor : “black”
 
-See also : pointLabelFontFamily, pointLabelFontsize,pointLabelFontStyle
+**See also** : pointLabelFontFamily, pointLabelFontsize,pointLabelFontStyle
 
 
 ## pointLabelFontFamily
 
 
-Description : in radar charts, the value associated to the data are displayed in the graph (see sample in description of pointLabelFontColor). Specify the font of those labels with parameter pointLabelFontFamily. 
+__Description__ : in radar charts, the value associated to the data are displayed in the graph (see sample in description of pointLabelFontColor). Specify the font of those labels with parameter pointLabelFontFamily. 
 
-Graph Type : radar
+**Graph types** : radar
 
-Values : any valid font
+**Values** : any valid font
 
-Default Value : "'Arial'"
+**Default value** : "'Arial'"
 
-Sample : 
+**Sample** : 
 
-See also : pointLabelFontColor, pointLabelFontsize,pointLabelFontStyle
+**See also** : pointLabelFontColor, pointLabelFontsize,pointLabelFontStyle
 
 
 ## pointLabelFontSize
 
 
-Description : in radar charts, the value associated to the data are displayed in the graph (see sample in description of pointLabelFontColor). Specify the size of the font of those labels with parameter pointLabelFontSize. 
+__Description__ : in radar charts, the value associated to the data are displayed in the graph (see sample in description of pointLabelFontColor). Specify the size of the font of those labels with parameter pointLabelFontSize. 
 
-Graph Type : radar
+**Graph types** : radar
 
-Values : a positive integer
+**Values** : a positive integer
 
-Default Value : 12
+**Default value** : 12
 
-Sample : pointLabelFontSize:10
+**Sample** : pointLabelFontSize:10
 
-See also : pointLabelFontColor, pointLabelFontFamily, pointLabelFontStyle
+**See also** : pointLabelFontColor, pointLabelFontFamily, pointLabelFontStyle
 
 
 ## pointLabelFontStyle
 
 
-Description : in radar charts, the value associated to the data are displayed in the graph (see sample in description of pointLabelFontColor). Specify the style of the font of those labels with parameter pointLabelFontStyle. 
+__Description__ : in radar charts, the value associated to the data are displayed in the graph (see sample in description of pointLabelFontColor). Specify the style of the font of those labels with parameter pointLabelFontStyle. 
 
-Graph Type : radar
+**Graph types** : radar
 
-Values : any valid font style
+**Values** : any valid font style
 
-Default Value : "normal"
+**Default value** : "normal"
 
-Sample : pointLabelFontStyle : “italic”
+**Sample** : pointLabelFontStyle : “italic”
 
-See also : pointLabelFontColor, pointLabelFontFamily, pointLabelFontsize
+**See also** : pointLabelFontColor, pointLabelFontFamily, pointLabelFontsize
 
 
 ## radiusScale
 
 
-Description : The radius of the pie/doughtnut is computed. If you want to increase or reduce the radius of the pie/doughnut, use option radiusScale : the radius will be the computed radius multiplied by the value of radiusScale.
+__Description__ : The radius of the pie/doughtnut is computed. If you want to increase or reduce the radius of the pie/doughnut, use option radiusScale : the radius will be the computed radius multiplied by the value of radiusScale.
 
-Graph Type : pie, DoughNut
+**Graph types** : pie, DoughNut
 
-Values : a posite real value
+**Values** : a posite real value
 
-Default Value : 1
+**Default value** : 1
 
-Sample : radiusScale : 0.5
+**Sample** : radiusScale : 0.5
 
-See also :
+**See also** :
 
 
 ## rotateLabels
 
 
-Description : The labels on the X axis can be rotate. In following sample, the labels have been rotate with an angle of 45 degres.
+__Description__ : The labels on the X axis can be rotate. In following sample, the labels have been rotate with an angle of 45 degres.
 
 ![Line_5](http://www.favomo.be/graphjs/canvas/100_070_Line_5.png)
 
 
-Graph Type : line, bar, horizontalBar, stackedBar, horizontalStackedBar
+**Graph types** : line, bar, horizontalBar, stackedBar, horizontalStackedBar
 
-Values : any real value or “smart”. When value is “smart”, the labels are not rotate if there is space enough to display all labels horizontally; Otherwise, there are rotated with an angle of 45 or 90 degres.
+**Values** : any real value or “smart”. When value is “smart”, the labels are not rotate if there is space enough to display all labels horizontally; Otherwise, there are rotated with an angle of 45 or 90 degres.
 
-Default Value : “smart” 
+**Default value** : “smart” 
 
-Sample : rotateLabels : 90
+**Sample** : rotateLabels : 90
 
-See also :
+**See also** :
 
 
 ## segmentShowStroke
 
 
-Description : each piece of graph in Pie/Doughnut/PolarArea graphs are rounded by a line; If option segmentShowStroke is set to false, those lines are not drawn.
+__Description__ : each piece of graph in Pie/Doughnut/PolarArea graphs are rounded by a line; If option segmentShowStroke is set to false, those lines are not drawn.
 
-Graph Type : pie, doughnut, polarArea
+**Graph types** : pie, doughnut, polarArea
 
-Values : true or false
+**Values** : true or false
 
-Default Value : true
+**Default value** : true
 
-Sample : segmentShowStroke : false
+**Sample** : segmentShowStroke : false
 
-See also : segmentStrokeColor, segmentStrokeWidth
+**See also** : segmentStrokeColor, segmentStrokeWidth
 
 
 ## segmentStrokeColor
 
 
-Description : each piece of graph in Pie/Doughnut/PolarArea graphs are rounded by a line; specify the color of the line with option segmentStrokeColor.
+__Description__ : each piece of graph in Pie/Doughnut/PolarArea graphs are rounded by a line; specify the color of the line with option segmentStrokeColor.
 
-Graph Type : pie, doughnut, polarArea
+**Graph types** : pie, doughnut, polarArea
 
-Values : any valid color
+**Values** : any valid color
 
-Default Value : "#fff"
+**Default value** : "#fff"
 
-Sample : segmentStrokeColor : “black”
+**Sample** : segmentStrokeColor : “black”
 
-See also : segmentShowStroke, segmentStrokeWidth
+**See also** : segmentShowStroke, segmentStrokeWidth
 
 
 ## segmentStrokeWidth
 
 
-Description : each piece of graph in Pie/Doughnut/PolarArea graphs are rounded by a line; specify the width of the line with option segmentStrokeWidth.
+__Description__ : each piece of graph in Pie/Doughnut/PolarArea graphs are rounded by a line; specify the width of the line with option segmentStrokeWidth.
 
-Graph Type : pie, doughnut, polarArea
+**Graph types** : pie, doughnut, polarArea
 
-Values : any positive integer
+**Values** : any positive integer
 
-Default Value : 2
+**Default value** : 2
 
-Sample : segmentStrokeWidth : 1
+**Sample** : segmentStrokeWidth : 1
 
-See also : segmentShowStroke, segmentStrokeColor
+**See also** : segmentShowStroke, segmentStrokeColor
 
 
 ## startAngle
 
 
-Description : by default, the border of the first data of pie/doughnut/polarArea/radar is displayed at the vertical position (angle of 90 degres). With option startAngle, you can decide the starting angle for the border of the first data.
+__Description__ : by default, the border of the first data of pie/doughnut/polarArea/radar is displayed at the vertical position (angle of 90 degres). With option startAngle, you can decide the starting angle for the border of the first data.
 In this samples, on the right the startAngle is 90 degres; on the left, the startAngle is 0 degres.
 
 ![Pie](http://www.favomo.be/graphjs/canvas/100_070_Pie.png)
@@ -500,15 +500,15 @@ In this samples, on the right the startAngle is 90 degres; on the left, the star
 ![Pie_2](http://www.favomo.be/graphjs/canvas/100_070_Pie_2.png)
        
 
-Graph Type : Pie, DoughNut, polarArea, radar
+**Graph types** : Pie, DoughNut, polarArea, radar
 
-Values : any real value
+**Values** : any real value
 
-Default Value : 90
+**Default value** : 90
 
-Sample : startAngle : 0
+**Sample** : startAngle : 0
 
-See also :
+**See also** :
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_060_General_Layout]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_080_In_Graph_Data]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_070_Graph_Layout]]<BR>
