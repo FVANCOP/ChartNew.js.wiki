@@ -1,3 +1,5 @@
+[[Previous Page|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|130_color_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
+
 # Template variables
 
 Depending of the option, the template can use one or more variable in the formula.
@@ -227,3 +229,6 @@ Associated toFebruary for year 2013, the in graph data displays following inform
 * &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) = (390,315) = coordinate of bottom right corner of the rectangle
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second group of data  ; The first group (year 2014) has 0 for v11 value).
 * &nbsp;&nbsp;&nbsp;&nbsp;v12= 1 (=”February” is the second data in the series)
+
+
+[[Previous Page|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|130_color_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|120_Template_values]]<BR>
