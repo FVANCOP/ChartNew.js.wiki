@@ -40,12 +40,12 @@ __Description__ : Per default, “in Graph Data” are not displayed; set option
 
 
 __Description__ : the text displayed in the “in Graph Data” can be fully specified by the user through a template description that uses available variables. 
-Template usage is described in chapter “Templates”;
-Available variables are described in chapter “Template variables”;
+Template usage is described in chapter “[[Templates|110_Templates]]”;
+Available variables are described in chapter “[[Template variables|120_Template_variables]]”;
 
 **Graph types** : All
 
-**Values** : a template text description (see chapter “Templates”).
+**Values** : a template text description (see chapter “[[Templates|110_Templates]]”).
 
 **Default value** : The default value is different for all graph type… Try and adapt if you want 
 
