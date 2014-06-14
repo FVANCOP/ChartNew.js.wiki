@@ -145,7 +145,7 @@ __Description__ : With option inGraphDataPaddingX, you can specify the space in 
 
 **Default value** : 3
 
-**Sample** : inGraphDataPaddingX : 6
+**Sample** : `inGraphDataPaddingX : 6`
 
 **See also** : inGraphDataPaddingY
 
@@ -159,9 +159,9 @@ __Description__ : With option inGraphDataPaddingY, you can specify the space in 
 
 **Default value** : -3 (negative values if you want to display the text over the point)
 
-**Sample** : inGraphDataPaddingX : -6
+**Sample** : `inGraphDataPaddingY : -6`
 
-**See also** : inGraphDataPaddingX
+**See also** : [[inGraphDataPaddingX|#ingraphdatapaddingx]]
 
 
 ### inGraphDataRotate
