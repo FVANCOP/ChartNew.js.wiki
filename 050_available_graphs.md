@@ -4,11 +4,11 @@
 
 In current version, 9 graph types are available&nbsp;: 
 
-**1. Line**                          
+**1. [[Line|070_010_Line]]**                          
 
 ![Line](http://www.favomo.be/graphjs/canvas/050_Line.png)
 
-**2. Bar**
+**2. [[Bar|070_020_Bar]]** 
 
 ![Bar](http://www.favomo.be/graphjs/canvas/050_Bar.png)
 
@@ -24,7 +24,7 @@ In current version, 9 graph types are available&nbsp;:
 
 ![HorizontalStackedBarBar](http://www.favomo.be/graphjs/canvas/050_Horizontalstackedbar.png)
 
-**6. Pie**
+**6. [[Pie|070_030_Pie]]** 
 
 ![Pie](http://www.favomo.be/graphjs/canvas/050_Pie.png)
 
@@ -32,7 +32,7 @@ In current version, 9 graph types are available&nbsp;:
 
 ![Doughnut](http://www.favomo.be/graphjs/canvas/050_Doughnut.png)
 
-**8. Radar**
+**8. [[Radar|070_040_Radar]]** 
 
 ![Radar](http://www.favomo.be/graphjs/canvas/050_Radar.png)
 
