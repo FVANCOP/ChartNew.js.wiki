@@ -14,7 +14,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : when not defined, the background of the canvas is transparent.
 
-**Sample** : canvasBackgroundColor : “white”
+**Sample** : `canvasBackgroundColor : "white"`
 
 **See also** : 
 
@@ -30,7 +30,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : false
 
-**Sample** : canvasBorders : true 
+**Sample** : `canvasBorders : true` 
 
 **See also** : canvasBordersColor, canvasBordersWidth
 
@@ -46,7 +46,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : “black”
 
-**Sample** : canvasColor : “black”
+**Sample** : `canvasColor : "black"`
 
 **See also** : canvasBorders, canvasBordersWidth
 
@@ -62,7 +62,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : 3
 
-**Sample** : canvasBordersWidth : 3
+**Sample** : `canvasBordersWidth : 3`
 
 **See also** : canvasBorders, canvasBordersColor
 
@@ -78,7 +78,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : none
 
-**Sample** : footNote : “text to be displayed at the bottom of the canvas” 
+**Sample** : `footNote : "text to be displayed at the bottom of the canvas"`
 
 **See also** : graphTitle, graphSubTitle,footNoteFontColor, footNoteFontFamily, footNoteFontSize, footNoteFontStyle
 
@@ -94,7 +94,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : “#666”
 
-**Sample** : fontNoteFontColor : “black”
+**Sample** : `fontNoteFontColor : "black"`
 
 **See also** : footNote, footNoteFontFamily, footNoteFontSize, footNoteFontStyle
 
@@ -108,9 +108,9 @@ __Description__ : sets  a color for the background of the canvas
 
 **Values** : any available font (see chapter “Font Family”)
 
-**Default value** : “’Arial’”
+**Default value** : "'Arial'"
 
-**Sample** : fontNoteFontFamily : “’Arial’”
+**Sample** : `fontNoteFontFamily : "'Arial'"`
 
 **See also** : footNote,footNoteFontColor, footNoteFontSize, footNoteFontStyle
 
@@ -126,7 +126,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : 8
 
-**Sample** : footNoteFontSize : 8
+**Sample** : `footNoteFontSize : 8`
 
 **See also** : footNote,footNoteFontColor, footNoteFontFamily, footNoteFontStyle
 
@@ -140,9 +140,9 @@ __Description__ : sets  a color for the background of the canvas
 
 **Values** : any available font style(see chapter “Font Style”)
 
-**Default value** : “bold”
+**Default value** : "bold"
 
-**Sample** : fontNoteFontStyle : “bold”
+**Sample** : `fontNoteFontStyle : "bold"`
 
 **See also** : footNote,footNoteFontColor, footNoteFontFamily, footNoteFontSize
 
@@ -158,7 +158,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : none
 
-**Sample** : graphSubTitle : “text to be displayed as sub-title”
+**Sample** : `graphSubTitle : "text to be displayed as sub-title"`
 
 **See also** : footnote, graphTitle, graphSubTitleFontColor, graphSubTitleFontFamily, graphSubTitleFontSize, graphSubTitleFontStyle
 
@@ -172,9 +172,9 @@ __Description__ : sets  a color for the background of the canvas
 
 **Values** : any color
 
-**Default value** : “#666”
+**Default value** : "#666"
 
-**Sample** : graphSubTitleFontColor : “#666”
+**Sample** : `graphSubTitleFontColor : "#666"`
 
 **See also** : graphSubTitle, graphSubTitleFontFamily, graphSubTitleFontSize, graphSubTitleFontStyle
 
@@ -188,9 +188,9 @@ __Description__ : sets  a color for the background of the canvas
 
 **Values** : any available font (see chapter “Font Family”)
 
-**Default value** : “’Arial’”
+**Default value** : "'Arial'"
 
-**Sample** : graphSubTitleFontFamily : “’Arial’”
+**Sample** : `graphSubTitleFontFamily : "'Arial'"`
 
 **See also** : graphSubTitle, graphSubTitleFontColor, graphSubTitleFontSize, graphSubTitleFontStyle
 
@@ -206,7 +206,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : 18
 
-**Sample** : graphSubTitleFontSize : 18
+**Sample** : `graphSubTitleFontSize : 18`
 
 **See also** : graphSubTitle, graphSubTitleFontColor, graphSubTitleFontFamily, graphSubTitleFontStyle
 
@@ -220,9 +220,9 @@ __Description__ : sets  a color for the background of the canvas
 
 **Values** : any available font style(see chapter “Font Style”)
 
-**Default value** : “normal”
+**Default value** : "normal"
 
-**Sample** : graphSubTitleFontStyle : “normal”
+**Sample** : `graphSubTitleFontStyle : "normal"`
 
 **See also** : graphSubTitle, graphSubTitleFontColor, graphSubTitleFontFamily, graphSubTitleFontSize
 
@@ -238,7 +238,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : none
 
-**Sample** : graphTitle : “text to be displayed as title”
+**Sample** : `graphTitle : "text to be displayed as title"`
 
 **See also** : footnote, graphSubTitle, graphTitleFontColor, graphTitleFontFamily, graphTitleFontSize, graphTitleFontStyle
 
@@ -252,9 +252,9 @@ __Description__ : sets  a color for the background of the canvas
 
 **Values** : any color
 
-**Default value** : “#666”
+**Default value** : "#666"
 
-**Sample** : graphTitleFontColor : “#666”
+**Sample** : `graphTitleFontColor : "#666"`
 
 **See also** : graphTitle, graphTitleFontFamily, graphTitleFontSize, graphTitleFontStyle
 
@@ -270,7 +270,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : “’Arial’”
 
-**Sample** : graphTitleFontFamily : “’Arial’”
+**Sample** : `graphTitleFontFamily : "'Arial'"`
 
 **See also** : graphTitle, graphTitleFontColor, graphTitleFontSize, graphTitleFontStyle
 
@@ -286,7 +286,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Default value** : 24
 
-**Sample** : graphTitleFontSize : 18
+**Sample** : `graphTitleFontSize : 18`
 
 **See also** : graphTitle, graphTitleFontColor, graphTitleFontFamily, graphTitleFontStyle
 
@@ -300,9 +300,9 @@ __Description__ : sets  a color for the background of the canvas
 
 **Values** : any available font style(see chapter “Font Style”)
 
-**Default value** : “bold”
+**Default value** : "bold"
 
-**Sample** : graphTitleFontStyle : “bold”
+**Sample** : `graphTitleFontStyle : "bold"`
 
 **See also** : graphTitle, graphTitleFontColor, graphTitleFontFamily, graphTitleFontSize, Graph Layout
 
