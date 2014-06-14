@@ -1,0 +1,229 @@
+# Template variables
+
+Depending of the option, the template can use one or more variable in the formula.
+
+Templates are used on 3 places : <BR>
+* &nbsp;&nbsp;&nbsp;&nbsp;for presenting the Y Axis value (see option scaleLabel)
+* &nbsp;&nbsp;&nbsp;&nbsp;for presenting the inGraphData (see option inGraphDataTmpl)
+* &nbsp;&nbsp;&nbsp;&nbsp;for presenting the annotates (see option annotateLabel)
+
+
+## ScaleLabel
+
+
+For scaleLabel, only one symbolic variable can be used : “value” which present the value on the Y Axis.
+
+Example : see previous chapter.
+
+
+## inGraphDataTmpl/annotateLabel
+
+
+For inGraphDataTmpl and annotateLabel you can use much more variables. For some graph type, you can use up to 13 different variables. The variables have for name v1, v2, v3, …. V13.
+
+The signification of each variable depends of the graph type where they are used. Let’s go through all those variables for each graph type.
+
+
+### Pie/Doughnut/PolarArea
+
+* &nbsp;&nbsp;&nbsp;&nbsp;v1 : label associated to the data;
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 : data value
+* &nbsp;&nbsp;&nbsp;&nbsp;v3 : cumulated Value
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 : total of all data Value
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 : Angle in radiant
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 : percentage (=100*v2/v4)
+* &nbsp;&nbsp;&nbsp;&nbsp;v7 : X coordinate of the mid-point of thecircle;
+* &nbsp;&nbsp;&nbsp;&nbsp;v8 : Y coordinate of the mid-point of the circle;
+* &nbsp;&nbsp;&nbsp;&nbsp;v9 : inside radius 
+* &nbsp;&nbsp;&nbsp;&nbsp;v10 : outside radius of the piece of graph
+* &nbsp;&nbsp;&nbsp;&nbsp;V11 : start angle (in radiant);
+* &nbsp;&nbsp;&nbsp;&nbsp;V12 : stop angle (in radiant);
+* &nbsp;&nbsp;&nbsp;&nbsp;v13 : position in the data
+
+Example : 
+
+    var myoptions = { 
+      inGraphDataShow : true,
+      inGraphDataTmpl : "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>"
+    }
+    var datapie = [
+	{
+		value : 30,
+		color: "#D97041",
+		title : "January"
+	},
+	{
+		value : 90,
+		color: "#C7604C",
+		title : "February"
+	},
+	{
+		value : 24,
+		color: "#21323D",
+		title : "March"
+	},
+	{
+		value : 58,
+		color: "#9D9B7F",
+		title : "April"
+	},
+	{
+		value : 82,
+		color: "#7D4F6D",
+		title : "May"
+	},
+	{
+		value : 8,
+		color: "#584A5E",
+		title : "June"
+	}
+    ]
+
+
+![Pie](http://www.favomo.be/graphjs/canvas/120_Pie.png)  
+ 
+
+Associated to February, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>" : 
+“February  90 120 292 1.94 30.8 600 300 0 149.01 5.36 7.29 1”
+* &nbsp;&nbsp;&nbsp;&nbsp;V1 = February
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 = 90 (= value associated to February in the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v3 = 120 (= total of all value up to February = January (30) + February (90) )
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 = 282 (= grand total = January (30) + February (90) + March (24) + … + June(8))
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 = 1.94 (= angle in radiant of the “February” piece of chart)
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 30.8 (= percent of the graph for February = 100*v2/v4)
+* &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) = (600,300) = (X,Y) coordinate of the center of the Pie
+* &nbsp;&nbsp;&nbsp;&nbsp;v9 = 0 (=radius of the inside part (0 for Pie chart; >0 for doughnut)
+* &nbsp;&nbsp;&nbsp;&nbsp;v10 = 149.01 (=radius of the Pie chart)
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 =  5.36 (=start angle in radiant of February)
+* &nbsp;&nbsp;&nbsp;&nbsp;v12 = 7.29 (=stop angle in radiant of February)
+* &nbsp;&nbsp;&nbsp;&nbsp;v13 = 1 (= February is the second data in the series ; The first data (January has 0 for v13 value)).
+
+
+### Line/Radar
+
+
+* &nbsp;&nbsp;&nbsp;&nbsp;V1 : title associated to the line/area (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 : label associated to the data
+* &nbsp;&nbsp;&nbsp;&nbsp;v3 : data value
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 : difference between the data of previous line and the data (v3) 
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 : difference between the data (v3) and the data on next line 
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 : max value for the data
+* &nbsp;&nbsp;&nbsp;&nbsp;v7 : total of the values of the data
+* &nbsp;&nbsp;&nbsp;&nbsp;v8 : percentage ( = 100*v3/v7)
+* &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) :  (X,Y) coordinate of the point
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 : position of the line
+* &nbsp;&nbsp;&nbsp;&nbsp;v12: position of the data in the series
+
+Example : 
+
+    var dataline = {
+	labels : ["Eating","Drinking","Sleeping","Designing"],
+	datasets : [
+		{
+			fillColor : "rgba(220,0,0,0.5)",
+			strokeColor : "rgba(220,0,0,0.5)",
+			pointColor : "rgba(220,0,0,0.5)",
+			pointStrokeColor : "rgba(220,0,0,0.5)",
+			data : [90,81,98,98] ,
+			title : "Year 2014"
+		},
+		{
+			fillColor : "rgba(0,220,0,0.5)",
+			strokeColor : "rgba(0,220,0,0.5)",
+			pointColor : "rgba(0,220,0,0.5)",
+			pointStrokeColor : "rgba(0,220,0,0.5)",
+			data : [65,59,90,81] ,
+  		title : "Year 2013"
+		},
+		{
+			fillColor : "rgba(0,0,220,0.5)",
+			strokeColor : "rgba(0,0,220,0.5)",
+			pointColor : "rgba(0,0,220,0.5)",
+			pointStrokeColor : "rgba(0,0,220,0.5)",
+			data : [30,35,60,20] ,
+			title : "Year 2012"
+		}
+	]
+    }  
+
+![Line](http://www.favomo.be/graphjs/canvas/120_Line.png)  
+
+Associated to Sleeping for year 2013, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" : 
+“year 2013 Sleeping 90 -8 30 98 248 36.3 1006 61.2 1 2”
+
+* &nbsp;&nbsp;&nbsp;&nbsp;V1 = Year 2013 (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 = Sleeping (=label of  the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v3= 90 (= value associated to “sleeping” in the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 = -8 (= difference between the data of previous line (98) and the data (90)) 
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 = 30 (= difference between the data (90) and the data on next line (60)) 
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 98 (= max value for “sleeping”)
+* &nbsp;&nbsp;&nbsp;&nbsp;v7 = 248 (= total for “sleeping” = 98+90+60)
+* &nbsp;&nbsp;&nbsp;&nbsp;v8 = 36.3 (=percentage = 100*v3/v7)
+* &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) = (1006,61.2) = (X,Y) coordinate of the point
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second line of data  ; The first line (year 2012) has 0 for v11 value).
+* &nbsp;&nbsp;&nbsp;&nbsp;v12= 2 (=”sleeping” is the third data in the series)
+
+
+### Bar/StackedBar/HorizontalBar/HorizontalStackeBar
+
+
+* &nbsp;&nbsp;&nbsp;&nbsp;V1 : title associated to the bar (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 : label associated to the data
+* &nbsp;&nbsp;&nbsp;&nbsp;v3 : data value
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 : cumulated value  for the group of bar
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 : total value for the group of bar
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 : percentage (=100*v3/v5) 
+* &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) :  (X,Y) coordinate of the top left corner of the bar
+* &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) :  (X,Y) coordinate of the bottom  right corner of the bar
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 : position of the line
+* &nbsp;&nbsp;&nbsp;&nbsp;v12: position of the data in the series
+
+Example : 
+
+    var databar = {
+	labels : ["January","February","March"],
+	datasets : [
+		{
+			fillColor : ["rgba(255,0,0,0.8)","rgba(0,255,0,0.8)","rgba(0,0,255,0.8)","rgba(255,0,255,0.8)"],
+			strokeColor : ["rgba(255,0,0,1)","rgba(0,255,0,1)","rgba(0,0,255,1)","rgba(255,0,255,1)"],
+			pointColor : "rgba(220,220,220,1)",
+			pointStrokeColor : "#fff",
+			data : [65,37,80],
+			title : "Year 2014"
+		} ,
+		{
+			fillColor : ["rgba(255,0,0,0.2)","rgba(0,255,0,0.2)","rgba(0,0,255,0.2)","rgba(255,0,255,0.2)"],
+			strokeColor : ["rgba(255,0,0,1)","rgba(0,255,0,1)","rgba(0,0,255,1)","rgba(255,0,255,1)"],
+			pointColor : "rgba(151,187,205,1)",
+			pointStrokeColor : "#fff",
+			data : [60,50,40],
+			title : "Year 2013"
+		},
+		{
+			fillColor : ["rgba(255,0,0,0.2)","rgba(0,255,0,0.2)","rgba(0,0,255,0.2)","rgba(255,0,255,0.2)"],
+			strokeColor : ["rgba(255,0,0,1)","rgba(0,255,0,1)","rgba(0,0,255,1)","rgba(255,0,255,1)"],
+			pointColor : "rgba(151,187,205,1)",
+			pointStrokeColor : "#fff",
+			data : [90,27,61],
+			title : "Year 2012"
+		}
+	] 
+    } 
+
+
+![Bar](http://www.favomo.be/graphjs/canvas/120_Bar.png)  
+
+
+Associated toFebruary for year 2013, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" :  
+“year 2013 February 50 87 114 43.9 326 618 390 315 1 1”
+
+* &nbsp;&nbsp;&nbsp;&nbsp;V1 = Year 2013 (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 = February (=label of  the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v3= 50 (= value associated to “February” in the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 = 87 (= cumulated value = 50 (year 2014) + 37 (year 2013) 
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 = 114 (= total value =  50 (year 2014) + 37 (year 2013) + 27 (year 2012)) 
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 43.9 (= percentage = 100*v3/v6)
+* &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) = (326,618) = coordinate of top left corner of the rectangle
+* &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) = (390,315) = coordinate of bottom right corner of the rectangle
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second group of data  ; The first group (year 2014) has 0 for v11 value).
+* &nbsp;&nbsp;&nbsp;&nbsp;v12= 1 (=”February” is the second data in the series)
