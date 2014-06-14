@@ -147,7 +147,7 @@ __Description__ : With option inGraphDataPaddingX, you can specify the space in 
 
 **Sample** : `inGraphDataPaddingX : 6`
 
-**See also** : inGraphDataPaddingY
+**See also** : [inGraphDataPaddingY](#ingraphdatapaddingy)
 
 
 ### inGraphDataPaddingY
@@ -161,7 +161,7 @@ __Description__ : With option inGraphDataPaddingY, you can specify the space in 
 
 **Sample** : `inGraphDataPaddingY : -6`
 
-**See also** : [[inGraphDataPaddingX|#ingraphdatapaddingx]]
+**See also** : [inGraphDataPaddingX](#ingraphdatapaddingx)
 
 
 ### inGraphDataRotate
