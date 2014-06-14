@@ -37,14 +37,15 @@ In templates, you can define any valid JavaScript formula. So if you define a ne
 
 
 Example :
-
+```
    function kmtomiles(val) {
  	return(Math.round(0.6214*val));
    }
+```
 
 Your template formula could be like this : 
 
-   scaleLabel : “<%=kmtomiles(value)+” miles/h”%> 
+   `scaleLabel : "<%=kmtomiles(value)+' miles/h'%>"` 
 
 
 In the sample, we use the variable "value". The variables that can be used in templates depend of the option and are described in next chapter. 
