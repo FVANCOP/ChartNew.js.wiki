@@ -49,7 +49,10 @@ Available variables are described in chapter “Template variables”;
 
 **Default value** : The default value is different for all graph type… Try and adapt if you want 
 
-**Sample** : inGraphDataTmpl : “<%=v3%>
+**Samples** :
+* `inGraphDataTmpl : "<%=v3%>"`
+* `inGraphDataTmpl : "<%=v1%>\n<%=v4%>"` 
+You can use a `\n` for a new line
 
 **See also** : 
 
