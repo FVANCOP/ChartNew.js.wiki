@@ -33,7 +33,7 @@
 * [[Spacing Layout|100_120_Spacing_Layout]]<BR>
 
 [[10. Templates|110_Templates]]<BR>
-[[11. Templates Values|120_Template_values]]<BR>
+[[11. Templates Variables|120_Template_variables]]<BR>
 [[12. Color functions|130_color_functions]]<BR>
 [[13. Standard Values for options|140_Standard_Values]]<BR>
 [[14. Missing Values|150_Missing_Values]]<BR>
