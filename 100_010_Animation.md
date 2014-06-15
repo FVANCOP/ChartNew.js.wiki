@@ -54,7 +54,7 @@ __Description__ : the graph can be displayed at once or through an animation. Sp
 
 **See also** : [dynamicDisplay](#dynamicdisplay)
 
-Remark : for Pie, Doughnut and PolarArea graphs animateRotate and/or animateScale has to be set to true otherwise there will not be any animation for those graphs.
+Remark : for Pie, Doughnut and PolarArea graphs [animateRotate](#animaterotate) and/or [animateScale](#animatescale) has to be set to true otherwise there will not be any animation for those graphs.
 
 
 ## animationBackward
