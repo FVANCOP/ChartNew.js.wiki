@@ -18,9 +18,9 @@ __Description__ : when set to true and the option “animation” is set to true
 
 **Default value** : true
 
-**Sample** : animateRotate : true
+**Sample** : `animateRotate : true`
 
-**See also** : animateScale, animation
+**See also** : [animateScale](#animatescale), [animation](#animation)
 
 
 ## animateScale
@@ -34,9 +34,9 @@ __Description__ : when set to true and the option “animation” is set to true
 
 **Default value** : false
 
-**Sample** : animateScale : false
+**Sample** : `animateScale : false`
 
-**See also** : animateRotate, animation
+**See also** : [animateRotate](#animaterotate), [animation](#animation)
 
 
 ## animation
@@ -50,9 +50,9 @@ __Description__ : the graph can be displayed at once or through an animation. Sp
 
 **Default value** : true
 
-**Sample** : animation : true
+**Sample** : `animation : true`
 
-**See also** : dynamicDisplay
+**See also** : [dynamicDisplay](#dynamicdisplay)
 
 Remark : for Pie, Doughnut and PolarArea graphs animateRotate and/or animateScale has to be set to true otherwise there will not be any animation for those graphs.
 
@@ -62,15 +62,15 @@ Remark : for Pie, Doughnut and PolarArea graphs animateRotate and/or animateScal
 
 __Description__ : if you perform the animation more than one time, between each animation, the animation can be run backward (animationBackward : true) or not ( animationBackward : false). This option will only have an effect if animationCount is not equal to 1.
 
-Graph Type : all
+**Graph types** : all
 
 **Values** : true or false
 
 **Default value** : false
 
-**Sample** : animationBackward : true
+**Sample** : `animationBackward : true`
 
-**See also** : animationCount
+**See also** : [animationCount](#animationcount)
 
 
 ## animationCount 
@@ -82,9 +82,9 @@ Graph type : all
 
 **Values** : any positive integer (or zero)
 
-**Sample** : animationCount : 0
+**Sample** : `animationCount : 0`
 
-**See also** : onAnimationComplete
+**See also** : [onAnimationComplete](#onanimationcomplete)
 
 
 ## animationEasing
@@ -99,10 +99,10 @@ You can write your own animation; Look at the code for more details.
 Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeInOutCubic, easeInQuart, easeOutQuart, easeInOutQuart, easeInQuint, easeOutQuint, easeInOutQuint, easeInSine, easeOutSine, easeInOutSine, easeInExpo, easeOutExpo, easeInOutExpo, easeInCirc, easeOutCirc, easeInOutCirc, easeInElastic, easeOutElastic, easeInOutElastic, easeInBack, easeOutBack, easeInOutBack, easeInBounce, easeOutBounce, easeInOutBounce
 
 **Default value** : <BR>
-&nbsp;&nbsp;&nbsp;&nbsp;For Pie/Doughnut/polarArea : “easeOutBounce<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;For the other graphs : “easeOutQuart”
+&nbsp;&nbsp;&nbsp;&nbsp;For Pie/Doughnut/polarArea : "easeOutBounce"<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;For the other graphs : "easeOutQuart"
 
-**Sample** : animationEasing : “easeOutQuart”
+**Sample** : `animationEasing : "easeOutQuart"`
 
 **See also** : 
 
@@ -118,9 +118,9 @@ Graph Type: all
 
 **Default value** : 5
 
-**Sample** : animationPauseTime : 3
+**Sample** : `animationPauseTime : 3`
 
-**See also** : onAnimationComplete, animationCount
+**See also** : [onAnimationComplete](#onanimationcomplete), [animationCount](#animationcount)
 
 
 ## AnimationStartValue
@@ -134,9 +134,9 @@ Graph Type : all
 
 **Default value** : 0
 
-**Sample** : animationStep : 0.2
+**Sample** : `animationStartValue: 0.2`
 
-**See also** : animation, animationStopValue.
+**See also** : [animation](#animation), [animationStopValue](#animationstopvalue).
 
 
 ## animationSteps
@@ -152,7 +152,7 @@ __Description__ : set the number of steps in the animation.
 &nbsp;&nbsp;&nbsp;&nbsp;For Pie, Doughnut, PoloarArea : 100<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;For all other graphs : 60
 
-**Sample** : animationSteps : 60
+**Sample** : `animationSteps : 60`
 
 **See also** : 
 
@@ -160,17 +160,17 @@ __Description__ : set the number of steps in the animation.
 ## AnimationStopValue
 
 
-__Description__ : Through the animation, the graph appears step by step starting from an empty graph and evoluting to the full graph. The evolution of the animation is defined by a value that evolutates from 0 to 1. If you want to stop the animation before it completes, initialize the option animationStopValue to a value lower than 0. 
+__Description__ : Through the animation, the graph appears step by step starting from an empty graph and evoluting to the full graph. The evolution of the animation is defined by a value that evolutates from 0 to 1. If you want to stop the animation before it completes, initialize the option animationStopValue to a value lower than 1. 
 
 Graph Type : all
 
 **Values** : any real value between 0 and 1;
 
-**Default value** : 0
+**Default value** : 1
 
-**Sample** : animationStep : 0.2
+**Sample** : `animationStopValue : 0.2`
 
-**See also** : animation, animationStartValue
+**See also** : [animation](#animation), [animationStartValue](#animationstartvalue)
 
 
 ## dynamicDisplay
@@ -184,7 +184,7 @@ __Description__ : when the option “animate” is set to true, the graph is dis
 
 **Default value** : false
 
-**Sample** : dynamicDisplay : true
+**Sample** : `dynamicDisplay : true`
 
 **See also** : animate
 
