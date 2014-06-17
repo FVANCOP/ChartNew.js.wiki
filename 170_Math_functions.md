@@ -4,11 +4,13 @@
 It's possible to compute math values like standard deviation using the chart data and itegrate the value into the chart with  `annotateLabel` or `inGraphDataTmpl`. <BR>
 <BR>
 **Integrated math functions**
+
 * mean
 * varianz
 * stddev (Standard deviation)
 * cv (Coefficient of variation)
-<BR><BR>
+
+<BR>
 If you want to add the difference between the current value and the mean you can use: <BR>
 `inGraphDataTmpl: '<%=meanDif()%>'` <BR>
 If you want to have the varianz over each data point: <BR>
