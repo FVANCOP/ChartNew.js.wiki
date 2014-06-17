@@ -1,6 +1,5 @@
-[[Previous Page|150_Missing_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
+[[Previous Page|150_Missing_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-# Line Break
 
 If you want to have line break in your templates, just put a '\n' in a template concatenation.<BR>
 &nbsp;&nbsp;&nbsp;Example : `inGraphDataTmpl : "<%=v1%>\n<%=v3%>"`
@@ -34,4 +33,4 @@ If you want to have line break in a label, just put a '\n' in the label.<BR>
 Line Breaks cannot be inserted in the annotates.
 
 
-[[Previous Page|150_Missing_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|140_Standard_Values]]<BR>
+[[Previous Page|150_Missing_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|160_Line_Break]]<BR>
