@@ -10,7 +10,6 @@ It's possible to compute math values like standard deviation using the chart dat
 * stddev (Standard deviation)
 * cv (Coefficient of variation)
 
-<BR>
 If you want to add the difference between the current value and the mean you can use: <BR>
 `inGraphDataTmpl: '<%=meanDif()%>'` <BR>
 If you want to have the varianz over each data point: <BR>
