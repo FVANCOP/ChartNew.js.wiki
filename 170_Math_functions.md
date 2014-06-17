@@ -16,7 +16,7 @@ If you want to have the varianz over each data point: <BR>
 `inGraphDataTmpl: '<%=varianz()%>'` <BR>
 And it's possible to round the data using
 `inGraphDataTmpl: '<%=varianz(3)%>'` <BR>
-The default number of decimal places are `2` 
+The default number of decimal places is `2`<BR>
 `inGraphDataTmpl: '<%=varianz(2)%>'` = `inGraphDataTmpl: '<%=varianz()%>'` <BR>
 
 
