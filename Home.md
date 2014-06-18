@@ -38,6 +38,6 @@
 [[13. Standard Values for options|140_Standard_Values]]<BR>
 [[14. Missing Values|150_Missing_Values]]<BR>
 [[15. Line Break|160_Line_break]]<BR>
-[[16. Line Break|170_Math_function]]<BR>
+[[16. Math functions|170_Math_functions]]<BR>
 
 [[Previous Page|Home]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|010_Introduction]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|Home]]<BR>
