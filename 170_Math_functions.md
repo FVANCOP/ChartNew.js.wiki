@@ -48,7 +48,37 @@ var LineData = {
 	]
 }
 ```
- 
- 
+<BR>
+![image](https://cloud.githubusercontent.com/assets/4931746/3337884/2f77b360-f853-11e3-82a8-365c10a4a74b.png)
+```
+var BarData = {
+	labels : ["January","February","March","April","May","June","July"],
+	datasets : [
+		{
+			fillColor : "rgba(129, 172, 123, 0.5)",
+			strokeColor : "rgba(129, 172, 123, 1)",
+			pointColor : "rgba(129, 172, 123, 1)",
+			pointStrokeColor : "#fff",
+			drawMathDeviation: "stddev",
+			deviationStrokeColor: "#000",
+			deviationWidth: 5,
+			data :  ["60","70","75","65",,"80","0"],
+      title : "bar 1"
+		},
+		{
+			fillColor : "rgba(29, 72, 223, 0.5)",
+			strokeColor : "rgba(29, 72, 223, 1)",
+			pointColor : "rgba(29, 72, 223, 1)",
+			pointStrokeColor : "#fff",
+			drawMathLine: "mean",
+			mathLineStrokeColor: "#f00",
+			data :  [10,20,30,40,50,60,70],
+      title : "bar 2"
+		}
+	]
+} 
+``` 
+It's also possible to draw horizontal lines for the mean or some other math function.
+**Important**: It's not possible to draw a math function line which isn't horizontal for example `meanDif`.
 
 [[Previous Page|160_Line_Break]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [[Top of Page|170_Math_functions]]<BR>
