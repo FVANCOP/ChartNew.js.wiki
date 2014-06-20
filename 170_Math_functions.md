@@ -78,7 +78,7 @@ var BarData = {
 	]
 } 
 ``` 
-It's also possible to draw horizontal lines for the mean or some other math function.
+It's also possible to draw horizontal lines for the mean or some other math function.<BR>
 **Important**: It's not possible to draw a math function line which isn't horizontal for example `meanDif`.
 
 [[Previous Page|160_Line_Break]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [[Top of Page|170_Math_functions]]<BR>
