@@ -20,7 +20,34 @@ The default number of decimal places is `2`<BR>
 `inGraphDataTmpl: '<%=varianz(2)%>'` = `inGraphDataTmpl: '<%=varianz()%>'` <BR>
 
 
+## Line and Bar charts
+## Standard deviation
+![deviation](https://cloud.githubusercontent.com/assets/4931746/3306595/9639ded6-f662-11e3-92fb-02ae2909763f.png)<BR>
+It's possible to add deviation lines into line and bar charts.([math.html](../../blob/master/Samples/math.html)) <BR>
+You can specify which datasets should use a math function using `drawMathDeviation`.
+Every `deviation` has a 
+* `deviationStrokeColor` (default: `rgba(220,220,220,1)`)
+* `deviationWidth` which is the length of the horizontal lines at the top and bottopm of the vertical line
+   (default: 0px)
 
+```
+var LineData = {
+	labels : ["January","February","March","April","May","June","July"],
+	datasets : [
+		{
+			fillColor : "rgba(129, 172, 123, 0.5)",
+			strokeColor : "rgba(129, 172, 123, 1)",
+			pointColor : "rgba(129, 172, 123, 1)",
+			pointStrokeColor : "#fff",
+			drawMathDeviation: "stddev",
+			deviationStrokeColor: "#000",
+			deviationWidth: 5,
+			data : [60,70,75,65,75,80,65],
+      title : "line 1"
+		}
+	]
+}
+```
  
  
 
