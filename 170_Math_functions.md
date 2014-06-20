@@ -11,7 +11,7 @@ It's possible to compute math values like standard deviation using the chart dat
 * cv (Coefficient of variation)
 
 If you want to add the difference between the current value and a math function you can add a `Dif` after the name of the math function. For example: <BR>
-`inGraphDataTmpl: '<%=meanDif()%>'` `inGraphDataTmpl: '<%=mean()-v3%>'` <BR>
+`inGraphDataTmpl: '<%=meanDif()%>'` `inGraphDataTmpl: '<%=v3-mean()%>'` <BR>
 If you want to have the varianz over each data point: <BR>
 `inGraphDataTmpl: '<%=varianz()%>'` <BR>
 And it's possible to round the data using
