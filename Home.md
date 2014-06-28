@@ -39,5 +39,7 @@
 [[14. Missing Values|150_Missing_Values]]<BR>
 [[15. Line Break|160_Line_break]]<BR>
 [[16. Math functions|170_Math_functions]]<BR>
+[[17. Add-ins|900_Add ins]]<BR>
+* [[format.js|900_010_format.js]]
 
 [[Previous Page|Home]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|010_Introduction]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|Home]]<BR>
