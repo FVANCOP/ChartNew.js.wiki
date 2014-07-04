@@ -73,12 +73,28 @@ __Description__ : if you perform the animation more than one time, between each 
 **See also** : [animationCount](#animationcount)
 
 
+## animationByDataset
+
+
+__Description__ : By default, all datasets (see your data) are displayed simultaniously during the animation. if you prefer to see the datasets one by one, set option animationByDataset to true.
+
+**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : `animationByDataset : true`
+
+**See also** : 
+
+
 ## animationCount 
 
 
 __Description__ : by default, the animation runs one time; If you want to run the animation more than one time, set option animationCount to a value greater than one. If you set animationCount to 0, the animation will run indefinitely. At end of each animation, function defined in onAnimationComplete will be executed (if defined)
 
-Graph type : all
+**Graph type** : all
 
 **Values** : any positive integer (or zero)
 
@@ -107,6 +123,22 @@ Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeI
 **See also** : 
 
 
+## animationLeftToRight
+
+
+__Description__ : By default, in the animation, all data of a dataset (see your data) are displayed simultaniously during the animation. if you prefer that the data are displayed one by one (from the Left to the Right), set option animationLeftToRight to true.
+
+**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : `animationLeftToRight : true`
+
+**See also** : 
+
+
 ## animationPauseTime
 
 
@@ -128,7 +160,7 @@ Graph Type: all
 
 __Description__ : Through the animation, the graph appears step by step starting from an empty graph and evoluting to the full graph. The evolution of the animation is defined by a value that evolutates from 0 to 1. If you want to initialize the start of the animation to a value greater than 0, initialize the option animationStartValue to a value greater than 0. 
 
-Graph Type : all
+**Graph Type** : all
 
 **Values** : any real value between 0 and 1;
 
@@ -137,6 +169,38 @@ Graph Type : all
 **Sample** : `animationStartValue: 0.2`
 
 **See also** : [animation](#animation), [animationStopValue](#animationstopvalue).
+
+
+## animationStartWithData
+
+
+__Description__ : By default, all data are animated - If want that the first 'x' data are drawn immediately (and not in an animation) set animationStartWithData value to 'x-1' (0 <=> the first data is not animated).
+
+**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+
+**Values** : -1, 0 or a positive integer.
+
+**Default value** : -1 (<=> all data are animated).
+
+**Sample** : `animationStartWithData : 2`
+
+**See also** : [animationStartWithDataset](#animationStartWithDataset)
+
+
+## animationStartWithDataset
+
+
+__Description__ : By default, all datasets are animated - If want that the first 'x' datasets are drawn immediately (and not in an animation) set animationStartWithDataset value to 'x-1' (0 <=> the first dataset is not animated).
+
+**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+
+**Values** : -1, 0 or a positive integer.
+
+**Default value** : -1 (<=> all datasets are animated).
+
+**Sample** : `animationStartWithDataset : 2`
+
+**See also** : [animationStartWithData](#animationStartWithData)
 
 
 ## animationSteps
