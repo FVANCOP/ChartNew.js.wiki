@@ -174,13 +174,13 @@ __Description__ : Through the animation, the graph appears step by step starting
 ## animationStartWithData
 
 
-__Description__ : By default, all data are animated - If want that the first 'x' data are drawn immediately (and not in an animation) set animationStartWithData value to 'x-1' (0 <=> the first data is not animated).
+__Description__ : By default, all data are animated - If want that the animation starts at the 'x' data (and that the 'x-1' first data are not animated), set animationStartWithData value to 'x' .
 
 **Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
-**Values** : -1, 0 or a positive integer.
+**Values** : positive integer.
 
-**Default value** : -1 (<=> all data are animated).
+**Default value** : 1 (<=> all data are animated).
 
 **Sample** : `animationStartWithData : 2`
 
@@ -190,13 +190,13 @@ __Description__ : By default, all data are animated - If want that the first 'x'
 ## animationStartWithDataset
 
 
-__Description__ : By default, all datasets are animated - If want that the first 'x' datasets are drawn immediately (and not in an animation) set animationStartWithDataset value to 'x-1' (0 <=> the first dataset is not animated).
+__Description__ : By default, all datasets are animated - If want that the animation starts at the 'x' dataset (and that the 'x-1' first datasets are not animated), set animationStartWithDataset value to 'x' .
 
 **Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
-**Values** : -1, 0 or a positive integer.
+**Values** : a positive integer.
 
-**Default value** : -1 (<=> all datasets are animated).
+**Default value** : 1 (<=> all datasets are animated).
 
 **Sample** : `animationStartWithDataset : 2`
 
