@@ -176,7 +176,7 @@ __Description__ : Through the animation, the graph appears step by step starting
 
 __Description__ : By default, all data are animated - If want that the animation starts at the 'x' data (and that the 'x-1' first data are not animated), set animationStartWithData value to 'x' .
 
-**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+**Graph types** : All
 
 **Values** : positive integer.
 
