@@ -339,15 +339,15 @@ __Description__ : with option crossTextRelativePosX, you specifiy the horizontal
 
 **Sample 1** :
 
-  crossText : ["Up left","up center","up right","mid left","mid center","mid right","down left","down center","down right"],
-  crossTextRelativePosX : [1,2,3,1,2,3,1,2,3],
-  crossTextRelativePosY : [1,1,1,2,2,2,3,3,3],
+     crossText : ["Up left","up center","up right","mid left","mid center","mid right","down left","down center","down right"],
+     crossTextRelativePosX : [1,2,3,1,2,3,1,2,3],
+     crossTextRelativePosY : [1,1,1,2,2,2,3,3,3],
 
 **Sample 2** :
 
-  crossText : ["Up left","up center","up right","mid left","mid center","mid right","down left","down center","down right"],
-  crossTextRelativePosX : [0,-2,4,0,-2,4,0,-2,4],
-  crossTextRelativePosY : [0,0,0,-2,-2,-2,4,4,4],
+     crossText : ["Up left","up center","up right","mid left","mid center","mid right","down left","down center","down right"],
+     crossTextRelativePosX : [0,-2,4,0,-2,4,0,-2,4],
+     crossTextRelativePosY : [0,0,0,-2,-2,-2,4,4,4],
 
 **See also** : crossTextPosX,crossTextPosY, crossTextRelativePosX, crossTextRelativePosY
 
