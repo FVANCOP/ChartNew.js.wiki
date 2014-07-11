@@ -23,6 +23,7 @@
 * [[Annotations|100_020_Annotations]]
 * [[Axis|100_030_Axis]]
 * [[CrossText|100_040_CrossText]]
+* [[CrossImage|100_045_CrossImage]]
 * [[Format|100_050_Format]]
 * [[General Layout|100_060_General_Layout]]
 * [[Graph Layout|100_070_Graph_Layout]]
