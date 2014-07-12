@@ -31,6 +31,7 @@
 * [[Legend|100_090_Legend]]
 * [[Save to Png file|100_100_Save_to_Png]]
 * [[Scale|100_110_Scale]]
+* [[Multiple_Graphs|100_115_Multiple_Graphs]]
 * [[Spacing Layout|100_120_Spacing_Layout]]<BR>
 
 [[10. Templates|110_Templates]]<BR>
