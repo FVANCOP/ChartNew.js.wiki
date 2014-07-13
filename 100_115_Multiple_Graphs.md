@@ -142,12 +142,9 @@ Example :
         <FONT SIZE=6><B>Demo of ChartNew.js !</B></FONT>    <BR>
         <script>
         var ctx;
-        document.write("<canvas id=\"canvas_PolarArea1\" height=\""+defCanvasHeight+"\" width=\""+defCanvasWidth+"\"></canvas>");
-        document.write("<canvas id=\"canvas_PolarArea2\" height=\""+defCanvasHeight+"\" width=\""+defCanvasWidth+"\"></canvas>");
-        document.write("<canvas id=\"canvas_PolarArea3\" height=\""+defCanvasHeight+"\" width=\""+defCanvasWidth+"\"></canvas>");
-        document.write("<canvas id=\"canvas_PolarArea4\" height=\""+defCanvasHeight+"\" width=\""+defCanvasWidth+"\"></canvas>");
+        document.write("<canvas id=\"canvas_Multigraph\" height=\""+defCanvasHeight+"\" width=\""+defCanvasWidth+"\"></canvas>");
      window.onload = function() {
-         var myGraph = new Chart(document.getElementById("canvas_PolarArea1").getContext("2d"))
+         var myGraph = new Chart(document.getElementById("canvas_Multigraph").getContext("2d"))
          myGraph.Pie(mydata2,opt1,myGraph);
          myGraph.Doughnut(mydata2,opt2,myGraph);
          myGraph.Line(mydata1,opt3,myGraph);
