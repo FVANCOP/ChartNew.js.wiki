@@ -82,7 +82,7 @@ Example :
     ]
 
 
-![Pie](http://www.favomo.be/graphjs/canvas/120_Pie.png)  
+![Pie](http://fvancop.github.io/ChartNew.js/Canvas/120_Pie.png)  
  
 
 Associated to February, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>" : 
@@ -148,7 +148,7 @@ Example :
 	]
     }  
 
-![Line](http://www.favomo.be/graphjs/canvas/120_Line.png)  
+![Line](http://fvancop.github.io/ChartNew.js/Canvas/120_Line.png)  
 
 Associated to Sleeping for year 2013, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" : 
 “year 2013 Sleeping 90 -8 30 98 248 36.3 1006 61.2 1 2”
@@ -213,7 +213,7 @@ Example :
     } 
 
 
-![Bar](http://www.favomo.be/graphjs/canvas/120_Bar.png)  
+![Bar](http://fvancop.github.io/ChartNew.js/Canvas/120_Bar.png)  
 
 
 Associated toFebruary for year 2013, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" :  
