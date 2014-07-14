@@ -6,7 +6,7 @@ Through “space” options, you can adjust where elements are put on the canvas
 For all those options, the value must be a positive integer value and correspond to a number of pixels.
 
 
-![Space_1](http://www.favomo.be/graphjs/canvas/100_120_Space_1.png)
+![Space_1](http://fvancop.github.io/ChartNew.js/Canvas/100_120_Space_1.png)
 
  
 
@@ -118,7 +118,7 @@ Location: 1
 Default Value : 0
 
 
-![Space_2](http://www.favomo.be/graphjs/canvas/100_120_Space_2.png)
+![Space_2](http://fvancop.github.io/ChartNew.js/Canvas/100_120_Space_2.png)
  
 
 
@@ -236,7 +236,7 @@ Default Value : 5
 Applies only if the legend has to be displayed (option legend : true)
 
 
-![Space_3](http://www.favomo.be/graphjs/canvas/100_120_Space_3.png)
+![Space_3](http://fvancop.github.io/ChartNew.js/Canvas/100_120_Space_3.png)
 
  
 
@@ -292,7 +292,7 @@ Applies only for graphs with X axis.
 This value is the minimum space required between x labels.
 
 
-![Space_4](http://www.favomo.be/graphjs/canvas/100_120_Space_4.png)
+![Space_4](http://fvancop.github.io/ChartNew.js/Canvas/100_120_Space_4.png)
  
 
 ## yAxisLabelSpaceLeft
