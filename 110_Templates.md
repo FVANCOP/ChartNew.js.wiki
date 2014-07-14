@@ -16,7 +16,7 @@ Examples :
 If you specify this value for the scaleLabel options of the line chart, the graph will appear like this : 
 
 
-![Line](http://www.favomo.be/graphjs/canvas/110_Line.png)  
+![Line](http://fvancop.github.io/ChartNew.js/Canvas/110_Line.png)  
  
 
 You can see that “km/h” sign has been displayed behind each number on the Y-Axis.
@@ -30,7 +30,7 @@ Defining the following template, will display the graph in ‘miles/h’.
     scaleLabel : "<%=(Math.round(0.6214*value)).toString()+' miles/h'%>"
 
 
-![Line_2](http://www.favomo.be/graphjs/canvas/110_Line_2.png)  
+![Line_2](http://fvancop.github.io/ChartNew.js/Canvas/110_Line_2.png)  
 
 
 In templates, you can define any valid JavaScript formula. So if you define a new function, you can use your function in your template formula. 
