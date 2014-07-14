@@ -36,7 +36,7 @@ Example :
 	]
     }
 
-![Line](http://www.favomo.be/graphjs/canvas/150_Line.png)
+![Line](http://fvancop.github.io/ChartNew.js/Canvas/150_Line.png)
 
 
 Attention : do not specify a missing value as two (double) quotes :’’ and “” are considered as a zero value.
