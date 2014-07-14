@@ -4,7 +4,7 @@
 
 With ChartNew.js, it is possible to draw more than one graph in the same canvas.
 
-![MultiGraph](http://www.favomo.be/graphjs/canvas/100_115_MultiGraph.png)
+![MultiGraph](http://fvancop.github.io/ChartNew.js/Canvas/100_115_MultiGraph.png)
 
 When multiple graphs are drawn on a canvas, the option savePgn cannot be used.
 
