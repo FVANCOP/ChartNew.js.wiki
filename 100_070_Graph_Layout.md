@@ -136,9 +136,9 @@ __Description__ : with option barDatasetSpacing, you can define the free space a
 
 __Description__ : in line graph, you can round the lines between two points or drawn line segments. Use option bezierCurve for defining your choice.
 
-![Line](http://www.favomo.be/graphjs/canvas/100_070_Line.png)
+![Line](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Line.png)
 
-![Line_2](http://www.favomo.be/graphjs/canvas/100_070_Line_2.png)
+![Line_2](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Line_2.png)
       
 
 **Graph types** : line
@@ -157,9 +157,9 @@ __Description__ : in line graph, you can round the lines between two points or d
 
 __Description__ : in line graph, the space between the X Axis (on position 0) can be filled or not. In radar graph, the area can be filled or not. 
 
-![Line_3](http://www.favomo.be/graphjs/canvas/100_070_Line_3.png)
+![Line_3](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Line_3.png)
        
-![Line_4](http://www.favomo.be/graphjs/canvas/100_070_Line_4.png)
+![Line_4](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Line_4.png)
 
 
 **Graph types** : line,radar
@@ -344,7 +344,7 @@ __Description__ : In line and radar charts, a circle is displayed at each (x,y) 
 
 __Description__ : in radar charts, the value associated to the data are displayed in the graph (in following **Sample** : January, February, … July). Specify the color of the font of those labels with option pointLabelFontColor. 
 
-![Radar](http://www.favomo.be/graphjs/canvas/100_070_Radar.png)
+![Radar](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Radar.png)
 
 
 **Graph types** : radar 
@@ -427,7 +427,7 @@ __Description__ : The radius of the pie/doughtnut is computed. If you want to in
 
 __Description__ : The labels on the X axis can be rotate. In following sample, the labels have been rotate with an angle of 45 degres.
 
-![Line_5](http://www.favomo.be/graphjs/canvas/100_070_Line_5.png)
+![Line_5](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Line_5.png)
 
 
 **Graph types** : line, bar, horizontalBar, stackedBar, horizontalStackedBar
@@ -495,9 +495,9 @@ __Description__ : each piece of graph in Pie/Doughnut/PolarArea graphs are round
 __Description__ : by default, the border of the first data of pie/doughnut/polarArea/radar is displayed at the vertical position (angle of 90 degres). With option startAngle, you can decide the starting angle for the border of the first data.
 In this samples, on the right the startAngle is 90 degres; on the left, the startAngle is 0 degres.
 
-![Pie](http://www.favomo.be/graphjs/canvas/100_070_Pie.png)
+![Pie](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Pie.png)
 
-![Pie_2](http://www.favomo.be/graphjs/canvas/100_070_Pie_2.png)
+![Pie_2](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Pie_2.png)
        
 
 **Graph types** : Pie, DoughNut, polarArea, radar
