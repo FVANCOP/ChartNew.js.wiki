@@ -231,4 +231,4 @@ Associated toFebruary for year 2013, the in graph data displays following inform
 * &nbsp;&nbsp;&nbsp;&nbsp;v12= 1 (=”February” is the second data in the series)
 
 
-[[Previous Page|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|130_color_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|120_Template_values]]<BR>
+[[Previous Page|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|130_color_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|120_Template_variables]]<BR>
