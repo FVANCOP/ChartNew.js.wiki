@@ -6,13 +6,13 @@ By default, you get a graph, but you can change options in order to produce a gr
 
 For instance, by default, a pie chart appears like this : 
 
-![Pie](http://www.favomo.be/graphjs/canvas/080_Pie.png)
+![Pie](http://fvancop.github.io/ChartNew.js/Canvas/080_Pie.png)
 
 Difficult to read such a graph…. : what is the meaning of each color ?????
 
 With specific options, you can get the following graph that is more readable.
 
-![Pie2](http://www.favomo.be/graphjs/canvas/080_Pie_2.png)
+![Pie2](http://fvancop.github.io/ChartNew.js/Canvas/080_Pie_2.png)
 
 With options, you can change lot of things in your graph : draw a legend, a title, a footnote, a border; change the layout and lot of other things that you will discover.
 
