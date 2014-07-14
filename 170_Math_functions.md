@@ -22,7 +22,7 @@ The default number of decimal places is `2`<BR>
 
 ## Line and Bar charts
 ## Standard deviation
-![deviation](https://cloud.githubusercontent.com/assets/4931746/3306595/9639ded6-f662-11e3-92fb-02ae2909763f.png)<BR>
+![deviation](fvancop.github.io/ChartNew.js/Canvas/170_Line.png)<BR>
 It's possible to add deviation lines into line and bar charts.([math.html](../../blob/master/Samples/math.html)) <BR>
 You can specify which datasets should use a math function using `drawMathDeviation`.
 Every `deviation` has a 
