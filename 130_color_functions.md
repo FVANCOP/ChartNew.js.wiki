@@ -38,7 +38,7 @@ In your bar chart, you want to assign the color “RED” to the bars for which 
     }
 
  
-![Bar](http://www.favomo.be/graphjs/canvas/130_Bar.png)
+![Bar](http://fvancop.github.io/ChartNew.js/Canvas/130_Bar.png)
 
 
 When a function is assigned for defining the color, the function will be called for each displayed area.
@@ -83,7 +83,7 @@ For instance, we adapt previous sample like this:
     }
 
 
-![Bar_2](http://www.favomo.be/graphjs/canvas/130_Bar_2.png)
+![Bar_2](http://fvancop.github.io/ChartNew.js/Canvas/130_Bar_2.png)
 
  
 
@@ -105,7 +105,7 @@ The second parameter is the pointer to the data and the third parameter the poin
 “i” and “j”are associated to the data currently displayed. In following graph, the value of “i” and “j” are displayed in the graph.
 
 
-![Bar_3](http://www.favomo.be/graphjs/canvas/130_Bar_3.png)
+![Bar_3](http://fvancop.github.io/ChartNew.js/Canvas/130_Bar_3.png)
 
 
 
@@ -163,7 +163,7 @@ In this sample, during the animation the red and green colors will vary from tra
     ]
 
 
-![Pie](http://www.favomo.be/graphjs/canvas/130_Pie.png)
+![Pie](http://fvancop.github.io/ChartNew.js/Canvas/130_Pie.png)
 
 
 ## Parameter 7 : value
