@@ -9,9 +9,9 @@ Through options, you can : <BR>
 
 Samples : 
      
-![Line](http://www.favomo.be/graphjs/canvas/100_080_Line.png)
+![Line](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Line.png)
 
-![Pie](http://www.favomo.be/graphjs/canvas/100_080_Pie.png)
+![Pie](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Pie.png)
 
 
 For the explanations of the  “In Graph Data” options, we will proceed differently. First, the general options associated to the layout of the displayed text will be explained. Then, per graph type, all options than set the place of the text in the graph will be explained.
@@ -126,14 +126,14 @@ Graph type : all
 ## In Graph Data position for “Line” graph
 
 
-![Line_2](http://www.favomo.be/graphjs/canvas/100_080_Line_2.png)
+![Line_2](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Line_2.png)
  
 
 Associated to each point on the line, “in graph data” will be displayed. 
 First of all, through the options inGraphDataPaddingX and inGraphDataPaddingY, you specify a location in reference to the point on the line. This location will be called the “In Graph Position”. This position is a pixel on your canvas.
  
 
-![Line_3](http://www.favomo.be/graphjs/canvas/100_080_Line_3.png)
+![Line_3](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Line_3.png)
 
 
 ### inGraphDataPaddingX
@@ -209,7 +209,7 @@ __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you 
 ## In Graph Data position for “Bar”/”HorizontalBar”/”StackedBar”/”HorizontalStackedBar” graph
 
 
-![Bar](http://www.favomo.be/graphjs/canvas/100_080_Bar.png)
+![Bar](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Bar.png)
  
 
 Associated to each bar in the graph, “in graph data” will be displayed. 
@@ -217,7 +217,7 @@ First of all, through the options inGraphDataXposition and inGraphDataYPosition 
 “Bar”, “StackedBar”, “HorizontalBar” and “HorizontalStackedBar” have the same parameters for “In Graph Data” but have different default values.
 
 
-![Bar_2](http://www.favomo.be/graphjs/canvas/100_080_Bar_2.png)
+![Bar_2](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Bar_2.png)
 
 
 ### inGraphDataXPosition
@@ -345,7 +345,7 @@ Associated to each piece of cake in the graph, “in graph data” will be displ
 First of all, through the options inGraphDataAnglePosition and inGraphDataRadiusPosition (and inGraphDataPaddingAngle and inGraphDataPaddingRadius), you specify a location in reference to the piece of cake. This location will be called the “In Graph Position”. This position is a pixel on your canvas.
 “Pie”, “DoughNut” and “PolarArea” have the same parameters for “In Graph Data” and the same default values.
 
-![Pie_2](http://www.favomo.be/graphjs/canvas/100_080_Pie_2.png)
+![Pie_2](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Pie_2.png)
 
 
 ### inGraphDataAnglePosition
@@ -428,7 +428,7 @@ Example :
 	inGraphDataFontColor : “white”
 
 
-![Pie_3](http://www.favomo.be/graphjs/canvas/100_080_Pie_3.png)
+![Pie_3](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Pie_3.png)
 
  
 **Default value** : 0 (<=> no rotation)
@@ -459,7 +459,7 @@ Example :
  	footNoteSpaceBefore : 40,
  	inGraphDataTmpl: "<%=v1%>"
 
-![Pie_4](http://www.favomo.be/graphjs/canvas/100_080_Pie_4.png)
+![Pie_4](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Pie_4.png)
 
  
 “to-center” <=> “left” for the pieces of cakes on the right and “right” for the pieces of cakes on the right.
@@ -478,7 +478,7 @@ Example :
 	footNoteSpaceBefore : 0 ,
 	inGraphDataTmpl: "<%=v1%>"
 
-![Pie_5](http://www.favomo.be/graphjs/canvas/100_080_Pie_5.png)
+![Pie_5](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Pie_5.png)
 
 
 **Default value** : "off-center"
