@@ -10,14 +10,14 @@ The most important option is “crossImage” (the first option explained here a
 
 Example : 
 
-    crossImage=[“V1”,”V2”,”V3”];
+    crossImage=[V1,V2,V3];
     crossImageAngle=[0];
     crossImageRelativePosX=[0,2];
     crossImageRelativePosY=[0,1,2,3];
 
 This will be similar as : 
 
-    crossImage=[“V1”,”V2”,”V3”];
+    crossImage=[V1,V2,V3];
     crossImageAngle=[0,0,0];
     crossImageRelativePosX=[0,2,2];
     crossImageRelativePosY=[0,1,2];
@@ -102,11 +102,11 @@ If the assigned value is “default”, the position will depend on the paramete
 
 
 __Description__ :  Each crossImage can be displayed at each iteration or at a specific iteration of the animation.
-If you specify “all”, the image will be displayed at each iteration; if you specify “first”, the image will be displayed at first iteration; If you specify “last”, the image will be displayed at last iteration; If you specify a number, the image will be displayed at this iteration of the animation. If you specify "before", the image will be drawn at the very beginning of the procedure (before the printing of the titles, legend and labels (see - special case : drawing a background image).
+If you specify “all”, the image will be displayed at each iteration; if you specify “first”, the image will be displayed at first iteration; If you specify “last”, the image will be displayed at last iteration; If you specify a number, the image will be displayed at this iteration of the animation. If you specify "background", the image will be drawn at the very beginning of the procedure (before the printing of the titles, legend and labels (see - special case : drawing a background image).
 
 **Graph types** : All
 
-**Values** : “all”, “first”, “last”, "before" or an integer.
+**Values** : “all”, “first”, “last”, "background" or an integer.
 
 **Default value** : [“all”]
 
@@ -206,11 +206,11 @@ Example : see crossTextRelativePosY sample in previous chapter.
 
 ## special case : drawing a background image
 
-If you want to draw a background image for your graph, you have to specify "animation:false", the value for the crossImageIter option has to be "before" and the option for crossImageOverlay has to be false.
+If you want to draw a background image for your graph, you have to specify "animation:false", the value for the crossImageIter option has to be "background" and the option for crossImageOverlay has to be false.
 
 Example : 
      crossImage : [backgroundimg],
-     crossImageIter : ["before"],
+     crossImageIter : ["background"],
      crossImageOverlay : [false],
      animation : false,
 
