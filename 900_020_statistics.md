@@ -124,19 +124,30 @@ This gives statistical value for the whole data. If the data are in the form of 
 
 \<data\>.stats.col_<statistic>[j] -> \<statistic\> for the data in \<data\>.datasets[*].data[j].
 
-Example : From previous example, following statistics are also available : 
-    mydata1.datasets[i].stats.mean (for i=0-\>1)
-    mydata1.datasets[i].stats.count_all (for i=0-\>1)
-    mydata1.datasets[i].stats.count_missing (for i=0-\>1)
+Example : From previous example, following statistics are also available : <BR>
+
+    mydata1.datasets[i].stats.mean (for i=0->1)
+    mydata1.datasets[i].stats.count_all (for i=0->1)
+    mydata1.datasets[i].stats.count_missing (for i=0->1)
     (...)
-    mydata1.stats.col_mean[j] (for j=0-\>5)
-    mydata1.stats.col_count_all[j] (for j=0-\>5)
-    mydata1.stats.count_missing[j] (for j=0-\>5)
+    mydata1.stats.col_mean[j] (for j=0->5)
+    mydata1.stats.col_count_all[j] (for j=0->5)
+    mydata1.stats.count_missing[j] (for j=0->5)
     (...)
 
 
 
 ## replacement in your data/options
+
+Those computed statistics can be used through JS programs, but can also be substitied directly in your data and your options !
+
+All statistical values surrounded by "#" in your data or in your options will be replaced bye the corresponding value.
+
+Example : if you want to put the mean value in your footnote, process like this for the footNote option :<BR> 
+     footNote : "computed mean : #MEAN#",
+ 
+=> #MEAN# will be replaced by the real computed mean value.
+
 
 
 
