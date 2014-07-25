@@ -59,7 +59,7 @@ interquantile_range=Q75-Q50
 
 ## How to compute the statistical values
 
-If you want to compute the statistal value listed in previous chapter, include the "Add-ins\stats.js" module and call the "stats" function with parameter data and config.
+If you want to compute the statistal value listed in previous chapter, include the "Add-ins\stats.js" module and call the "stats" function with the parameters data and config.
 
      <SCRIPT src='..\Add-ins\stats.js'></script>
      (...)
@@ -73,11 +73,11 @@ If you want to compute the statistal value listed in previous chapter, include t
      stats(mydata1,statOptions);
      </SCRIPT>
 
-When the "stats(<data>,<options>) has been called, the following values are available : 
+When the "stats(\<data\>,\<options\>) has been called, the following values are available : 
 
-<data>.stats.<statistic> where <statistic> is a value listed in previous chapter.
+\<data\>.stats.\<statistic\> where \<statistic\> is one of the value listed in previous chapter.
 
-For instance, <data>.stats.mean, <data>.stats.variance, ... are available.
+For instance, \<data\>.stats.mean, \<data\>.stats.variance, ... are available.
 
 Example : 
 
@@ -117,6 +117,14 @@ When executed the following values are available :
      mydata1.stats.mean;
      mydata1.stats.variance;
      (...)
+
+This gives statistical value for the whole data. If the data are in the form of data for Lines/Bars/Stacked Bars charts other values are also available :<BR>
+
+\<data\>.datasets[i].stats.<statistic> -> <statistic> for the data in \<data\>.datasets[i].data[*].
+
+\<data\>.stats.col_<statistic>[j] -> <statistic> for the data in \<data\>.datasets[*].data[j].
+
+
 
 
 
