@@ -120,11 +120,19 @@ When executed the following values are available :
 
 This gives statistical value for the whole data. If the data are in the form of data for Lines/Bars/Stacked Bars charts other values are also available :<BR>
 
-\<data\>.datasets[i].stats.<statistic> -> <statistic> for the data in \<data\>.datasets[i].data[*].
+\<data\>.datasets[i].stats.<statistic> -> \<statistic\> for the data in \<data\>.datasets[i].data[*].
 
-\<data\>.stats.col_<statistic>[j] -> <statistic> for the data in \<data\>.datasets[*].data[j].
+\<data\>.stats.col_<statistic>[j] -> \<statistic\> for the data in \<data\>.datasets[*].data[j].
 
-
+Example : From previous example, following statistics are also available : 
+    mydata1.datasets[i].stats.mean (for i=0-\>1)
+    mydata1.datasets[i].stats.count_all (for i=0-\>1)
+    mydata1.datasets[i].stats.count_missing (for i=0-\>1)
+    (...)
+    mydata1.stats.col_mean[j] (for j=0-\>5)
+    mydata1.stats.col_count_all[j] (for j=0-\>5)
+    mydata1.stats.count_missing[j] (for j=0-\>5)
+    (...)
 
 
 
