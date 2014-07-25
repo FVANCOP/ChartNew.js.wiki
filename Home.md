@@ -43,5 +43,7 @@
 [[16. Math functions|170_Math_functions]]<BR>
 [[17. Add-ins|900_Add ins]]<BR>
 * [[format.js|900_010_format.js]]
+* [[Stats.js|900_020_statistics.js]]
+
 
 [[Previous Page|Home]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|010_Introduction]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|Home]]<BR>
