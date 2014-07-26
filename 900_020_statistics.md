@@ -192,7 +192,8 @@ If you want to substitute a "column" statistic, put the "DATA_" prefix in front 
     Example: #DATA_MEAN(2)# will be subsituted by the value of data.stats_col_mean[2] 
 
 This is a very good sample : (available in the samples directory).
- 
+
+In the data part, when the you refers to a dataset or column statistic, you don't have to specify the dataset or the column if it refers to the dataset/column where the replacement has to be done. 
 
 ![bar](http://fvancop.github.io/ChartNew.js/Canvas/900_020_bar.png)
 
