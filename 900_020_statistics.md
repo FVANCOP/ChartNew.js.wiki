@@ -122,7 +122,7 @@ This gives statistical value for the whole data. If the data are in the form of 
 
 \<data\>.datasets[i].stats.<statistic> -> \<statistic\> for the data in \<data\>.datasets[i].data[*].
 
-\<data\>.stats.col_<statistic>[j] -> \<statistic\> for the data in \<data\>.datasets[*].data[j].
+\<data\>.stats.data_<statistic>[j] -> \<statistic\> for the data in \<data\>.datasets[*].data[j].
 
 Example : From previous example, following statistics are also available : <BR>
 
@@ -130,9 +130,9 @@ Example : From previous example, following statistics are also available : <BR>
     mydata1.datasets[i].stats.count_all (for i=0->1)
     mydata1.datasets[i].stats.count_missing (for i=0->1)
     (...)
-    mydata1.stats.col_mean[j] (for j=0->5)
-    mydata1.stats.col_count_all[j] (for j=0->5)
-    mydata1.stats.count_missing[j] (for j=0->5)
+    mydata1.stats.data_mean[j] (for j=0->5)
+    mydata1.stats.data_count_all[j] (for j=0->5)
+    mydata1.stats.data_count_missing[j] (for j=0->5)
     (...)
 
 The function disp_stats(data) can be used to print all computed statistics.
@@ -189,7 +189,7 @@ If you want to substitute a "dataset" statistic, put the "DS_" prefix in front o
 
 If you want to substitute a "column" statistic, put the "DATA_" prefix in front of the stat and specify the column between parenthesis.
 
-    Example: #DATA_MEAN(2)# will be subsituted by the value of data.stats_col_mean[2] 
+    Example: #DATA_MEAN(2)# will be subsituted by the value of data.stats.data_mean[2] 
 
 In the data part, when the you refers to a dataset or column statistic, you don't have to specify the dataset or the column if it refers to the dataset/column where the replacement has to be done. 
 
