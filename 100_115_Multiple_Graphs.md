@@ -174,5 +174,6 @@ __Description__: If you want to put multiple graph on a single canvas, you have 
 
 **See also**: spaceTop, spaceLeft, spaceRight, spaceBottom, crossText.
 
+Remark : if you want to refresh a multigraph (option multiGraph = true) canvas with new data and if the option annotateDiplay is set to true, you will have problem . In order to avoid problems with the annotate, you should redraw the full canvas and, before you redraw the data, call the function "clearAnnotate(<canvas_id>);".
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_110_Scale]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_120_Spacing_Layout]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_115_Multiple_Graphs]]<BR>
