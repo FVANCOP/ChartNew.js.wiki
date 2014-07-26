@@ -57,7 +57,7 @@ median=Q50
 * Interquantile_range<BR>
 interquantile_range=Q75-Q50
 
-## How to compute the statistical values
+## How to compute the statistical values with the stat.js Add-ins ?
 
 If you want to compute the statistal value listed in previous chapter, include the "Add-ins\stats.js" module and call the "stats" function with the parameters data and config.
 
