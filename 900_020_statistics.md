@@ -135,18 +135,69 @@ Example : From previous example, following statistics are also available : <BR>
     mydata1.stats.count_missing[j] (for j=0->5)
     (...)
 
+The function disp_stats(data) can be used to print all computed statistics.
+
+     <SCRIPT src='..\Add-ins\stats.js'></script>
+     <SCRIPT>
+     var mydata1= {
+	labels : ["January","February","March","April","May","June"],
+	datasets : [
+		{
+			fillColor : "rgba(220,220,220,0.5)",
+			strokeColor : "rgba(220,220,220,1)",
+			pointColor : "rgba(220,220,220,1)",
+			pointStrokeColor : "#fff",
+			data : [7,10,15,15,13,8],
+                        title : "Europe"
+		},
+		{
+			fillColor : "rgba(151,187,205,0.5)",
+			strokeColor : "rgba(151,187,205,1)",
+			pointColor : "rgba(151,187,205,1)",
+			pointStrokeColor : "#fff",
+			data : [10,13,12,15,8,15],
+                        title : "North-America"
+		}
+     };
+     var statOptions = {
+           canvasBorders : true
+     };
+     stats(mydata1,statOptions);
+     </SCRIPT>
+     <html>
+     <body>
+     <script>disp_stats(mydata1);</script>
+     </body>
+     </html>
+
 
 
 ## replacement in your data/options
 
-Those computed statistics can be used through JS programs, but can also be substitied directly in your data and your options !
-
-All statistical values surrounded by "#" in your data or in your options will be replaced bye the corresponding value.
+Those computed statistics can be used through JS programs, but can also be used in your data and your options : all statistical values surrounded by "#" in your data or in your options will be replaced bye the corresponding value.
 
 Example : if you want to put the mean value in your footnote, process like this for the footNote option :<BR> 
      footNote : "computed mean : #MEAN#",
  
-=> #MEAN# will be replaced by the real computed mean value.
+=> the stat function will replace #MEAN# by the real computed mean value.
+
+You can also specify "templates" in your data/options if you want to compute another value based on one or more statistic.
+
+If you want to substitute a "dataset" statistic, put the "DS_" prefix in front of the stat and specify the dataset between parenthesis.
+
+    Example: #DS_MEAN(2)# will be subsituted by the value of data.datasets[2].stats.mean 
+
+If you want to substitute a "column" statistic, put the "DATA_" prefix in front of the stat and specify the column between parenthesis.
+
+    Example: #DATA_MEAN(2)# will be subsituted by the value of data.stats_col_mean[2] 
+
+This is a very good sample : (available in the samples directory).
+ 
+
+
+
+
+
 
 
 
