@@ -57,6 +57,36 @@ median=Q50
 * Interquantile_range<BR>
 interquantile_range=Q75-Q50
 
+* linear_regression_b0 and linear_regression_b1<BR>
+The stats module compute the line that best fits a distribution of points - This is known has "linear regression". The line that best fits a distribution of point will be represented by the function :<BR> 
+   linear_regression_b0 + linear_regression_b1 * X<BR>
+<BR>
+To compute those two values, other intermediate values have to be computed; The values listed here after are used to compute those two values.<BR>
+<BR>
+linear regression is only computed for the line extended structure (see : [[070_010_Line|070_010_Line]])<BR>
+
+* linear_regression_count_xPos<BR> 
+Number of couple of data (x,y) taken in account for the computation of the other linear regression statistics
+
+* linear_regression_sum_xPos<BR>
+Sum of the xPos values used to compute the linear regression 
+
+* linear_regression_sum_data<BR>
+Sum of the data values used to compute the linear regression 
+
+* linear_regression_mean_xPos<BR>
+linear_regression_mean_xPos=linear_regression_sum_xPos/linear_regression_count_xPos
+
+* linear_regression_mean_data<BR>
+linear_regression_mean_data=linear_regression_sum_data/linear_regression_count_xPos
+
+* linear_regression_covariance<BR>
+Covariance of the couple of data (x,y) 
+
+* linear_regression_variance<BR>
+Variance of the couple of data (x,y) 
+
+
 ## How to compute the statistical values with the stat.js Add-ins ?
 
 If you want to compute the statistal value listed in previous chapter, include the "Add-ins\stats.js" module and call the "stats" function with the parameters data and config.
