@@ -61,6 +61,9 @@ interquantile_range=Q75-Q50
 The stats module compute the line that best fits a distribution of points - This is known has "linear regression". The line that best fits a distribution of point will be represented by the function :<BR> 
    linear_regression_b0 + linear_regression_b1 * X<BR>
 <BR>
+![regression_line](http://fvancop.github.io/ChartNew.js/Canvas/900_020_regression_line.png)<BR>
+The program associated to this graph is available at https://github.com/FVANCOP/ChartNew.js/Samples/plot_graph.html<BR>
+<BR>
 To compute those two values, other intermediate values have to be computed; The values listed here after are used to compute those two values.<BR>
 <BR>
 linear regression is only computed for the line extended structure (see : [[070_010_Line|070_010_Line]])<BR>
