@@ -46,9 +46,11 @@ skewness=count_not_missing*sum_pow3_diff_mean/((standard_deviation_estimation^3)
 * Kurtosis<BR>
 kurtosis= count_not_missing*(count_not_missing+1)*sum_pow4_diff_mean)/((standard_deviation_estimation^4)*(count_not_missing-1)*(count_not_missing-2)*(count_not_missing-3))-3*(count_not_missing-1)^2/((count_not_missing-2)*(count_not_missing-3))   
 
-
 * coefficient_variation<BR>
 coefficient_variation=standard_deviation_estimation/mean;
+
+* student_t_test
+student_t_test=mean/(standard_deviation_estimation/square root(count_not_missing))
 
 * minimum<BR>
 minimum of the values
