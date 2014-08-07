@@ -22,6 +22,12 @@ mean = sum / count_not_missing;
 * sum_square_diff_mean<BR>
 sum_square_diff_mean=sum of the (values-mean)^2 
 
+* sum_pow3_diff_mean<BR>
+sum_pow3_diff_mean=sum of the (values-mean)^2 
+
+* sum_pow4_diff_mean<BR>
+sum_pow3_diff_mean=sum of the (values-mean)^4 
+
 * variance<BR>
 variance=sum_square_diff_mean/count_not_missing
 
@@ -33,6 +39,16 @@ standard_deviation_estimation=square root(sum_square_diff_mean/(count_not_missin
 
 * standard_error_mean<BR>
 standard_error_mean=square root(sum_square_diff_mean) / count_not_missing;
+
+* Skewness<BR>
+skewness=count_not_missing*sum_pow3_diff_mean/((standard_deviation_estimation^3)*(count_not_missing-1)*(count_not_missing-2))
+
+* Kurtosis<BR>
+kurtosis= count_not_missing*(count_not_missing+1)*sum_pow4_diff_mean)/((standard_deviation_estimation^4)*(count_not_missing-1)*(count_not_missing-2)*(count_not_missing-3))-3*(count_not_missing-1)^2/((count_not_missing-2)*(count_not_missing-3))   
+
+
+* coefficient_variation<BR>
+coefficient_variation=standard_deviation_estimation/mean;
 
 * minimum<BR>
 minimum of the values
