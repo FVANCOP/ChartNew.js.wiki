@@ -221,6 +221,22 @@ Sample: defaultFillColor : “green”
 **See also** : defaultFillColor
 
 
+## extrapolateMissingData
+
+
+Description: When there are missing values in line graphs, the not missing points are linked; If you prefer that points between missing values are not linked, set option "extrapolateMissingData : false" 
+
+**Graph types** : line
+
+**Values** : true or false
+
+**Default value** : true
+
+Sample: extrapolateMissingData : false
+
+**See also** : https://github.com/FVANCOP/ChartNew.js/wiki/150_Missing_Values
+
+
 ## graphMax
 
 
