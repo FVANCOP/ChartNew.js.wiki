@@ -41,4 +41,6 @@ Example :
 
 Attention : do not specify a missing value as two (double) quotes :’’ and “” are considered as a zero value.
 
+If you prefer that points between missing values are not linked, set option "extrapolateMissingData : false" 
+
 [[Previous Page|140_Standard_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|160_Line_Break]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|150_Missing_Values]]<BR>
