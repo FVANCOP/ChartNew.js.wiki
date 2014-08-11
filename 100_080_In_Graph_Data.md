@@ -16,6 +16,37 @@ Samples :
 
 For the explanations of the  “In Graph Data” options, we will proceed differently. First, the general options associated to the layout of the displayed text will be explained. Then, per graph type, all options than set the place of the text in the graph will be explained.
 
+## Contents
+* [General options](#general-options)
+    * [inGraphDataShow](#ingraphdatashow)
+    * [inGraphDataTmpl](#ingraphdatatmpl)
+    * [inGraphDataFontColor](#ingraphdatafontcolor)
+    * [inGraphDataFontFamily](#ingraphdatafontfamily)
+    * [inGraphDataFontSize](#ingraphdatafontsize)
+    * [inGraphDataFontStyle](#ingraphdatafontstyle)
+* [In Graph Data position for “Line” graph](#in-graph-data-position-for-line-graph)
+    * [inGraphDataPaddingX](#ingraphdatapaddingx)
+    * [inGraphDataPaddingY](#ingraphdatapaddingy)
+    * [inGraphDataRotate](#ingraphdatarotate)
+    * [inGraphDataAlign](#ingraphdataalign)
+    * [inGraphDataVAlign](#ingraphdatavalign)
+* [In Graph Data position for “Bar”/”HorizontalBar”/”StackedBar”/”HorizontalStackedBar” graph](#in-graph-data-position-for-barhorizontalbarstackedbarhorizontalstackedbar-graph)
+    * [inGraphDataXPosition](#ingraphdataxposition)
+    * [inGraphDataYPosition](#ingraphdatayposition)
+    * [inGraphDataPaddingX](#ingraphdatapaddingx)
+    * [inGraphDataPaddingY](#ingraphdatapaddingy)
+    * [inGraphDataRotate](#ingraphdatarotate)
+    * [inGraphDataAlign](#ingraphdataalign)
+    * [inGraphDataVAlign](#ingraphdatavalign)
+* [In Graph Data position for “Pie”/”DoughtNut”/”PolarArea” graph](#in-graph-data-position-for-piedoughtnutpolararea-graph)
+    * [inGraphDataAnglePosition](#ingraphdataangleposition)
+    * [inGraphDataRadiusPosition](#ingraphdataradiusposition)
+    * [inGraphDataPaddingAngle](#ingraphdatapaddingangle)
+    * [inGraphDataPaddingRadius](#ingraphdatapaddingradius)
+    * [inGraphDataRotate](#ingraphdatarotate)
+    * [inGraphDataAlign](#ingraphdataalign)
+    * [inGraphDataVAlign](#ingraphdatavalign)
+* [In Graph Data position for “radar” graph](#in-graph-data-position-for-radar-graph)
 
 ## General options
 
