@@ -2,9 +2,45 @@
 
 # Spacing Layout
 
+
 Through “space” options, you can adjust where elements are put on the canvas.
 For all those options, the value must be a positive integer value and correspond to a number of pixels.
 
+## Contents
+* [footNoteSpaceAfter](#footnotespaceafter)
+* [footNoteSpaceBefore](#footnotespacebefore)
+* [graphSpaceAfter](#graphspaceafter)
+* [graphSpaceBefore](#graphspacebefore)
+* [graphSubTitleSpaceAfter](#graphsubtitlespaceafter)
+* [graphSubTitleSpaceBefore](#graphsubtitlespacebefore)
+* [graphTitleSpaceAfter](#graphtitlespaceafter)
+* [graphTitleSpaceBefore](#graphtitlespacebefore)
+* [spaceBottom](#spacebottom)
+* [spaceLeft](#spaceleft)
+* [spaceRight](#spaceright)
+* [spaceTop](#spacetop)
+* [legendBordersSpaceAfter](#legendbordersspaceafter)
+* [legendBordersSpaceBefore](#legendbordersspacebefore)
+* [legendBordersSpaceLeft](#legendbordersspaceleft)
+* [legendBordersSpaceRight](#legendbordersspaceright)
+* [legendSpaceAfterText](#legendspaceaftertext)
+* [legendSpaceBeforeText](#legendspacebeforetext)
+* [legendSpaceBetweenBoxAndText](#legendspacebetweenboxandtext)
+* [legendSpaceBetweenTextHorizontal](#legendspacebetweentexthorizontal)
+* [legendSpaceBetweenTextVertical](#legendspacebetweentextvertical)
+* [legendSpaceLeftText](#legendspacelefttext)
+* [legendSpaceRightText](#legendspacerighttext)
+* [xAxisLabelSpaceAfter](#xaxislabelspaceafter)
+* [xAxisLabelSpaceBefore](#xaxislabelspacebefore)
+* [xAxisSpaceAfter](#xaxisspaceafter)
+* [xAxisSpaceBefore](#xaxisspacebefore)
+* [xAxisSpaceBetweenLabels](#xaxisspacebetweenlabels)
+* [yAxisLabelSpaceLeft](#yaxislabelspaceleft)
+* [yAxisLabelSpaceRight](#yaxislabelspaceright)
+* [yAxisSpaceLeft](#yaxisspaceleft)
+* [yAxisSpaceRight](#yaxisspaceright)
+* [yAxisUnitSpaceAfter](#yaxisunitspaceafter)
+* [yAxisUnitSpaceBefore](#yaxisunitspacebefore)
 
 ![Space_1](http://fvancop.github.io/ChartNew.js/Canvas/100_120_Space_1.png)
 
