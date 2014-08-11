@@ -2,6 +2,26 @@
 
 # General Layout
 
+## Contents
+* [canvasBackgroundColor](#canvasbackgroundcolor)
+* [canvasBorders](#canvasborders)
+* [canvasBordersColor](#canvasborderscolor)
+* [canvasBordersWidth](#canvasborderswidth)
+* [footNote](#footnote)
+* [footNoteFontColor](#footnotefontcolor)
+* [footNoteFontFamily](#footnotefontfamily)
+* [footNoteFontSize](#footnotefontsize)
+* [footNoteFontStyle](#footnotefontstyle)
+* [graphSubTitle](#graphsubtitle)
+* [graphSubTitleFontColor](#graphsubtitlefontcolor)
+* [graphSubTitleFontFamily](#graphsubtitlefontfamily)
+* [graphSubTitleFontSize](#graphsubtitlefontsize)
+* [graphSubTitleFontStyle](#graphsubtitlefontstyle)
+* [graphTitle](#graphtitle)
+* [graphTitleFontColor](#graphtitlefontcolor)
+* [graphTitleFontFamily](#graphtitlefontfamily)
+* [graphTitleFontSize](#graphtitlefontsize)
+* [graphTitleFontStyle](#graphtitlefontstyle)
 
 ## canvasBackgroundColor
 
