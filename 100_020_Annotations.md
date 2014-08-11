@@ -9,6 +9,19 @@ REMARK : this option is not working correctly on all devices. On some devices, t
 
 If you set the option “annotateDisplay” to true, the annotations will be activated with their default values.
 
+## Contents
+* [annotateBackgroundColor](#annotatebackgroundcolor)
+* [annotateBorder](#annotateborder)
+* [annotateBorderRadius](#annotateborderradius)
+* [annotateClassName](#annotateclassname)
+* [annotateDisplay](#annotatedisplay)
+* [annotateFontColor](#annotatefontcolor)
+* [annotateFontFamily](#annotatefontfamily)
+* [annotateFontSize](#annotatefontsize)
+* [annotateFontStyle](#annotatefontstyle)
+* [annotateFunction](#annotatefunction)
+* [annotateLabel](#annotatelabel)
+* [annotatePadding](#annotatepadding)
 
 ## annotateBackgroundColor
 
