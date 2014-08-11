@@ -70,5 +70,16 @@ __Description__: When the user perform the action for saving the graph, differen
 
 **See also**: 
 
+## savePngName
+
+__Description__: If you use `savePngOutput: "Save"` you can also specify a file name.
+
+**Graph type**: all
+
+**Value**: any string (without ".png")
+
+**Default value**: "canvas"
+
+**See also**:
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_090_Legend]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_110_Scale]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_100_Save_to_Png]]<BR>
