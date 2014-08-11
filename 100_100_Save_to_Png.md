@@ -4,6 +4,12 @@
 
 In order to help the user to save the graph into a PNG file, several options have been setup.
 
+## Contents
+* [savePng](#savepng)
+* [savePngBackgroundColor](#savepngbackgroundcolor)
+* [savePngFunction](#savepngfunction)
+* [savePngOutput](#savepngoutput)
+* [savePngName](#savepngname)
 
 ## savePng
 
