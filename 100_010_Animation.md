@@ -2,6 +2,8 @@
 
 # Animation
 
+The graph can be displayed through an animation : the graph appears evolutively through an animation of a couple of seconds. Options in the paragraph are associated to the animation.
+
 ## Contents
 * [animateRotate](#animaterotate)
 * [animateScale](#animatescale)
@@ -19,9 +21,6 @@
 * [AnimationStopValue](#animationstopvalue)
 * [dynamicDisplay](#dynamicdisplay)
 * [onAnimationComplete](#onanimationcomplete)
-
-The graph can be displayed through an animation : the graph appears evolutively through an animation of a couple of seconds. Options in the paragraph are associated to the animation.
-
 
 
 ## animateRotate
