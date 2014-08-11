@@ -2,6 +2,23 @@
 
 # Animation
 
+## Contents
+* [animateRotate](#animaterotate)
+* [animateScale](#animatescale)
+* [animation](#animation)
+* [animationBackward](#animationbackward)
+* [animationByDataset](#animationbydataset)
+* [animationCount](#animationcount)
+* [animationEasing](#animationeasing)
+* [animationLeftToRight](#animationlefttoright)
+* [animationPauseTime](#animationpausetime)
+* [AnimationStartValue](#animationstartvalue)
+* [animationStartWithData](#animationstartwithdata)
+* [animationStartWithDataset](#animationstartwithdataset)
+* [animationSteps](#animationsteps)
+* [AnimationStopValue](#animationstopvalue)
+* [dynamicDisplay](#dynamicdisplay)
+* [onAnimationComplete](#onanimationcomplete)
 
 The graph can be displayed through an animation : the graph appears evolutively through an animation of a couple of seconds. Options in the paragraph are associated to the animation.
 
