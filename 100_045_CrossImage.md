@@ -24,6 +24,18 @@ This will be similar as :
 
 crossImage is really a powerfull set of options…. but really difficult to explain. This part of the documentation has to be re-worked by someone that understand it and that is able to explain it in simple words… 
 
+## Contents
+* [crossImage](#crossimage)
+* [crossImageAlign](#crossimagealign)
+* [crossImageAngle](#crossimageangle)
+* [crossImageBaseline](#crossimagebaseline)
+* [crossImageIter](#crossimageiter)
+* [crossImageOverlay](#crossimageoverlay)
+* [crossImagePosX](#crossimageposx)
+* [crossImagePosY](#crossimageposy)
+* [crossImageRelativePosX](#crossimagerelativeposx)
+* [crossImageRelativePosY](#crossimagerelativeposy)
+* [special case : drawing a background image](#special-case--drawing-a-background-image)
 
 ## crossImage
 
