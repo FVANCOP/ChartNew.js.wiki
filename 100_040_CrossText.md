@@ -27,6 +27,23 @@ Tips : When you use the crossText options, it can be usefull to use the spaceTop
 crossText is really a powerfull set of options…. but really difficult to explain. This part of the documentation has to be re-worked by someone that understand it and that is able to explain it in simple words…
 
 
+## Contents
+* [crossText](#crosstext)
+* [crossTextAlign](#crosstextalign)
+* [crossTextAngle](#crosstextangle)
+* [crossTextBaseline](#crosstextbaseline)
+* [crossTextFontColor](#crosstextfontcolor)
+* [crossTextFontFamily](#crosstextfontfamily)
+* [crossTextFontSize](#crosstextfontsize)
+* [crossTextFontStyle](#crosstextfontstyle)
+* [crossTextFunction](#crosstextfunction)
+* [crossTextIter](#crosstextiter)
+* [crossTextOverlay](#crosstextoverlay)
+* [crossTextPosX](#crosstextposx)
+* [crossTextPosY](#crosstextposy)
+* [crossTextRelativePosX](#crosstextrelativeposx)
+* [crossTextRelativePosY](#crosstextrelativeposy)
+
 ##crossText
 
 
