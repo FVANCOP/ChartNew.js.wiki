@@ -2,6 +2,38 @@
 
 # Graph Layout
 
+## Contents
+* [angleLineColor](#anglelinecolor)
+* [angleLineWidth](#anglelinewidth)
+* [angleShowLineOut](#angleshowlineout)
+* [barBorderRadius](#barborderradius)
+* [barDatasetSpacing](#bardatasetspacing)
+* [barShowStroke](#barshowstroke)
+* [barStrokeWidth](#barstrokewidth)
+* [barValueSpacing](#barvaluespacing)
+* [bezierCurve](#beziercurve)
+* [datasetFill](#datasetfill)
+* [datasetStrokeWidth](#datasetstrokewidth)
+* [defaultFillColor](#defaultfillcolor)
+* [defaultStrokeColor](#defaultstrokecolor)
+* [extrapolateMissingData](#extrapolatemissingdata)
+* [graphMax](#graphmax)
+* [graphMaximized](#graphmaximized)
+* [graphMin](#graphmin)
+* [percentageInnerCutout](#percentageinnercutout)
+* [pointDot](#pointdot)
+* [pointDotRadius](#pointdotradius)
+* [pointDotStrokeWidth](#pointdotstrokewidth)
+* [pointLabelFontColor](#pointlabelfontcolor)
+* [pointLabelFontFamily](#pointlabelfontfamily)
+* [pointLabelFontSize](#pointlabelfontsize)
+* [pointLabelFontStyle](#pointlabelfontstyle)
+* [radiusScale](#radiusscale)
+* [rotateLabels](#rotatelabels)
+* [segmentShowStroke](#segmentshowstroke)
+* [segmentStrokeColor](#segmentstrokecolor)
+* [segmentStrokeWidth](#segmentstrokewidth)
+* [startAngle](#startangle)
 
 ## angleLineColor
 
