@@ -8,7 +8,7 @@ An example can be found in Samples\mouse_actions.html.
 
 ## mouse options 
 
-By default, nothing occurs when you act with your mouse on a graph (except if you have activated the [[SavePng| 100_100_Save_to_Png#SavePng]]or the [[annotateDisplay|100_020_Annotations#annotatedisplay]] option). 
+By default, nothing occurs when you act with your mouse on a graph (except if you have activated the [[SavePng| 100_100_Save_to_Png#SavePng]] or the [[annotateDisplay|100_020_Annotations#annotatedisplay]] option). 
 If you want that a function is called when you act with the mouse on the graph, you have to define the function and to assign it on the associated option.
 
 Available options : 
@@ -58,9 +58,13 @@ The config options of the canvas and the data of the graph are passed has third 
 
 ### Parameter 5 : other
 
-The last parameter is more complicate to explain, but it is the more important one !
+The last parameter is more complicate to explain, but it is the most important one !
 
-If the mouse action occurs when the mouse is not over a piece of the graph (point, bar, piece of pie), this parameter will have the value 'null'.  
+If the mouse action occurs when the mouse is NOT over a piece of the graph (point, bar, piece of pie), this parameter will have the value 'null'.  
+
+If the mouse action occurs when the mouse is over a piece of the graph (point, bar, piece of pie), this parameter receives lot of values : 
+
+  
   
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_090_Legend]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_100_Save_to_Png]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_095_Mouse_Actions]]<BR>
