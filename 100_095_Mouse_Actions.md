@@ -2,90 +2,65 @@
 
 # Mouse Actions
 
-Though mouse actions (click, move on) on the graph, you can call self written functions. This chapter explains how to define those actions.
+Through mouse actions (click, move on) on the graph, you can call self written functions. This chapter explains how to define those actions.
 
-## Contents
-* [savePng](#savepng)
-* [savePngBackgroundColor](#savepngbackgroundcolor)
-* [savePngFunction](#savepngfunction)
-* [savePngOutput](#savepngoutput)
-* [savePngName](#savepngname)
+An example can be found in Samples\mouse_actions.html.
 
-## savePng
+## mouse options 
 
+By default, nothing occurs when you act with your mouse on a graph (except if you have activated the SavePgn or the annotate option). 
+If you want that a function is called when you act with the mouse on the graph, you have to define the function and to assign it on the associated option.
 
-__Description__: if you set the option savePng to true, the functions that help to save the graph into a png file are activated.
+Available options : 
+ 
+      mouseDownLeft : activates a function when you perform a left click on the graph;
+      mouseDownRight : activates a function when you perform a left click on the graph;
+      mouseDownMiddle : activates a function when you perform a left click on the graph;
+      mouseMove : activates a function when the mouse moves upon the graph;
+      mouseOut : activates a function when the mouse leaves the graph area;
 
-**Graph type**: all
+Example : 
 
-**Value**: true or false
+    function fctMouseDownLeft(event,ctx,config,data,other)
+    {
+      if(other != null) window.alert("Click on left button");
+      else window.alert("You click the left button but not on a data");
+    }
+    var opt = {
+       mouseDownLeft : fctMouseDownLeft
+    }
 
-**Default value**: false
+Suppose that you define this function and associates that 'opt' variable to a graph produced with ChartNew.js.
+If you click on a data (a bar, a point on a line, a piece of a Pie), the message "Click on left button' will appear; 
+If you click on the graph but not on a data ,the message "You click the left button but not on a data" will be displayed. 
 
-**Sample**: savePng : true
+## mouse functions
 
-**See also**: 
+The functions associated to a mouse action have to be written by the user. The called function receives 5 parameters that are described here.
 
-
-## savePngBackgroundColor
-
-
-__Description__: Unless the user has defined a background color for the canvas, there is no background color for the graph. With option savePngBackgroundColor you can define a background color for the saved graph.
-
-**Graph type**: all
-
-**Value**: any valid color
-
-**Default value**: “white”
-
-**Sample**: savePngBackgroundColor : “yellow”
-
-**See also**: 
-
-
-## savePngFunction
+    function user_written_mouse_function(event,ctx,config,data,other)
+    {
+      (...)
+    }
 
 
-__Description__: the graph will be saved when the user perform a specific action on the graph. Specify the action with option savePngFunction
+### Parameter 1 : event
 
-**Graph type**: all
+When a mouse action is trapped in a Javascript Program, it receives the parameter 'event'. Through this parameter, you get for instance the mouse position and the mouse action that initiated the calls. The 'event' parameter is passed as first parameter to the function associated to the mouse action.  
 
-**Value**: any valid mouse movement (see chapter about mouse movement)
+### Parameter 2 : ctx
 
-**Default value**: "mousedown right"
+The canvas himself is passed as second parameter to the function.
 
-**Sample**: 
+### Parameter 3 & Parameter 4 : config & data
 
-**See also**: 
+The config options of the canvas and the data of the graph are passed has third and fourth parameter.
 
+### Parameter 5 : other
 
-## savePngOutput
+The last parameter is more complicate to explain, but it is the more important one !
 
-__Description__: When the user perform the action for saving the graph, different effect are possible : <BR>
-* &nbsp;&nbsp;&nbsp;&nbsp;The graph can be displayed in a new window and from there, you can save it.
-* &nbsp;&nbsp;&nbsp;&nbsp;The graph can be displayed in the current window and from there, you can save it;
-* &nbsp;&nbsp;&nbsp;&nbsp;The graph can be immediately saved to a png file.
-
-**Remark** : None of those three effect is running correctly on all browsers; The “NewWindow” is the less bad solution… 
-
-**Graph type**: all
-
-**Value**: "NewWindow", "CurrentWindow", "Save"
-
-**Default value**: “NewWindow”
-
-**See also**: 
-
-## savePngName
-
-__Description__: If you use `savePngOutput: "Save"` you can also specify a file name.
-
-**Graph type**: all
-
-**Value**: any string (without ".png")
-
-**Default value**: "canvas"
-
-**See also**:
+If the mouse action occurs when the mouse is not over a piece of the graph (point, bar, piece of pie), this parameter will have the value 'null'.  
+  
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_090_Legend]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_100_Save_to_Png]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_095_Mouse_Actions]]<BR>
