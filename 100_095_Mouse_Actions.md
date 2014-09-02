@@ -8,7 +8,7 @@ An example can be found in Samples\mouse_actions.html.
 
 ## mouse options 
 
-By default, nothing occurs when you act with your mouse on a graph (except if you have activated the SavePgn or the [[annotateDisplay|100_020_Annotations#annotatedisplay]] option). 
+By default, nothing occurs when you act with your mouse on a graph (except if you have activated the [[SavePng| 100_100_Save_to_Png#SavePng]]or the [[annotateDisplay|100_020_Annotations#annotatedisplay]] option). 
 If you want that a function is called when you act with the mouse on the graph, you have to define the function and to assign it on the associated option.
 
 Available options : 
