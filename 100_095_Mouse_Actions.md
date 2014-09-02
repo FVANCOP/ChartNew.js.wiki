@@ -62,9 +62,9 @@ The last parameter is more complicate to explain, but it is the most important o
 
 If the mouse action occurs when the mouse is NOT over a piece of the graph (point, bar, piece of pie), this parameter will have the value 'null'.  
 
-If the mouse action occurs when the mouse is over a piece of the graph (point, bar, piece of pie), this parameter receives lot of values : 
+If the mouse action occurs when the mouse is over a piece of the graph (point, bar, piece of pie), this parameter receives lot of values : other.v1, other.v2, etc... other.v12 are initialised with values associated to the piece of graph the mouse is on.
 
-  
+Explanation of the values are v1 -> v12 (or even v13) are explained in Chapter  [[Template Variables|120_Template_variables#inGraphDataTmpl/annotateLabel]].
   
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_090_Legend]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_100_Save_to_Png]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_095_Mouse_Actions]]<BR>
