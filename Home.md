@@ -29,6 +29,7 @@
 * [[Graph Layout|100_070_Graph_Layout]]
 * [[In Graph Data|100_080_In_Graph_Data]]
 * [[Legend|100_090_Legend]]
+* [[Mouse Actions|100_095_Mouse_Actions]]
 * [[Save to Png file|100_100_Save_to_Png]]
 * [[Scale|100_110_Scale]]
 * [[Multiple_Graphs|100_115_Multiple_Graphs]]
