@@ -14,7 +14,7 @@ In order to help the user to save the graph into a PNG file, several options hav
 ## savePng
 
 
-__Description__: if you set the option savePng to true, the functions that help to save the graph into a png file are activated.
+__Description__: if you set the option savePng to true, the functions that help to save the graph into a png file are activated. When this option is set to true and if none of the associated options are changed, when you click with the right mouse button on the graph, the graph is displayed in a new window and can easely be saved there.
 
 **Graph type**: all
 
