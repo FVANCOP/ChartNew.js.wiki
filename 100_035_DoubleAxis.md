@@ -4,9 +4,59 @@
 
 In previous chapter, options associated to axis are described. But ... some options were not described there. If you want, for some graph types, you can have two different Y axis.
 
-![Bar](http://fvancop.github.io/ChartNew.js/Canvas/100_030_Bar.png)
+Example:
 
-Graphs that can have two axis : line
+![doubleYAxis](http://fvancop.github.io/ChartNew.js/Canvas/100_035_Lines.png)
+
+In this example, on the left axis, there is a scale for the temperature; On the right axis, there is another scale for the rainfall.
+
+Graphs types that can have two axis : line (other will be available soon)
+
+How to define two axis : in the dataset, specify "axis:1" if the data refer to the left axis; specify "axis:2" if the data refer to the right axis.
+
+Example: 
+
+     var mydata = {
+        labels : ["January","February","March","April","May","June","July"],
+        datasets : [
+               {
+			     fillColor : "rgba(151,187,205,0.5)",
+			     strokeColor : "rgba(151,187,205,1)",
+			     pointColor : "green",
+			     pointstrokeColor : "yellow",
+			     data : [60,51,72,64,41,64,37],
+			     axis : 2,
+			     title : "Rainfall (mm)"
+               },
+               {
+			     fillColor : "rgba(220,220,220,0.5)",
+			     strokeColor : "rgba(220,220,220,1)",
+			     pointColor : "rgba(220,220,220,1)",
+			     pointstrokeColor : "yellow",
+			     data : [7,9,13,14,18,21,22],
+			     axis : 1,
+			     title : "Temperature (degrees Celcius)"
+               }
+        ]
+     }               
+     var opt1 = {
+      canvasBorders : true,
+      graphTitle : "Year 2014",
+      legend : true,
+      inGraphDataShow : true,
+      graphTitleFontSize: 18,
+      yAxisRight : true ,
+      yAxisUnit : 'Degrees',
+      yAxisLabel : 'Temperature',
+      yAxisUnit2 : 'mm',
+      yAxisLabel2 : 'Rainfall',
+      yAxisUnitFontSize: 12,
+      yAxisMinimumInterval : 5,
+      yAxisMinimumInterval2 : 10,
+      graphMin : 0,
+      graphMin2 : 0
+     }
+
 
 Attention : the second Y Axis will only be displayed if the option yAxisRight is set to true.
 
@@ -23,6 +73,8 @@ Options associated to the second axis :
 * [yAxisMinimumInterval2](100_030_Axis#yaxisminimuminterval)
 * [yAxisUnit2](100_030_Axis#yaxisunit)
 * [xAxisLabel2](100_030_Axis#xaxislabel)
+
+
 
 
 
