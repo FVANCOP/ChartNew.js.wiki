@@ -22,7 +22,7 @@
 * [[Animation|100_010_Animation]]
 * [[Annotations|100_020_Annotations]]
 * [[Axis|100_030_Axis]]
-* [[Double Y Axis|100_030_DoubleAxis]]
+* [[Double Y Axis|100_035_DoubleAxis]]
 * [[CrossText|100_040_CrossText]]
 * [[CrossImage|100_045_CrossImage]]
 * [[Format|100_050_Format]]
