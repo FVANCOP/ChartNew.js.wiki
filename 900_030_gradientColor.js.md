@@ -15,13 +15,13 @@ How to achieve such a result ?
 
 1. Include the "Add-ins\gradientColor.js" module;<BR>
 <BR>
-     <SCRIPT src='../Add-ins/gradientcolor.js'></script><BR>
+    <SCRIPT src='../Add-ins/gradientcolor.js'></script><BR>
 <BR>
 
 2. In the data part of your graph, specifies "gradientColor" for the fillColor/color 
 
 
-     var myData = {<BR>
+    var myData = {<BR>
 	labels : (...),<BR>
 	datasets : [<BR>
 		{<BR>
