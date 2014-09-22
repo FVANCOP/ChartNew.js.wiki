@@ -20,7 +20,7 @@ In your bar chart, you want to assign the color “RED” to the bars for which 
       graphMax : 100
     }    
 
-    function setColor(area,data,config,i,j,animPct,value)
+    function setColor(area,data,config,i,j,animPct,value,typegraph,ctx,v0,v1,v2,v3)
     {
       if(value < 50)return("RED");
       else return("GREEN");
@@ -43,11 +43,11 @@ In your bar chart, you want to assign the color “RED” to the bars for which 
 
 When a function is assigned for defining the color, the function will be called for each displayed area.
 
-The function has 7 parameters : 
+The function has 13 parameters : 
 
 ## Parameter 1 : Area 
 
-The value of area will be a fixed string with value “FILLCOLOR”, “STROKECOLOR”, “POINTCOLOR”, “POINTSTROKECOLOR” or ”COLOR”  The purpose of this parameter is only to make possible to write a single function for all colors.
+The value of area will be a fixed string with value “FILLCOLOR”, “STROKECOLOR”, “POINTCOLOR”, “POINTSTROKECOLOR”, ”COLOR” or "LEGENDFILLCOLOR". The purpose of this parameter is only to make possible to write a single function for all colors and to differenciate when the call is made for drawing the legend (Area=="LEGENDFILLCOLOR") or when the call is made for drawing the graph.
 
 For instance, we adapt previous sample like this: 
 
@@ -57,7 +57,7 @@ For instance, we adapt previous sample like this:
       graphMax : 100, 
       barStrokeWidth : 10
     }    
-    function setColor(area,data,config,i,j,animPct,value) 
+    function setColor(area,data,config,i,j,animPct,value,typegraph,ctx,v0,v1,v2,v3) 
     {
       if(area=="FILLCOLOR")
       {
@@ -169,9 +169,45 @@ In this sample, during the animation the red and green colors will vary from tra
 ## Parameter 7 : value
 
 
-The last parameter contains the value corresponding to the colored area.
+The parameter "value" contains the value corresponding to the colored area.
 
 For lines and radar graph, the parameter “value” has always the value “-1”.
+
+## Parameter 8 : typegraph
+
+With this parameter you know for which graph type the call is made. The value of this parameter is one of the graph type ("Line","Bar","HorizontalBar","StackedBar","HorizontalStackedBar","Pie","Doughnut","PolarArea" or "Radar").
+
+## Parameter 9 : ctx
+
+This is the Context variable of the graph.
+
+## Parameter 10->13 : v0, v1, v2, v3
+
+Depending of the graphtype, v0, v1, v2 and v3 have different meaning : 
+
+### Lines, Bar, HorizontalBar, StackedBar, HorizontalStackedBar (and Legend box)
+
+v0 = left xAxis of rectangle<BR>
+v1 = top yAxis of rectangle<BR> 
+v2 = right xAxis<BR> 
+v3 = bottom yAxis<BR> 
+
+### Pie, Doughnut, PolarArea
+
+v0 = xAxis of center<BR>
+v1 = yAxis of center<BR>
+v2 = internal radius (=0 for PolarArea, Pie and Radar)<BR>
+v3 = external radius<BR>
+
+### Radar
+
+v0 = xAxis of center<BR>
+v1 = yAxis of center<BR>
+v2 = 0<BR>
+v3 = Maximum value of associated dataset<BR>
+
+
+A good sample of using those parameters can be bound in Add-ins "gradientColor.js". In this Add-ins, you will see how gradient color can be implemented in graphs.
 
 
 [[Previous Page|120_Template_variables]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|140_Standard_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|130_color_functions]]<BR>
