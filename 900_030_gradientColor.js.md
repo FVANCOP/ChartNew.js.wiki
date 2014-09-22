@@ -8,7 +8,7 @@ What is gradient color ? Gradient colored area is a area colored with an non-uni
 
 Example : 
 
-![gradiantcolor](http://fvancop.github.io/ChartNew.js/Canvas/900_030_gradiantcolor.png)<BR>
+![gradiantcolor](http://fvancop.github.io/ChartNew.js/Canvas/900_030_gradientcolor.png)<BR>
 
 
 ## How to achieve such a result ?
