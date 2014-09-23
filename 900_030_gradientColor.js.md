@@ -35,7 +35,7 @@ Example :
 
 In the gradientColors variable, you have to specify an area of colors; Behind the color you can specify a percentage - This percentage will represent the percent of area the associated to this color. 
 
-In the sample ["#00FFFF 50%","green","yellow"], 50 % of the are will be associated to the color "#00FFFF"; The 50 remaining percent of the area will be filled with the remaining colors -> 25% with "green" and 25% with "yellow".
+In the sample ["#00FFFF 50%","green","yellow"], 50 % of the area will be associated to the color "#00FFFF"; The 50 remaining percent of the area will be filled with the remaining colors -> 25% with "green" and 25% with "yellow".
 
 A sample for all graph type can be found in the Sample folder : Sample\issue_102.html"
 
