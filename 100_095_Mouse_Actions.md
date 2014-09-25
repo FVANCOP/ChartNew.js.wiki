@@ -18,6 +18,7 @@ Available options :
       mouseDownMiddle : activates a function when you perform a left click on the graph;
       mouseMove : activates a function when the mouse moves upon the graph;
       mouseOut : activates a function when the mouse leaves the graph area;
+      mouseWheel : activates a function when the mouse wheel is used upon the graph area;
 
 Example : 
 
