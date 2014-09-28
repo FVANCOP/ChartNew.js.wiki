@@ -40,7 +40,7 @@ For the explanations of the  “In Graph Data” options, we will proceed differ
     * [inGraphDataVAlign](#ingraphdatavalign)
 * [In Graph Data position for “Pie”/”DoughtNut”/”PolarArea” graph](#in-graph-data-position-for-piedoughtnutpolararea-graph)
     * [inGraphDataAnglePosition](#ingraphdataangleposition)
-    * [inGraphDataMinimumAngle](#ingraphdataminimumAngle)
+    * [inGraphDataMinimumAngle](#ingraphdataminimumangle)
     * [inGraphDataRadiusPosition](#ingraphdataradiusposition)
     * [inGraphDataPaddingAngle](#ingraphdatapaddingangle)
     * [inGraphDataPaddingRadius](#ingraphdatapaddingradius)
