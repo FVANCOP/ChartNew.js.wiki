@@ -40,6 +40,7 @@ For the explanations of the  “In Graph Data” options, we will proceed differ
     * [inGraphDataVAlign](#ingraphdatavalign)
 * [In Graph Data position for “Pie”/”DoughtNut”/”PolarArea” graph](#in-graph-data-position-for-piedoughtnutpolararea-graph)
     * [inGraphDataAnglePosition](#ingraphdataangleposition)
+    * [inGraphDataMinimumAngle](#ingraphdataminimumAngle)
     * [inGraphDataRadiusPosition](#ingraphdataradiusposition)
     * [inGraphDataPaddingAngle](#ingraphdatapaddingangle)
     * [inGraphDataPaddingRadius](#ingraphdatapaddingradius)
@@ -392,6 +393,20 @@ __Description__ : with inGraphDataAnglePosition, you specify the position of  �
 **Default value** :  2
 
 **Sample** : `inGraphDataAnglePosition : 1`
+
+**See also** : 
+
+
+### inGraphDataMinimumAngle
+
+
+__Description__ : If the angle of the piece is lower than inGraphDataMinimumSlice, the "In Graph Data" of this piece is not written on the graph. This option is not available for PolarArea graphs.
+
+**Values** : positive integer<BR>
+
+**Default value** :  0
+
+**Sample** : `inGraphDataMinimumAngle : 0`
 
 **See also** : 
 
