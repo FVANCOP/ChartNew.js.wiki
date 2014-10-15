@@ -20,6 +20,7 @@
 [[8. Changing the default value of an option|090_change_options]]<BR>
 [[9. Available options|100_Available_options]]	
 * [[Animation|100_010_Animation]]
+* [[Responsive Chart|100_015_ResponsiveChart]]
 * [[Annotations|100_020_Annotations]]
 * [[Axis|100_030_Axis]]
 * [[Double Y Axis|100_035_DoubleAxis]]
