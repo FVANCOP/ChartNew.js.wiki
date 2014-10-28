@@ -1,4 +1,4 @@
-[[Previous Page|160_Line_Break]]  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|900_Add ins]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [[Table of content|Home]]<BR>
+[[Previous Page|160_Line_Break]]  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|180_Update_Chart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [[Table of content|Home]]<BR>
 
 # Math functions
 It's possible to compute math values like standard deviation using the chart data and itegrate the value into the chart with  `annotateLabel` or `inGraphDataTmpl`. <BR>
@@ -81,4 +81,4 @@ var BarData = {
 It's also possible to draw horizontal lines for the mean or some other math function.<BR>
 **Important**: It's not possible to draw a math function line which isn't horizontal for example `meanDif`.
 
-[[Previous Page|160_Line_Break]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|900_Add ins]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    [[Top of Page|170_Math_functions]]<BR>
+[[Previous Page|160_Line_Break]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|180_Update_Chart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    [[Top of Page|170_Math_functions]]<BR>
