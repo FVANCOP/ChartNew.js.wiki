@@ -44,7 +44,8 @@
 [[14. Missing Values|150_Missing_Values]]<BR>
 [[15. Line Break|160_Line_break]]<BR>
 [[16. Math functions|170_Math_functions]]<BR>
-[[17. Add-ins|900_Add ins]]<BR>
+[[17. Update Chart|180_Update_Chart]]<BR>
+[[18. Add-ins|900_Add ins]]<BR>
 * [[format.js|900_010_format.js]]
 * [[Stats.js|900_020_statistics]]
 * [[gradientColor.js|900_030_gradientColor.js]]
