@@ -175,8 +175,8 @@ Associated to Sleeping for year 2013, the in graph data displays following infor
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 : cumulated value  for the group of bar
 * &nbsp;&nbsp;&nbsp;&nbsp;v5 : total value for the group of bar
 * &nbsp;&nbsp;&nbsp;&nbsp;v6 : percentage (=100*v3/v5) 
-* &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) :  (X,Y) coordinate of the top left corner of the bar
-* &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) :  (X,Y) coordinate of the bottom  right corner of the bar
+* &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) :  (X,Y) coordinate of the bottom left corner of the bar
+* &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) :  (X,Y) coordinate of the top right corner of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 : position of the line
 * &nbsp;&nbsp;&nbsp;&nbsp;v12: position of the data in the series
 
