@@ -3,9 +3,9 @@
 # Annotations
 
 
-If you want that more information are displayed when the mouse is hover a part of the graph, use the options described in this chapter.
+If you want more information to be displayed when the mouse is hovered over a part of the graph, use the options described in this chapter.
 
-REMARK : this option is not working correctly on all devices. On some devices, the graphs are not displayed at all when those options are activated.
+REMARK : this option is not working correctly on all devices. On some devices, the graphs are not displayed at all when these options are activated.
 
 If you set the option “annotateDisplay” to true, the annotations will be activated with their default values.
 
