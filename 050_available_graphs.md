@@ -30,7 +30,7 @@ In current version, 9 graph types are available&nbsp;:
 
 **7. Doughnut**                      
 
-![Doughnut](http://fvancop.github.io/ChartNew.js/Canvas/050_Doughnut.png)
+![Doughnut](http://fvancop.github.io/ChartNew.js/Canvas/050_Pie.png)
 
 **8. [[Radar|070_040_Radar]]** 
 
