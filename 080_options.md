@@ -16,7 +16,9 @@ With specific options, you can get the following chart that is more readable.
 
 With options, you can change lot of things in your chart : draw a legend, a title, a footnote, a border; change the layout and lot of other things that you will discover.
 
-How to define the options in your HTML file ?
+##How to define the options in your HTML file ?
+
+##Solution 1
 
 Step 1 : define a variable with your options – Example : options defined for the Pie Chart sample
 
