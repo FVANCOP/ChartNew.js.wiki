@@ -18,7 +18,7 @@ see : TO BE WRITTEN
 
 **New specifications**
 
-New specifications for [[Line dataset|070_010_Line#markershape]]
+New specifications for [[Line dataset|070_010_Line#markershape - pointdotradius - pointstrokewidth]]
  
 **New variables for templates**
 
