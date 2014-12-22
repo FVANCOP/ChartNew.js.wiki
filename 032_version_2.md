@@ -29,6 +29,7 @@ Several new options have been implemented :
 <BR>&nbsp;&nbsp;&nbsp;&nbsp;see : [[Animation - animationByData|100_010_Animation#animationbydata]]
 - valueZero (0.000000...1)
 - bezierCurveTension (default value 0.4)
+<BR>&nbsp;&nbsp;&nbsp;&nbsp;see : [[Chart Layout - bezierCurveTension|100_070_Graph_Layout#beziercurvetension]]
 - markerShape (you can now draw other shapes on points)
 - responsiveMinWidth, responsiveMaxWidth, responsiveMinHeight, responsiveMaxHeight
 
