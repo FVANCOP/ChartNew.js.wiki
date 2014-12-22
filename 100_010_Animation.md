@@ -2,7 +2,7 @@
 
 # Animation
 
-The graph can be displayed through an animation : the graph appears evolutively through an animation of a couple of seconds. Options in the paragraph are associated to the animation.
+The chart can be displayed through an animation : the chart appears evolutively through an animation of a couple of seconds. Options in the paragraph are associated to the animation.
 
 ## Contents
 * [animateRotate](#animaterotate)
@@ -28,7 +28,7 @@ The graph can be displayed through an animation : the graph appears evolutively 
 
 __Description__ : when set to true and the option “animation” is set to true, the animation will be based on a rotation.
 
-**Graph types** : pie, doughnut, polarArea
+**chart types** : pie, doughnut, polarArea
 
 **Values** : true or false
 
@@ -44,7 +44,7 @@ __Description__ : when set to true and the option “animation” is set to true
 
 __Description__ : when set to true and the option “animation” is set to true, the animation will be based on the radius of the drawn circle.
 
-**Graph types** : pie, doughnut, polarArea
+**Chart types** : pie, doughnut, polarArea
 
 **Values** : true or false
 
@@ -58,9 +58,9 @@ __Description__ : when set to true and the option “animation” is set to true
 ## animation
 
 
-__Description__ : the graph can be displayed at once or through an animation. Specify your type of display through the option animation : false  no animation.
+__Description__ : the chart can be displayed at once or through an animation. Specify your type of display through the option animation : false  no animation.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : true or false
 
@@ -70,7 +70,7 @@ __Description__ : the graph can be displayed at once or through an animation. Sp
 
 **See also** : [dynamicDisplay](#dynamicdisplay)
 
-Remark : for Pie, Doughnut and PolarArea graphs [animateRotate](#animaterotate) and/or [animateScale](#animatescale) has to be set to true otherwise there will not be any animation for those graphs.
+Remark : for Pie, Doughnut and PolarArea charts [animateRotate](#animaterotate) and/or [animateScale](#animatescale) has to be set to true otherwise there will not be any animation for those charts.
 
 
 ## animationBackward
@@ -78,7 +78,7 @@ Remark : for Pie, Doughnut and PolarArea graphs [animateRotate](#animaterotate) 
 
 __Description__ : if you perform the animation more than one time, between each animation, the animation can be run backward (animationBackward : true) or not ( animationBackward : false). This option will only have an effect if animationCount is not equal to 1.
 
-**Graph types** : all
+**Chart types** : all
 
 **Values** : true or false
 
@@ -94,7 +94,7 @@ __Description__ : if you perform the animation more than one time, between each 
 
 __Description__ : By default, all datasets (see your data) are displayed simultaniously during the animation. if you prefer to see the datasets one by one, set option animationByDataset to true.
 
-**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+**Chart types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
 **Values** : true or false
 
@@ -110,7 +110,7 @@ __Description__ : By default, all datasets (see your data) are displayed simulta
 
 __Description__ : by default, the animation runs one time; If you want to run the animation more than one time, set option animationCount to a value greater than one. If you set animationCount to 0, the animation will run indefinitely. At end of each animation, function defined in onAnimationComplete will be executed (if defined)
 
-**Graph type** : all
+**Chart type** : all
 
 **Values** : any positive integer (or zero)
 
@@ -125,14 +125,14 @@ __Description__ : by default, the animation runs one time; If you want to run th
 __Description__ : several animations are proposed by the application; select the animation that you want for your canvas.
 You can write your own animation; Look at the code for more details. 
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : one of the following values 
 Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeInOutCubic, easeInQuart, easeOutQuart, easeInOutQuart, easeInQuint, easeOutQuint, easeInOutQuint, easeInSine, easeOutSine, easeInOutSine, easeInExpo, easeOutExpo, easeInOutExpo, easeInCirc, easeOutCirc, easeInOutCirc, easeInElastic, easeOutElastic, easeInOutElastic, easeInBack, easeOutBack, easeInOutBack, easeInBounce, easeOutBounce, easeInOutBounce
 
 **Default value** : <BR>
 &nbsp;&nbsp;&nbsp;&nbsp;For Pie/Doughnut/polarArea : "easeOutBounce"<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;For the other graphs : "easeOutQuart"
+&nbsp;&nbsp;&nbsp;&nbsp;For the other charts : "easeOutQuart"
 
 **Sample** : `animationEasing : "easeOutQuart"`
 
@@ -144,7 +144,7 @@ Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeI
 
 __Description__ : By default, in the animation, all data of a dataset (see your data) are displayed simultaniously during the animation. if you prefer that the data are displayed one by one (from the Left to the Right), set option animationLeftToRight to true.
 
-**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+**Chart types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
 **Values** : true or false
 
@@ -160,7 +160,7 @@ __Description__ : By default, in the animation, all data of a dataset (see your 
 
 __Description__ : with option animationCount, you can run animation more than one time. With animationPauseTime, you can suspend the animation at the end of each iteration for a specified number of seconds. Specify the pause time (in seconds) with option animationPauseTime.
 
-Graph Type: all
+**Chart Type** : all
 
 **Values** : any positive integer
 
@@ -174,9 +174,9 @@ Graph Type: all
 ## AnimationStartValue
 
 
-__Description__ : Through the animation, the graph appears step by step starting from an empty graph and evoluting to the full graph. The evolution of the animation is defined by a value that evolutates from 0 to 1. If you want to initialize the start of the animation to a value greater than 0, initialize the option animationStartValue to a value greater than 0. 
+__Description__ : Through the animation, the chart appears step by step starting from an empty chart and evoluting to the full chart. The evolution of the animation is defined by a value that evolutates from 0 to 1. If you want to initialize the start of the animation to a value greater than 0, initialize the option animationStartValue to a value greater than 0. 
 
-**Graph Type** : all
+**Chart Type** : all
 
 **Values** : any real value between 0 and 1;
 
@@ -192,7 +192,7 @@ __Description__ : Through the animation, the graph appears step by step starting
 
 __Description__ : By default, all data are animated - If want that the animation starts at the 'x' data (and that the 'x-1' first data are not animated), set animationStartWithData value to 'x' .
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : positive integer.
 
@@ -208,7 +208,7 @@ __Description__ : By default, all data are animated - If want that the animation
 
 __Description__ : By default, all datasets are animated - If want that the animation starts at the 'x' dataset (and that the 'x-1' first datasets are not animated), set animationStartWithDataset value to 'x' .
 
-**Graph types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+**Chart types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
 **Values** : a positive integer.
 
@@ -224,13 +224,13 @@ __Description__ : By default, all datasets are animated - If want that the anima
 
 __Description__ : set the number of steps in the animation.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : a positive integer
 
 **Default value** :<BR> 
 &nbsp;&nbsp;&nbsp;&nbsp;For Pie, Doughnut, PoloarArea : 100<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;For all other graphs : 60
+&nbsp;&nbsp;&nbsp;&nbsp;For all other charts : 60
 
 **Sample** : `animationSteps : 60`
 
@@ -240,9 +240,9 @@ __Description__ : set the number of steps in the animation.
 ## AnimationStopValue
 
 
-__Description__ : Through the animation, the graph appears step by step starting from an empty graph and evoluting to the full graph. The evolution of the animation is defined by a value that evolutates from 0 to 1. If you want to stop the animation before it completes, initialize the option animationStopValue to a value lower than 1. 
+__Description__ : Through the animation, the chart appears step by step starting from an empty chart and evoluting to the full chart. The evolution of the animation is defined by a value that evolutates from 0 to 1. If you want to stop the animation before it completes, initialize the option animationStopValue to a value lower than 1. 
 
-Graph Type : all
+**Chart Type** : all
 
 **Values** : any real value between 0 and 1;
 
@@ -256,9 +256,9 @@ Graph Type : all
 ## dynamicDisplay
 
 
-__Description__ : when the option “animate” is set to true, the graph is displayed trough an animation. But, if the graph appears outside the displayed area of your web page, the animation will be terminated before the graph is displayed. If you set the option “dynamicDisplay” to true, the animation will start when the graph appears in the displayed area.
+__Description__ : when the option “animate” is set to true, the chart is displayed trough an animation. But, if the chart appears outside the displayed area of your web page, the animation will be terminated before the chart is displayed. If you set the option “dynamicDisplay” to true, the animation will start when the chart appears in the displayed area.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : true or false
 
@@ -268,7 +268,7 @@ __Description__ : when the option “animate” is set to true, the graph is dis
 
 **See also** : animate
 
-REMARK : this option is not working correctly on all devices. On some devices, the graphs are not displayed at all when this option is activated.
+REMARK : this option is not working correctly on all devices. On some devices, the charts are not displayed at all when this option is activated.
 
 
 ## onAnimationComplete
@@ -281,7 +281,7 @@ Five parameters are passed to the function :<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;movement of the animation : 0 when backward ; 1 when forward (see : animationBackward)<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;animationCount : iteration of the animation (1=first animation,2 = second animation, etc…)<BR>
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : the name of a function.
 
