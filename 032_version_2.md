@@ -26,6 +26,7 @@ see : TO BE WRITTEN
 Several new options have been implemented : 
 
 - AnimationByData for Pie/Doughnut/PolarArea charts - authorized values : true, false or "ByArc" see Samples/animation_pie.html, Samples/animation_doughnut.html, Samples/animation_poloararea.html
+&nbsp;&nbsp;&nbsp;&nbsp;see : [[Animation - animationByData|100_010_Animation]]
 - valueZero (0.000000...1)
 - bezierCurveTension (default value 0.4)
 - markerShape (you can now draw other shapes on points)
