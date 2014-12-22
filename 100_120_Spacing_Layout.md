@@ -283,7 +283,7 @@ Location: 27
 
 Default Value : 5
 
-Applies only for graphs with X axis and if xAxisLabel is defined.
+Applies only for charts with X axis and if xAxisLabel is defined.
 
 
 ## xAxisLabelSpaceBefore
@@ -293,7 +293,7 @@ Location: 26
 
 Default Value : 5
 
-Applies only for graphs with X axis and if xAxisLabel is defined.
+Applies only for charts with X axis and if xAxisLabel is defined.
 
 
 ## xAxisSpaceAfter
@@ -303,7 +303,7 @@ Location: 25
 
 Default Value : 5
 
-Applies only for graphs with X axis.
+Applies only for charts with X axis.
 
 
 ## xAxisSpaceBefore
@@ -313,7 +313,7 @@ Location: 24
 
 Default Value : 5
 
-Applies only for graphs with X axis.
+Applies only for charts with X axis.
 
 
 ## xAxisSpaceBetweenLabels
@@ -323,7 +323,7 @@ Location: 28
 
 Default Value : 5
 
-Applies only for graphs with X axis.
+Applies only for charts with X axis.
 
 This value is the minimum space required between x labels.
 
@@ -338,7 +338,7 @@ Location: 29
 
 Default Value : 5
 
-Applies only for graphs with Y axis and if yAxisLabel is defined.
+Applies only for charts with Y axis and if yAxisLabel is defined.
 
 
 ## yAxisLabelSpaceRight
@@ -348,7 +348,7 @@ Location: 30
 
 Default Value : 5
 
-Applies only for graphs with Y axis and if yAxisLabel is defined.
+Applies only for charts with Y axis and if yAxisLabel is defined.
 
 
 ## yAxisSpaceLeft
@@ -358,7 +358,7 @@ Location: 31
 
 Default Value : 5
 
-Applies only for graphs with Y axis.
+Applies only for charts with Y axis.
 
 
 ## yAxisSpaceRight
@@ -368,7 +368,7 @@ Location: 32
 
 Default Value : 5
 
-Applies only for graphs with Y axis.
+Applies only for charts with Y axis.
 
 
 ## yAxisUnitSpaceAfter
@@ -378,7 +378,7 @@ Location: 34
 
 Default Value : 5
 
-Applies only for graphs with Y axis and if yAxisUnit is defined.
+Applies only for charts with Y axis and if yAxisUnit is defined.
 
 
 ## yAxisUnitSpaceBefore
@@ -388,7 +388,7 @@ Location: 33
 
 Default Value : 5
 
-Applies only for graphs with Y axis and if yAxisUnit is defined.
+Applies only for charts with Y axis and if yAxisUnit is defined.
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_115_Multiple_Graphs]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_120_Spacing_Layout]]<BR>
