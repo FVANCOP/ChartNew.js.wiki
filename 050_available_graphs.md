@@ -1,8 +1,8 @@
 [[Previous Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|060_produce_simple_graph]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-# 4. Available graph types
+# 4. Available chart types
 
-In current version, 9 graph types are available&nbsp;: 
+In current version, 9 chart types are available&nbsp;: 
 
 **1. [[Line|070_010_Line]]**                          
 
