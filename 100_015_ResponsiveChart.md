@@ -8,6 +8,10 @@ REMARK : this option is not working when multiple charts are draw in a single ca
 
 ## Contents
 * [responsive](#responsive)
+* [responsiveMaxHeight](#responsivemaxheight)
+* [responsiveMaxWidth](#responsivemaxwidth)
+* [responsiveMinHeight](#responsiveminheight)
+* [responsiveMinWidth](#responsiveminwidth)
 * [maintainAspectRatio](#maintainaspectratio)
 
 ## responsive
@@ -21,6 +25,66 @@ __Description__ : make a chart responsive (<=> size is adapted automatically to 
 **Default value** : 'false'
 
 **Sample** : responsive : true
+
+**See also** : 
+
+
+## responsiveMaxHeight
+
+__Description__ : when a graph is responsive, you can limit the maximum height of the graph with option responsiveMaxHeight.
+
+**Chart types** : All
+
+**Values** : positive integer value
+
+**Default value** : 9999999 (<=> no maximum)
+
+**Sample** : responsiveMaxHeight : 500
+
+**See also** : 
+
+
+## responsiveMaxWidth
+
+__Description__ : when a graph is responsive, you can limit the maximum width of the graph with option responsiveMaxWidth.
+
+**Chart types** : All
+
+**Values** : positive integer value
+
+**Default value** : 9999999 (<=> no maximum)
+
+**Sample** : responsiveMaxWidth : 500
+
+**See also** : 
+
+
+## responsiveMinHeight
+
+__Description__ : when a graph is responsive, you can limit the minimum height of the graph with option responsiveMinHeight.
+
+**Chart types** : All
+
+**Values** : positive integer value
+
+**Default value** : 0 (<=> no minimum)
+
+**Sample** : responsiveMinHeight : 500
+
+**See also** : 
+
+
+## responsiveMinWidth
+
+__Description__ : when a graph is responsive, you can limit the minimum width of the graph with option responsiveMinWidth.
+
+**Chart types** : All
+
+**Values** : positive integer value
+
+**Default value** : 9999999 (<=> no maximum)
+
+**Sample** : responsiveMinWidth : 500
 
 **See also** : 
 
