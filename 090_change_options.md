@@ -12,34 +12,34 @@ In order to avoid this disadvantage, another solution has been implemented. Crea
 Skeleton JS file : 
 
     var charJSPersonalDefaultOptions = { 
-    //Define here the options for which the default value has to be changed in all graph type
+    //Define here the options for which the default value has to be changed in all charts type
     }
     var charJSPersonalDefaultOptionsLine = { 
-    // Define here the options for which the default value has to be changed for Line graph
+    // Define here the options for which the default value has to be changed for Line chart
     }
     var charJSPersonalDefaultOptionsRadar = { 
-    // Define here the options for which the default value has to be changed for Radar graph
+    // Define here the options for which the default value has to be changed for Radar chart
     }
     var charJSPersonalDefaultOptionsPolarArea = { 
-    // Define here the options for which the default value has to be changed for PolarArea  graph
+    // Define here the options for which the default value has to be changed for PolarArea  chart
     }
     var charJSPersonalDefaultOptionsPie = { 
-    // Define here the options for which the default value has to be changed for Pie graph
+    // Define here the options for which the default value has to be changed for Pie chart
     }
     var charJSPersonalDefaultOptionsDoughnut = { 
-    // Define here the options for which the default value has to be changed for Doughnut graph
+    // Define here the options for which the default value has to be changed for Doughnut chart
     }
     var charJSPersonalDefaultOptionsBar = { 
-    // Define here the options for which the default value has to be changed for Bar graph
+    // Define here the options for which the default value has to be changed for Bar chart
     }
     var charJSPersonalDefaultOptionsStackedBar = { 
-    // Define here the options for which the default value has to be changed for StackedBar graph
+    // Define here the options for which the default value has to be changed for StackedBar chart
     }
     var charJSPersonalDefaultOptionsHorizontalBar = { 
-    // Define here the options for which the default value has to be changed for HorizontalBar graph
+    // Define here the options for which the default value has to be changed for HorizontalBar chart
     }
     var charJSPersonalDefaultOptionsHorizontalStackedBar = { 
-    // Define here the options for which the default value has to be changed for HorizontalStackedBar graph
+    // Define here the options for which the default value has to be changed for HorizontalStackedBar chart
     }
 
 
@@ -51,38 +51,38 @@ By default, annotations and legend are not active. The default value for options
 
 
     var charJSPersonalDefaultOptions = { 
-    //Define here the options for which the default value has to be changed in all graph type
+    //Define here the options for which the default value has to be changed in all chart type
     annotateDisplay : true,
     legend: true
     }
     var charJSPersonalDefaultOptionsLine = { 
-    // Define here the options for which the default value has to be changed for Line graph
+    // Define here the options for which the default value has to be changed for Line chart
     }
     var charJSPersonalDefaultOptionsRadar = { 
-    // Define here the options for which the default value has to be changed for Radar graph
+    // Define here the options for which the default value has to be changed for Radar chart
     }
     var charJSPersonalDefaultOptionsPolarArea = { 
-    // Define here the options for which the default value has to be changed for PolarArea  graph
+    // Define here the options for which the default value has to be changed for PolarArea  chart
     }
     var charJSPersonalDefaultOptionsPie = { 
-    // Define here the options for which the default value has to be changed for Pie graph
+    // Define here the options for which the default value has to be changed for Pie chart
     legend : false,
     inGraphDataShow : true
     }
     var charJSPersonalDefaultOptionsDoughnut = { 
-    // Define here the options for which the default value has to be changed for Doughnut graph
+    // Define here the options for which the default value has to be changed for Doughnut chart
     }
     var charJSPersonalDefaultOptionsBar = { 
-    // Define here the options for which the default value has to be changed for Bar graph
+    // Define here the options for which the default value has to be changed for Bar chart
     }
     var charJSPersonalDefaultOptionsStackedBar = { 
-    // Define here the options for which the default value has to be changed for StackedBar graph
+    // Define here the options for which the default value has to be changed for StackedBar chart
     }
     var charJSPersonalDefaultOptionsHorizontalBar = { 
-    // Define here the options for which the default value has to be changed for HorizontalBar graph
+    // Define here the options for which the default value has to be changed for HorizontalBar chart
     }
     var charJSPersonalDefaultOptionsHorizontalStackedBar = { 
-    // Define here the options for which the default value has to be changed for HorizontalStackedBar graph
+    // Define here the options for which the default value has to be changed for HorizontalStackedBar chart
     }
 
 
