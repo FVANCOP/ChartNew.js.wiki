@@ -12,6 +12,7 @@
 * [barStrokeWidth](#barstrokewidth)
 * [barValueSpacing](#barvaluespacing)
 * [bezierCurve](#beziercurve)
+* [bezierCurveTension](#beziercurvetension)
 * [datasetFill](#datasetfill)
 * [datasetStrokeWidth](#datasetstrokewidth)
 * [defaultFillColor](#defaultfillcolor)
@@ -166,7 +167,8 @@ __Description__ : with option barDatasetSpacing, you can define the free space a
 ## bezierCurve
 
 
-__Description__ : in line chart, you can round the lines between two points or drawn line segments. Use option bezierCurve for defining your choice.
+__Description__ : in line chart, you can round the lines between two points or drawn line segments. Use option bezierCurve for defining your choice.<BR>
+Since version 2, the algorith implemented for the bezierCurve is the one explained by Rob Spencer at http://scaledinnovation.com/analytics/splines/aboutSplines.html. 
 
 ![Line](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Line.png)
 
@@ -181,7 +183,24 @@ __Description__ : in line chart, you can round the lines between two points or d
 
 **Sample** : bezierCurve : false
 
-**See also** :
+**See also** : [bezierCurveTension](#beziercurvetension)
+
+
+## bezierCurveTension
+
+
+__Description__ : in Rob Spencer algorith, there is a "tension" variable; By default, the tension is set to 0.4. Setting the tension to 0 is equivalent to draw straight lines (<=> bezierCurve=false)
+
+
+**Chart types** : line
+
+**Values** : numeric value
+
+**Default value** : 0.4
+
+**Sample** : bezierCurveTension : 0.3
+
+**See also** : [bezierCurve](#beziercurve)
 
 
 ## datasetFill
