@@ -18,8 +18,7 @@ see : TO BE WRITTEN
 
 **New specifications**
 
-New specifications for [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]]<BR>
-New specifications for [[Radar datasets|070_040_Radar#markershape - pointdotradius - pointstrokewidth]]
+New specifications for [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]] and for [[Radar datasets|070_040_Radar#markershape - pointdotradius - pointstrokewidth]] :you can now draw several markers on points : circles, diamonds, squares, plus, cross and triangles.
 
 ![markers](http://fvancop.github.io/ChartNew.js/Canvas/makers.png)
  
