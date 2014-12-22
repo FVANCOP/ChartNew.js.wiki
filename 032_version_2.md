@@ -25,13 +25,15 @@ see : TO BE WRITTEN
 
 Several new options have been implemented : 
 
-- AnimationByData for Pie/Doughnut/PolarArea charts - authorized values : true, false or "ByArc" see Samples/animation_pie.html, Samples/animation_doughnut.html, Samples/animation_poloararea.html
-<BR>&nbsp;&nbsp;&nbsp;&nbsp;see : [[Animation - animationByData|100_010_Animation#animationbydata]]
+- [[Animation - animationByData|100_010_Animation#animationbydata]]
 - valueZero (0.000000...1)
-- bezierCurveTension (default value 0.4)
-<BR>&nbsp;&nbsp;&nbsp;&nbsp;see : [[Chart Layout - bezierCurveTension|100_070_Graph_Layout#beziercurvetension]]
+- [[Chart Layout - bezierCurveTension|100_070_Graph_Layout#beziercurvetension]]
 - markerShape (you can now draw other shapes on points)
-- responsiveMinWidth, responsiveMaxWidth, responsiveMinHeight, responsiveMaxHeight
+100_015_ResponsiveChart
+- new responsive options [[responsiveMaxHeight|#responsivemaxheight]]
+ ; [[responsiveMaxWidth|#responsivemaxwidth]]
+; [[responsiveMinHeight|#responsiveminheight]]
+; [[responsiveMinWidth|#responsiveminwidth]]
 
 see : TO BE WRITTEN
 
