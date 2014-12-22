@@ -2,7 +2,7 @@
 
 # Save to Png file
 
-In order to help the user to save the graph into a PNG file, several options have been setup.
+In order to help the user to save the chart into a PNG file, several options have been setup.
 
 ## Contents
 * [savePng](#savepng)
@@ -14,9 +14,9 @@ In order to help the user to save the graph into a PNG file, several options hav
 ## savePng
 
 
-__Description__: if you set the option savePng to true, the functions that help to save the graph into a png file are activated. When this option is set to true and if none of the associated options are changed, when you click with the right mouse button on the graph, the graph is displayed in a new window and can easely be saved there.
+__Description__: if you set the option savePng to true, the functions that help to save the chart into a png file are activated. When this option is set to true and if none of the associated options are changed, when you click with the right mouse button on the chart, the chart is displayed in a new window and can easely be saved there.
 
-**Graph type**: all
+**Chart type**: all
 
 **Value**: true or false
 
@@ -30,9 +30,9 @@ __Description__: if you set the option savePng to true, the functions that help 
 ## savePngBackgroundColor
 
 
-__Description__: Unless the user has defined a background color for the canvas, there is no background color for the graph. With option savePngBackgroundColor you can define a background color for the saved graph.
+__Description__: Unless the user has defined a background color for the canvas, there is no background color for the chart. With option savePngBackgroundColor you can define a background color for the saved chart.
 
-**Graph type**: all
+**Chart type**: all
 
 **Value**: any valid color
 
@@ -46,9 +46,9 @@ __Description__: Unless the user has defined a background color for the canvas, 
 ## savePngFunction
 
 
-__Description__: the graph will be saved when the user perform a specific action on the graph. Specify the action with option savePngFunction
+__Description__: the chart will be saved when the user perform a specific action on the chart. Specify the action with option savePngFunction
 
-**Graph type**: all
+**Chart type**: all
 
 **Value**: any valid mouse movement (see chapter about mouse movement)
 
@@ -61,14 +61,14 @@ __Description__: the graph will be saved when the user perform a specific action
 
 ## savePngOutput
 
-__Description__: When the user perform the action for saving the graph, different effect are possible : <BR>
-* &nbsp;&nbsp;&nbsp;&nbsp;The graph can be displayed in a new window and from there, you can save it.
-* &nbsp;&nbsp;&nbsp;&nbsp;The graph can be displayed in the current window and from there, you can save it;
-* &nbsp;&nbsp;&nbsp;&nbsp;The graph can be immediately saved to a png file.
+__Description__: When the user perform the action for saving the chart, different effect are possible : <BR>
+* &nbsp;&nbsp;&nbsp;&nbsp;The chart can be displayed in a new window and from there, you can save it.
+* &nbsp;&nbsp;&nbsp;&nbsp;The chart can be displayed in the current window and from there, you can save it;
+* &nbsp;&nbsp;&nbsp;&nbsp;The chart can be immediately saved to a png file.
 
 **Remark** : None of those three effect is running correctly on all browsers; The “NewWindow” is the less bad solution… 
 
-**Graph type**: all
+**Chart type**: all
 
 **Value**: "NewWindow", "CurrentWindow", "Save"
 
@@ -80,7 +80,7 @@ __Description__: When the user perform the action for saving the graph, differen
 
 __Description__: If you use `savePngOutput: "Save"` you can also specify a file name.
 
-**Graph type**: all
+**Chart type**: all
 
 **Value**: any string (without ".png")
 
