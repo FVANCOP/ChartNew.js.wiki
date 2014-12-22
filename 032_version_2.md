@@ -15,6 +15,11 @@ With this new possibility, several open requests could be resolved (Issue 169, i
 
 see : TO BE WRITTEN
 
+
+**New specifications**
+
+New specifications for [[Line dataset|070_010_Line#markershape]]
+ 
 **New variables for templates**
 
 With the first version of ChartNew.js, variables v1->v12/v13 could be used in templates for InGraphData and Annotates. With version 2, lot of others variables can be used. And adding a new variable would be easy. So if you have a request for an additional variable, just ask for it (open an issue for it and explain which variable you want) and it will be added. 
@@ -29,7 +34,6 @@ Several new options have been implemented :
 - [[Other options - zeroValue|100_900_other_options#zerovalue]]
 - [[Chart Layout - bezierCurveTension|100_070_Graph_Layout#beziercurvetension]]
 - markerShape (you can now draw other shapes on points)
-100_015_ResponsiveChart
 - new responsive options [[responsiveMaxHeight|100_015_ResponsiveChart#responsivemaxheight]]
  ; [[responsiveMaxWidth|100_015_ResponsiveChart#responsivemaxwidth]]
 ; [[responsiveMinHeight|100_015_ResponsiveChart#responsiveminheight]]
