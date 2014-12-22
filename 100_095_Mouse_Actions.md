@@ -2,23 +2,23 @@
 
 # Mouse Actions
 
-Through mouse actions (click, move on) on the graph, you can call self written functions. This chapter explains how to define those actions.
+Through mouse actions (click, move on) on the chart, you can call self written functions. This chapter explains how to define those actions.
 
 An example can be found in Samples\mouse_actions.html.
 
 ## mouse options 
 
-By default, nothing occurs when you act with your mouse on a graph (except if you have activated the [[SavePng| 100_100_Save_to_Png#SavePng]] or the [[annotateDisplay|100_020_Annotations#annotatedisplay]] option). 
-If you want that a function is called when you act with the mouse on the graph, you have to define the function and to assign it on the associated option.
+By default, nothing occurs when you act with your mouse on a chart (except if you have activated the [[SavePng| 100_100_Save_to_Png#SavePng]] or the [[annotateDisplay|100_020_Annotations#annotatedisplay]] option). 
+If you want that a function is called when you act with the mouse on the chart, you have to define the function and to assign it on the associated option.
 
 Available options : 
  
-      mouseDownLeft : activates a function when you perform a left click on the graph;
-      mouseDownRight : activates a function when you perform a left click on the graph;
-      mouseDownMiddle : activates a function when you perform a left click on the graph;
-      mouseMove : activates a function when the mouse moves upon the graph;
-      mouseOut : activates a function when the mouse leaves the graph area;
-      mouseWheel : activates a function when the mouse wheel is used upon the graph area;
+      mouseDownLeft : activates a function when you perform a left click on the chart;
+      mouseDownRight : activates a function when you perform a left click on the chart;
+      mouseDownMiddle : activates a function when you perform a left click on the chart;
+      mouseMove : activates a function when the mouse moves upon the chart;
+      mouseOut : activates a function when the mouse leaves the chart area;
+      mouseWheel : activates a function when the mouse wheel is used upon the chart area;
 
 Example : 
 
@@ -31,9 +31,9 @@ Example :
        mouseDownLeft : fctMouseDownLeft
     }
 
-Suppose that you define this function and associates that 'opt' variable to a graph produced with ChartNew.js.
+Suppose that you define this function and associates that 'opt' variable to a chart produced with ChartNew.js.
 If you click on a data (a bar, a point on a line, a piece of a Pie), the message "Click on left button' will appear; 
-If you click on the graph but not on a data ,the message "You click the left button but not on a data" will be displayed. 
+If you click on the chart but not on a data ,the message "You click the left button but not on a data" will be displayed. 
 
 ## mouse functions
 
@@ -55,15 +55,15 @@ The canvas himself is passed as second parameter to the function.
 
 ### Parameter 3 & Parameter 4 : config & data
 
-The config options of the canvas and the data of the graph are passed has third and fourth parameter.
+The config options of the canvas and the data of the chart are passed has third and fourth parameter.
 
 ### Parameter 5 : other
 
 The last parameter is more complicate to explain, but it is the most important one !
 
-If the mouse action occurs when the mouse is NOT over a piece of the graph (point, bar, piece of pie), this parameter will have the value 'null'.  
+If the mouse action occurs when the mouse is NOT over a piece of the chart (point, bar, piece of pie), this parameter will have the value 'null'.  
 
-If the mouse action occurs when the mouse is over a piece of the graph (point, bar, piece of pie), this parameter receives lot of values : other.v1, other.v2, etc... other.v12 are initialised with values associated to the piece of graph the mouse is on.
+If the mouse action occurs when the mouse is over a piece of the chart (point, bar, piece of pie), this parameter receives lot of values : other.v1, other.v2, etc... other.v12 are initialised with values associated to the piece of chart the mouse is on.
 
 Explanation of the values are v1 -> v12 (or even v13) are explained in Chapter  [[Template Variables|120_Template_variables#inGraphDataTmpl/annotateLabel]].
   
