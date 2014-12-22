@@ -2,10 +2,10 @@
 
 # CrossImage
 
-In previous chapter, we have explained how to put text accross the graph. We will now explain how to put graphics through the graph.
+In previous chapter, we have explained how to put text accross the chart. We will now explain how to put images through the chart.
 
 
-With crossImage options, you can draw more than one image on the graph : the values for all options related to crossImage are arrays of values. 
+With crossImage options, you can draw more than one image on the chart : the values for all options related to crossImage are arrays of values. 
 The most important option is “crossImage” (the first option explained here after). If the crossImage option is an array with “n” values, only the “n”-first values in the array of the other associated options will be taken in account. If the value of one of the other associated options has less than “n” values, the last defined value will be taken in account for the “missing” values.
 
 Example : 
@@ -40,9 +40,9 @@ crossImage is really a powerfull set of options…. but really difficult to expl
 ## crossImage
 
 
-__Description__ : in the crossImage option, specify – in the form of an array - the images that have to be printed in your graph.
+__Description__ : in the crossImage option, specify – in the form of an array - the images that have to be printed in your chart.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : an array of images.
 
@@ -63,10 +63,10 @@ __Description__ : in the crossImage option, specify – in the form of an array 
 ## crossImageAlign
 
 
-__Description__ : Through other options – see crossImageRelativePosX, crossImageRelativePosY, crossImagePosX and crossImagePosY -, you can specify a position of the Image on the graph. Associated to this position, through option crossImageAlign, you can specify the horizontal alignment of the Image.
+__Description__ : Through other options – see crossImageRelativePosX, crossImageRelativePosY, crossImagePosX and crossImagePosY -, you can specify a position of the Image on the chart. Associated to this position, through option crossImageAlign, you can specify the horizontal alignment of the Image.
 If the assigned value is “default”, the position will depend on the parameter crossImageRelativePosX.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : “left”, “center”, “right” or “default”
 
@@ -80,9 +80,9 @@ If the assigned value is “default”, the position will depend on the paramete
 ## crossImageAngle
 
 
-__Description__ : Through other options – see crossImageRelativePosX, crossImageRelativePosY, crossImagePosX and crossImagePosY -, you can specify a position of the image on the graph. Specify the rotation angle to apply for the image through the crossImageAngle option.
+__Description__ : Through other options – see crossImageRelativePosX, crossImageRelativePosY, crossImagePosX and crossImagePosY -, you can specify a position of the image on the chart. Specify the rotation angle to apply for the image through the crossImageAngle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 0->360
 
@@ -96,10 +96,10 @@ __Description__ : Through other options – see crossImageRelativePosX, crossIma
 ## crossImageBaseline
 
 
-__Description__ : Through other options – see crossImageRelativePosX, crossImageRelativePosY, crossImagePosX and crossImagePosY -, you can specify a position for the image on the graph. Associated to this position, through option crossImageBaseline, you can specify the vertical alignment of the image.
+__Description__ : Through other options – see crossImageRelativePosX, crossImageRelativePosY, crossImagePosX and crossImagePosY -, you can specify a position for the image on the chart. Associated to this position, through option crossImageBaseline, you can specify the vertical alignment of the image.
 If the assigned value is “default”, the position will depend on the parameter crossImageRelativePosY.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : “bottom”, “middle”, “top” or “default”
 
@@ -116,7 +116,7 @@ If the assigned value is “default”, the position will depend on the paramete
 __Description__ :  Each crossImage can be displayed at each iteration or at a specific iteration of the animation.
 If you specify “all”, the image will be displayed at each iteration; if you specify “first”, the image will be displayed at first iteration; If you specify “last”, the image will be displayed at last iteration; If you specify a number, the image will be displayed at this iteration of the animation. If you specify "background", the image will be drawn at the very beginning of the procedure (before the printing of the titles, legend and labels (see - special case : drawing a background image).
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : “all”, “first”, “last”, "background" or an integer.
 
@@ -130,9 +130,9 @@ If you specify “all”, the image will be displayed at each iteration; if you 
 ## crossImageOverlay
 
 
-__Description__ : the image can be written over the graph or under the graph. Specify true if the image is displayed over the graph; false otherwise.
+__Description__ : the image can be written over the chart or under the chart. Specify true if the image is displayed over the chart; false otherwise.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** :true or false
 
@@ -148,7 +148,7 @@ __Description__ : the image can be written over the graph or under the graph. Sp
 
 __Description__ : whith the options crossImageRelativePosX, crossImageRelativePosY you can specify a relative position for the image; The crossImagePosX specifies the horizontal padding position of the image in pixels.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 
 
@@ -164,7 +164,7 @@ __Description__ : whith the options crossImageRelativePosX, crossImageRelativePo
 
 __Description__ : whith the options crossImageRelativePosX, crossImageRelativePosY you can specify a relative position for the image; The crossImagePosY specifies the vertical padding position of the image in pixels.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 
 
@@ -180,13 +180,13 @@ __Description__ : whith the options crossImageRelativePosX, crossImageRelativePo
 
 __Description__ : with option crossImageRelativePosX, you specifiy the horizontal position of the image in the canvas :<BR> 
 *&nbsp;&nbsp;&nbsp;&nbsp;0 : on the left of the canvas;<BR>
-*&nbsp;&nbsp;&nbsp;&nbsp;1 : on the left of the graph (-> position of the Y left Axis)<BR>
-*&nbsp;&nbsp;&nbsp;&nbsp;2 : on the center of the graph<BR>
+*&nbsp;&nbsp;&nbsp;&nbsp;1 : on the left of the chart (-> position of the Y left Axis)<BR>
+*&nbsp;&nbsp;&nbsp;&nbsp;2 : on the center of the chart<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;-2 : on the center of the canvas<BR>
-*&nbsp;&nbsp;&nbsp;&nbsp;3 : on the right of the graph (-> position of the Y right Axis)<BR>
+*&nbsp;&nbsp;&nbsp;&nbsp;3 : on the right of the chart (-> position of the Y right Axis)<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;4 : on the right of the canvas<BR>
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 0,1,2, -2, 3, 4
 
@@ -200,13 +200,13 @@ Example : see crossTextRelativePosX sample in previous chapter.
 
 __Description__ : with option crossImageRelativePosY, you specifiy the vertical position of the image in the canvas : <BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;0 : at the top of the canvas;<BR>
-*&nbsp;&nbsp;&nbsp;&nbsp;1 : at the top of the graph (-> position of the X top Axis)<BR>
-*&nbsp;&nbsp;&nbsp;&nbsp;2 : on the center of the graph<BR>
+*&nbsp;&nbsp;&nbsp;&nbsp;1 : at the top of the chart (-> position of the X top Axis)<BR>
+*&nbsp;&nbsp;&nbsp;&nbsp;2 : on the center of the chart<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;-2 : on the center of the canvas<BR>
-*&nbsp;&nbsp;&nbsp;&nbsp;3 : at the bottom of the graph (-> position of the X bottom Axis)<BR>
+*&nbsp;&nbsp;&nbsp;&nbsp;3 : at the bottom of the chart (-> position of the X bottom Axis)<BR>
 *&nbsp;&nbsp;&nbsp;&nbsp;4 : at the bottom of the canvas<BR>
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 0, 1, 2, -2, 3, 4
 
@@ -218,7 +218,7 @@ Example : see crossTextRelativePosY sample in previous chapter.
 
 ## special case : drawing a background image
 
-If you want to draw a background image for your graph, you have to specify "animation:false", the value for the crossImageIter option has to be "background" and the option for crossImageOverlay has to be false.
+If you want to draw a background image for your chart, you have to specify "animation:false", the value for the crossImageIter option has to be "background" and the option for crossImageOverlay has to be false.
 
 Example : 
      crossImage : [backgroundimg],
