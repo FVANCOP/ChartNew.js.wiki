@@ -20,6 +20,24 @@ With options, you can change lot of things in your chart : draw a legend, a titl
 
 ##Solution 1
 
+Pass your options as an array of values as second parameter – Example : Pie Chart sample.
+
+     window.onload = function() {
+     new Chart(document.getElementById("canvas").getContext("2d")).Pie(datapie,
+     {    inGraphDataShow : true, 
+          inGraphDataAnglePosition : 2,
+          inGraphDataRadiusPosition: 2,
+          inGraphDataRotate : "inRadiusAxisRotateLabels",
+          inGraphDataAlign : "center",
+          inGraphDataVAlign : "middle",
+          inGraphDataFontColor : "white",
+          inGraphDataFontSize : 16
+     });
+     }
+
+
+##Solution 2
+
 Step 1 : define a variable with your options – Example : options defined for the Pie Chart sample
 
     var myoptions = { 
