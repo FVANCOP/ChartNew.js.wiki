@@ -2,11 +2,11 @@
 
 # CrossText
 
-On several part of the graph, you can put text : title, sub-title, footnote, axis labels, etc… CrossText is another possibility to add text on your graph. With CrossText, you can put text where ever you want! For instance, if you want to write the text “SPECIMEN” or “TEST” through your graph, it is possible with the crossText options.
+On several part of the chart, you can put text : title, sub-title, footnote, axis labels, etc… CrossText is another possibility to add text on your chart. With CrossText, you can put text where ever you want! For instance, if you want to write the text “SPECIMEN” or “TEST” through your chart, it is possible with the crossText options.
 
 ![Pie](http://fvancop.github.io/ChartNew.js/Canvas/100_040_Pie.png)
 
-With crossText options, you put more than one text on the graph : the values for all options related to crossText are arrays of values. The most important option is “crossText” (the first option explained here after). If the crossText option is an array with “n” values, only the “n”-first values in the array of the other associated options will be taken in account. If the value of one of the other associated options has less than “n” values, the last defined value will be taken in account for the “missing” values.
+With crossText options, you put more than one text on the chart : the values for all options related to crossText are arrays of values. The most important option is “crossText” (the first option explained here after). If the crossText option is an array with “n” values, only the “n”-first values in the array of the other associated options will be taken in account. If the value of one of the other associated options has less than “n” values, the last defined value will be taken in account for the “missing” values.
 
 Example :
 
@@ -47,9 +47,9 @@ crossText is really a powerfull set of options…. but really difficult to expla
 ##crossText
 
 
-__Description__ : in the crossText option, specify – in the form of an array - the texts that has to be printed in your graph. In some case, it could be that you want to specify a text that is changing during the animation. Example : in the middle of an animated doughnut graph, you want to display a value that increases with the animation. The last value to display (when the animation is terminated) is the first value of the doughnut element. If you want to do this, specify “%” as text value and specify a function in crossTextFunction option. See crossTextFunction for more explanations.
+__Description__ : in the crossText option, specify – in the form of an array - the texts that has to be printed in your chart. In some case, it could be that you want to specify a text that is changing during the animation. Example : in the middle of an animated doughnut chart, you want to display a value that increases with the animation. The last value to display (when the animation is terminated) is the first value of the doughnut element. If you want to do this, specify “%” as text value and specify a function in crossTextFunction option. See crossTextFunction for more explanations.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : an array of text values.
 
@@ -63,9 +63,9 @@ __Description__ : in the crossText option, specify – in the form of an array -
 ##crossTextAlign
 
 
-__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the graph. Associated to this position, through option crossTextAlign, you can specify the horizontal alignment of the text. If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosX.
+__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the chart. Associated to this position, through option crossTextAlign, you can specify the horizontal alignment of the text. If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosX.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : “left”, “center”, “right” or “default”
 
@@ -79,9 +79,9 @@ __Description__ : Through other options – see crossTextRelativePosX, crossText
 ##crossTextAngle
 
 
-__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the graph. Specify the rotation angle to apply for the text through the crossTextAngle option.
+__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position of the text on the chart. Specify the rotation angle to apply for the text through the crossTextAngle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 0->360
 
@@ -95,9 +95,9 @@ __Description__ : Through other options – see crossTextRelativePosX, crossText
 ##crossTextBaseline
 
 
-__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position for the text on the graph. Associated to this position, through option crossTextBaseline, you can specify the vertical alignment of the text. If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosY.
+__Description__ : Through other options – see crossTextRelativePosX, crossTextRelativePosY, crossTextPosX and crossTextPosY -, you can specify a position for the text on the chart. Associated to this position, through option crossTextBaseline, you can specify the vertical alignment of the text. If the assigned value is “default”, the position will depend on the parameter crossTextRelativePosY.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : “bottom”, “middle”, “top” or “default”
 
@@ -113,7 +113,7 @@ __Description__ : Through other options – see crossTextRelativePosX, crossText
 
 __Description__ : specify the font color with the option crossTextFontColor
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : an array of colors
 
@@ -129,7 +129,7 @@ __Description__ : specify the font color with the option crossTextFontColor
 
 __Description__ : specify the font of the texts with option crossTextFontFamily.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : an array of available font.
 
@@ -144,7 +144,7 @@ __Description__ : specify the font of the texts with option crossTextFontFamily.
 
 __Description__ : Specify the font size with option crossTextFontSize
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : an array of positive integer.
 
@@ -160,7 +160,7 @@ __Description__ : Specify the font size with option crossTextFontSize
 
 __Description__ : specify the font style of the texts with option crossTextFontStyle.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** :
 
@@ -180,9 +180,9 @@ __Description__ : crossText can be a variable text defined through a function. F
 
 How to achieve such a result ?
 
-For each variable text, set a value of “%” in the crossText option. In our sample, there are 3 variable texts : crossText : [“%”,”%”,”%”] If one of the texts is a variable text, you have to specify a function that will be called several times during the animation. This function has to return the text that has to be displayed. In the option crossTextFunction, you have to specify the name of the called function and, in your personal web page, you have to write the code of this function. When is the function called ? In important point that you have to know is “when is the function called”. If the option “animation” is set to true, the graph appears progressively. The display is cut in steps. At each step, the display evolves to the final result. Between each step, the graph zone of the canvas is completely erased. If the option “animation” is set to false, consider that there is only one step. For each variable crossText (“%” as first character), the function can be called :
+For each variable text, set a value of “%” in the crossText option. In our sample, there are 3 variable texts : crossText : [“%”,”%”,”%”] If one of the texts is a variable text, you have to specify a function that will be called several times during the animation. This function has to return the text that has to be displayed. In the option crossTextFunction, you have to specify the name of the called function and, in your personal web page, you have to write the code of this function. When is the function called ? In important point that you have to know is “when is the function called”. If the option “animation” is set to true, the chart appears progressively. The display is cut in steps. At each step, the display evolves to the final result. Between each step, the chart zone of the canvas is completely erased. If the option “animation” is set to false, consider that there is only one step. For each variable crossText (“%” as first character), the function can be called :
 *    at each iteration or on a specific iteration (see option crossTextIter)
-*    either before the graph is displayed or after (see option crossTextOverlay).
+*    either before the chart is displayed or after (see option crossTextOverlay).
 
 Parameters of the function At each call, the function receives serveral parameters :
 
@@ -190,12 +190,12 @@ function myFunction(numtxt,valtxt,ctx,config,posX,posY,borderX,borderY,overlay,d
 *    numtxt : number of the variable crossText;
 *    valtxt : value of the variable crossText option associated;
 *    ctx : context that is calling the function;
-*    config : options of the graph;
-*    overlay : true if the function is called before the graph is drawn; false otherwise (value in option config.crossTextOverlay[numtxt];)
-*    posX,posY : coordinates of the center of the graph;
-*    borderX: x-width (in pixels) between the graph zone and the left border;
-*    borderY : y-heigth (in pixels) between the graph zone and the top border;
-*    data : data associated to the graph;
+*    config : options of the chart;
+*    overlay : true if the function is called before the chart is drawn; false otherwise (value in option config.crossTextOverlay[numtxt];)
+*    posX,posY : coordinates of the center of the chart;
+*    borderX: x-width (in pixels) between the chart zone and the left border;
+*    borderY : y-heigth (in pixels) between the chart zone and the top border;
+*    data : data associated to the chart;
 *    animPC : animPC is a value between 0 and 1; During the animation, animPC increase and will get the value 1 at the last iteration of the animation.
 
 The function has to return a text value corresponding to what has to be displayed for this variable (numtxt) at this iteration.
@@ -262,7 +262,7 @@ It is really difficult to explain, but it is really powerfull… Try and analyse
      </body>
      </html>
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : the name of a function written by you.
 
@@ -278,7 +278,7 @@ It is really difficult to explain, but it is really powerfull… Try and analyse
 
 __Description__ : Each crossText can be displayed at each iteration or at a specific iteration of the animation. If you specify “all”, the text will be displayed at each iteration; if you specify “first”, the text will be displayed at first iteration; If you specify “last”, the text will be displayed at last iteration; If you specify a number, the text will be displayed at this iteration of the animation. 
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : “all”, “first”, “last” or an integer.
 
@@ -292,9 +292,9 @@ __Description__ : Each crossText can be displayed at each iteration or at a spec
 ##crossTextOverlay
 
 
-__Description__ : the text can be written over the graph or under the graph. Specify true if the text is displayed over the graph; false otherwise.
+__Description__ : the text can be written over the chart or under the chart. Specify true if the text is displayed over the chart; false otherwise.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** :true or false
 
@@ -310,7 +310,7 @@ __Description__ : the text can be written over the graph or under the graph. Spe
 
 __Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY you can specify a relative position for the text; The crossTextPosX specifies the horizontal padding position of the text in pixels.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** :
 
@@ -326,7 +326,7 @@ __Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY
 
 __Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY you can specify a relative position for the text; The crossTextPoY specifies the vertical padding position of the text in pixels.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** :
 
@@ -342,13 +342,13 @@ __Description__ : whith the options crossTextRelativePosX, crossTextRelativePosY
 
 __Description__ : with option crossTextRelativePosX, you specifiy the horizontal position of the text in the canvas :
 *    0 : on the left of the canvas;
-*    1 : on the left of the graph (-> potistion of the Y left Axis)
-*    2 : on the center of the graph
+*    1 : on the left of the chart (-> potistion of the Y left Axis)
+*    2 : on the center of the chart
 *    -2 : on the center of the canvas
-*    3 : on the right of the graph (-> position of the Y right Axis)
+*    3 : on the right of the chart (-> position of the Y right Axis)
 *    4 : on the right of the canvas
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 0,1,2, -2, 3, 4
 
@@ -374,13 +374,13 @@ __Description__ : with option crossTextRelativePosX, you specifiy the horizontal
 
 __Description__ : with option crossTextRelativePosY, you specifiy the vertical position of the text in the canvas :
 *    0 : at the top of the canvas;
-*    1 : at the top of the graph (-> position of the X top Axis)
-*    2 : on the center of the graph
+*    1 : at the top of the chart (-> position of the X top Axis)
+*    2 : on the center of the chart
 *    -2 : on the center of the canvas
-*    3 : at the bottom of the graph (-> position of the X bottom Axis)
+*    3 : at the bottom of the chart (-> position of the X bottom Axis)
 *    4 : at the bottom of the canvas
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : 0, 1, 2, -2, 3, 4
 
