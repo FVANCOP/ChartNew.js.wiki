@@ -43,9 +43,9 @@ Several new options have been implemented :
 
 see : TO BE WRITTEN
 
-**Main bug fixed**
+**Main fixed bugs**
 
-In version 2, lot of bug were fixed. This is a list of the main fixed bugs. Lot of other not yet reported bugs were discovered during the tests phase and have been fixed.
+In version 2, lot of bugs were fixed. This is a list of the main fixed bugs. Lot of other not yet reported bugs were discovered during the tests phase and have been fixed.
 
 - bezierCurve not displayed has it should - https://github.com/FVANCOP/ChartNew.js/issues/173
 - chart where all values are missing are not drawn - https://github.com/FVANCOP/ChartNew.js/issues/179
