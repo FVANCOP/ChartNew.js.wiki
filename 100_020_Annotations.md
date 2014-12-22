@@ -3,9 +3,9 @@
 # Annotations
 
 
-If you want more information to be displayed when the mouse is hovered over a part of the graph, use the options described in this chapter.
+If you want more information to be displayed when the mouse is hovered over a part of the chart, use the options described in this chapter.
 
-REMARK : this option is not working correctly on all devices. On some devices, the graphs are not displayed at all when these options are activated.
+REMARK : this option is not working correctly on all devices. On some devices, the charts are not displayed at all when these options are activated.
 
 If you set the option “annotateDisplay” to true, the annotations will be activated with their default values.
 
@@ -27,7 +27,7 @@ If you set the option “annotateDisplay” to true, the annotations will be act
 
 __Description__ : background color of the annotations
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any color
 
@@ -43,7 +43,7 @@ __Description__ : background color of the annotations
 
 __Description__ : specify the border style of the annotations.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : see http://www.w3schools.com/jsref/prop_style_border.asp
 
@@ -59,7 +59,7 @@ __Description__ : specify the border style of the annotations.
 
 __Description__ : use this option to round the corner of the annotations
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : a pixel value (0px <=> no rounding)
 
@@ -75,7 +75,7 @@ __Description__ : use this option to round the corner of the annotations
 
 __Description__ : through several options, you can define the layout of the annotation; If you prefer, you can define the layout through a CSS description; If you want to proceed so, define the name of the CSS in option annotateClassName.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : a CSS name
 
@@ -108,7 +108,7 @@ __Description__ : through several options, you can define the layout of the anno
 
 __Description__ : set this option to true if you want to activate the annotations.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : true or false
 
@@ -124,7 +124,7 @@ __Description__ : set this option to true if you want to activate the annotation
 
 __Description__ : Font color of the annotations.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any color
 
@@ -140,7 +140,7 @@ __Description__ : Font color of the annotations.
 
 __Description__ : font of the annotations
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font (see chapter “Font Family”)
 
@@ -156,7 +156,7 @@ __Description__ : font of the annotations
 
 __Description__ : size of the annotations font
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any positive value
 
@@ -172,7 +172,7 @@ __Description__ : size of the annotations font
 
 __Description__ : style of the font in the annotations
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font style(see chapter “Font Style”)
 
@@ -186,9 +186,9 @@ __Description__ : style of the font in the annotations
 ## annotateFunction
 
 
-__Description__ : By default, the annotations appears the the mouse is hover a part of the graph. If you prefer that the annotation appears when another action is performed with the mouse (for instance a right click), specify the function here.
+__Description__ : By default, the annotations appears the the mouse is hover a part of the chart. If you prefer that the annotation appears when another action is performed with the mouse (for instance a right click), specify the function here.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any mouse action (see chapter “Mouse Actions”)
 
@@ -206,11 +206,11 @@ __Description__ : the text displayed in the annotation can be fully specified by
 Template usage is described in chapter “Templates”;
 Available variables are described in chapter “Template variables”;
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : a template text description (see chapter “Templates”).
 
-**Default value** : The default value is different for all graph type… Try and adapt if you want 
+**Default value** : The default value is different for all chart type… Try and adapt if you want 
 
 **Sample** : annotateLabel : “<%=v3%>
 
@@ -222,7 +222,7 @@ Available variables are described in chapter “Template variables”;
 
 __Description__ : padding of the text in the annotations (<=> space between the border of the annotation and the text in the annotation)
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : see http://www.w3schools.com/jsref/prop_style_padding.asp
 
