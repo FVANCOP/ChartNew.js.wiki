@@ -28,7 +28,7 @@
 
 __Description__ : sets  a color for the background of the canvas
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : See 
 
@@ -44,7 +44,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specifiy if a border as to be drawn around the canvas.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : true or false
 
@@ -60,7 +60,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the color of the canvas border
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any allowed color
 
@@ -76,7 +76,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the widh of the canvas border
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any integer
 
@@ -92,7 +92,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify a text that has to be displayed at the bottom of the canvas.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : a text 
 
@@ -124,7 +124,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the font family of the footnote – see footNote option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font (see chapter “Font Family”)
 
@@ -140,7 +140,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the font size (in pixel) of the footnote – see footNote option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : positive integer
 
@@ -156,7 +156,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the font type of the footnote – see footNote option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font style(see chapter “Font Style”)
 
@@ -172,7 +172,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify a text that has to be displayed as sub-title at the top of the canvas (under the title).
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : a text
 
@@ -188,7 +188,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the color of the sub-title – see graphSubTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any color
 
@@ -204,7 +204,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: : specify the font family of the sub-title – see graphSubTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font (see chapter “Font Family”)
 
@@ -220,7 +220,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the font size (in pixel) of the sub-title – see graphSubTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : positive integer
 
@@ -236,7 +236,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the font type of the sub-title – see graphSubTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font style(see chapter “Font Style”)
 
@@ -252,7 +252,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify a text that has to be displayed as title at the top of the canvas.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : a text
 
@@ -268,7 +268,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the color of the title – see graphTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any color
 
@@ -284,7 +284,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: : specify the font family of the title – see graphTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font (see chapter “Font Family”)
 
@@ -300,7 +300,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the font size (in pixel) of the sub-title – see graphTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : positive integer
 
@@ -316,7 +316,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Description**: specify the font type of the sub-title – see graphTitle option.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : any available font style(see chapter “Font Style”)
 
@@ -324,7 +324,7 @@ __Description__ : sets  a color for the background of the canvas
 
 **Sample** : `graphTitleFontStyle : "bold"`
 
-**See also** : graphTitle, graphTitleFontColor, graphTitleFontFamily, graphTitleFontSize, Graph Layout
+**See also** : graphTitle, graphTitleFontColor, graphTitleFontFamily, graphTitleFontSize, Chart Layout
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_050_Format]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_070_Graph_Layout]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_060_General_Layout]]<BR>
