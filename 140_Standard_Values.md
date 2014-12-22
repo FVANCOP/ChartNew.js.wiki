@@ -21,7 +21,7 @@ See following site to get a full description of what you can define : http://www
 
 ## Mouse Actions
 
-Some parameters have to define a mouse action : a specific action will be proceeded when you perform an action with the mouse on the graph.
+Some parameters have to define a mouse action : a specific action will be proceeded when you perform an action with the mouse on the chart.
 For instance, when the annotateDisplay option is set to true, the value of an area is displayed when the mouse is hover an area. By defaut, the mouse action associated to the annotateDiplay is “mousemove; So when you move the mouse over an area, the annotate is displayed. If you prefer that the action is a right click over the area, change option annotateFunction to “mousedown right”.
 
 Allowed values for the mouse options : 
