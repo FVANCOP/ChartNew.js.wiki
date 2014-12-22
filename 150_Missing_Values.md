@@ -7,9 +7,9 @@ Statistically spoken, a missing value is something important. Lot of application
 
 If among 5 students, you know the result of 4 of them, you should not compute the average as the sum of the 4 known results divided by 5. Unfortunately, lot of applications does.
 
-Similarly, when you raise the temperature each day, if you report the result on a line graph, you should not report a line to zero for the days that you omit to take the mesure.
+Similarly, when you raise the temperature each day, if you report the result on a line chart, you should not report a line to zero for the days that you omit to take the mesure.
 
-ChartNew.js take account of missing values and graph will not report missing values as zero.
+ChartNew.js take account of missing values and chart will not report missing values as zero.
 How do you specify a missing value in your data ? When nothing is specified for a value, the value will be considered as a missing value.
 
 Example : 
