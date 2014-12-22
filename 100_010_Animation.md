@@ -9,6 +9,7 @@ The chart can be displayed through an animation : the chart appears evolutively 
 * [animateScale](#animatescale)
 * [animation](#animation)
 * [animationBackward](#animationbackward)
+* [animationByData](#animationbydata)
 * [animationByDataset](#animationbydataset)
 * [animationCount](#animationcount)
 * [animationEasing](#animationeasing)
@@ -36,7 +37,7 @@ __Description__ : when set to true and the option “animation” is set to true
 
 **Sample** : `animateRotate : true`
 
-**See also** : [animateScale](#animatescale), [animation](#animation)
+**See also** : [animateScale](#animatescale), [animationByData](#animationbydata), [animation](#animation)
 
 
 ## animateScale
@@ -87,6 +88,23 @@ __Description__ : if you perform the animation more than one time, between each 
 **Sample** : `animationBackward : true`
 
 **See also** : [animationCount](#animationcount)
+
+
+## animationByData
+
+
+__Description__ : When the option animateRotate is set to true, by default, for Pie and Doughtnut charts, all data are displayed simultaniously through the animation; For PolarArea, all data are displayed simultaneously but starting at his position. If you want, you may display each data one behind the other; 
+See Samples/animation_pie.html, Samples/animation_doughnut.html and Samples/animation_polararea.html.
+
+**Chart types** : Pie, Doughnut, PolarArea
+
+**Values** : true, false or "ByArc"
+
+**Default value** : Pie, Doughtnut : true; PolarArea : "ByArc".
+
+**Sample** : `animationByData : "ByArc"`
+
+**See also** : [animateRotate](#animaterotate)
 
 
 ## animationByDataset
