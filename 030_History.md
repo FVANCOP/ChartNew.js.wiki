@@ -13,4 +13,4 @@ In December 2014, the version 2 of ChartNew.js has been published. The code has 
 Some part of the documentation is just a copy/paste from the documentation made by Nick.
 
 
-[[Previous Page|020_source_contribute]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|030_History]]<BR>
+[[Previous Page|020_source_contribute]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|032_version_2]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|030_History]]<BR>
