@@ -2,7 +2,7 @@
 
 # Statistics
 
-The purpose of a graphics is to display data in a visual way. People who visualize the graph will have a better comprehension of the data. The theory that is behind this method is called "Descriptive statistics". This is a small part of a wider theory. Another part of statistics computes values; the most kown of them is the mean; but values like the standard deviation, the median, the quartiles are other values that helps to "summarize" lot of data. Through the "stats.js" add-ins module, some of well known statistical values are computed.   
+The purpose of a graphics is to display data in a visual way. People who visualize the chart will have a better comprehension of the data. The theory that is behind this method is called "Descriptive statistics". This is a small part of a wider theory. Another part of statistics computes values; the most kown of them is the mean; but values like the standard deviation, the median, the quartiles are other values that helps to "summarize" lot of data. Through the "stats.js" add-ins module, some of well known statistical values are computed.   
 
 ## statistical values
 
@@ -80,7 +80,7 @@ The stats module compute the line that best fits a distribution of points - This
    linear_regression_b0 + linear_regression_b1 * X<BR>
 <BR>
 ![regression_line](http://fvancop.github.io/ChartNew.js/Canvas/900_020_regression_line.png)<BR>
-The program associated to this graph is available at https://github.com/FVANCOP/ChartNew.js/Samples/plot_graph.html<BR>
+The program associated to this chart is available at https://github.com/FVANCOP/ChartNew.js/Samples/plot_graph.html<BR>
 <BR>
 To compute those two values, other intermediate values have to be computed; The values listed here after are used to compute those two values.<BR>
 <BR>
