@@ -9,11 +9,29 @@ This chapter describes the new things introduced with version 2 (December 2014).
 
 **Option value**
 
-The biggest changes refers to the way you can specify a value for an option. With the version 2, several options can now be defined has a array of values or has a function. This could be done for almost all options, but it has been implemented to only the ones where it would make a sense. I you have a need for an option where it is not yet implemented, it should be easy to make the change in the code. Just ask for it (open an issue for it and an explanation why you will use it) and it will be implemented.
+The biggest changes refers to the way you can specify a value for an option, a data specification of a dataset specification. With the version 2, several options, data specifications and dataset specifications can now be defined as a array of values or as a function. This could be done for almost all options, but it has been implemented to only the ones where it would make a sense. I you have a need for an option where it is not yet implemented, it should be easy to make the change in the code. Just ask for it (open an issue for it and an explanation why you will use it) and it will be implemented.
 
 With this new possibility, several open requests could be resolved (Issue 169, issue 187, issue 84, issue 198).
 
-see : TO BE WRITTEN
+Options for which it has been implemented : 
+- all inGraphData options
+- markerShape, 
+- scaleSteps, scaleStartValue, scaleStepWidth
+- AnnotateDisplay
+- bezierCurve, bezierCurveTension
+- graphMin, graphMax (a function can be associated, not an array)
+
+Data specification for which it is implemented : 
+- color
+
+Datasets specifications for which it is implemented : 
+- StrokeColor 
+- fillColor
+- makerShape
+- pointDotStrokeColor
+- pointDotStrokeWidth
+
+TODO : describe the parameters for the functions;
 
 
 **New specifications**
