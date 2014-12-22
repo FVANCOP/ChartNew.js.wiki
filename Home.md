@@ -8,15 +8,15 @@
 [[1. Source location – Contribute to the project|020_source_contribute]]<BR>
 [[2. History – Purpose of the project|030_History]]<BR>
 [[3. Pre-requisites|040_prerequisites]]<BR>
-[[4. Available graph types|050_available_graphs]]<BR>
-[[5. How to produce a simple graph|060_produce_simple_graph]]<BR>
+[[4. Available chart types|050_available_graphs]]<BR>
+[[5. How to produce a simple chart|060_produce_simple_graph]]<BR>
 [[6. Data structure (source : http://www.chartjs.org)|070_Data_structure]]<BR>
 * [[Line|070_010_Line]]
 * [[Bar/StackedBar/HorizontalBar/StackedHorizontalBar|070_020_Bar]]
 * [[Pie/Doughnut/PolarArea|070_030_Pie]]
 * [[Radar|070_040_Radar]]<BR>
 
-[[7. Configure your graph through options|080_options]]<BR>
+[[7. Configure your chart through options|080_options]]<BR>
 [[8. Changing the default value of an option|090_change_options]]<BR>
 [[9. Available options|100_Available_options]]	
 * [[Animation|100_010_Animation]]
@@ -28,13 +28,13 @@
 * [[CrossImage|100_045_CrossImage]]
 * [[Format|100_050_Format]]
 * [[General Layout|100_060_General_Layout]]
-* [[Graph Layout|100_070_Graph_Layout]]
-* [[In Graph Data|100_080_In_Graph_Data]]
+* [[chart Layout|100_070_Graph_Layout]]
+* [[In Graph (chart) Data|100_080_In_Graph_Data]]
 * [[Legend|100_090_Legend]]
 * [[Mouse Actions|100_095_Mouse_Actions]]
 * [[Save to Png file|100_100_Save_to_Png]]
 * [[Scale|100_110_Scale]]
-* [[Multiple_Graphs|100_115_Multiple_Graphs]]
+* [[Multiple_Charts|100_115_Multiple_Graphs]]
 * [[Spacing Layout|100_120_Spacing_Layout]]<BR>
 
 [[10. Templates|110_Templates]]<BR>
