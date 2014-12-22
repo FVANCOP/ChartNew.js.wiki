@@ -21,9 +21,9 @@ Example : see previous chapter.
 ## inGraphDataTmpl/annotateLabel
 
 
-For inGraphDataTmpl and annotateLabel you can use much more variables. For some graph type, you can use up to 13 different variables. The variables have for name v1, v2, v3, …. V13.
+For inGraphDataTmpl and annotateLabel you can use much more variables. For some chart type, you can use up to 13 different variables. The variables have for name v1, v2, v3, …. V13.
 
-The signification of each variable depends of the graph type where they are used. Let’s go through all those variables for each graph type.
+The signification of each variable depends of the chart type where they are used. Let’s go through all those variables for each chart type.
 
 
 ### Pie/Doughnut/PolarArea
@@ -37,7 +37,7 @@ The signification of each variable depends of the graph type where they are used
 * &nbsp;&nbsp;&nbsp;&nbsp;v7 : X coordinate of the mid-point of thecircle;
 * &nbsp;&nbsp;&nbsp;&nbsp;v8 : Y coordinate of the mid-point of the circle;
 * &nbsp;&nbsp;&nbsp;&nbsp;v9 : inside radius 
-* &nbsp;&nbsp;&nbsp;&nbsp;v10 : outside radius of the piece of graph
+* &nbsp;&nbsp;&nbsp;&nbsp;v10 : outside radius of the piece of chart
 * &nbsp;&nbsp;&nbsp;&nbsp;V11 : start angle (in radiant);
 * &nbsp;&nbsp;&nbsp;&nbsp;V12 : stop angle (in radiant);
 * &nbsp;&nbsp;&nbsp;&nbsp;v13 : position in the data
@@ -85,14 +85,14 @@ Example :
 ![Pie](http://fvancop.github.io/ChartNew.js/Canvas/120_Pie.png)  
  
 
-Associated to February, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>" : 
+Associated to February, the "in data (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>" : 
 “February  90 120 292 1.94 30.8 600 300 0 149.01 5.36 7.29 1”
 * &nbsp;&nbsp;&nbsp;&nbsp;V1 = February
 * &nbsp;&nbsp;&nbsp;&nbsp;v2 = 90 (= value associated to February in the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v3 = 120 (= total of all value up to February = January (30) + February (90) )
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 = 282 (= grand total = January (30) + February (90) + March (24) + … + June(8))
 * &nbsp;&nbsp;&nbsp;&nbsp;v5 = 1.94 (= angle in radiant of the “February” piece of chart)
-* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 30.8 (= percent of the graph for February = 100*v2/v4)
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 30.8 (= percent of the chart for February = 100*v2/v4)
 * &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) = (600,300) = (X,Y) coordinate of the center of the Pie
 * &nbsp;&nbsp;&nbsp;&nbsp;v9 = 0 (=radius of the inside part (0 for Pie chart; >0 for doughnut)
 * &nbsp;&nbsp;&nbsp;&nbsp;v10 = 149.01 (=radius of the Pie chart)
@@ -150,7 +150,7 @@ Example :
 
 ![Line](http://fvancop.github.io/ChartNew.js/Canvas/120_Line.png)  
 
-Associated to Sleeping for year 2013, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" : 
+Associated to Sleeping for year 2013, the "in data (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" : 
 “year 2013 Sleeping 90 -8 30 98 248 36.3 1006 61.2 1 2”
 
 * &nbsp;&nbsp;&nbsp;&nbsp;V1 = Year 2013 (= title of the data)
@@ -216,7 +216,7 @@ Example :
 ![Bar](http://fvancop.github.io/ChartNew.js/Canvas/120_Bar.png)  
 
 
-Associated toFebruary for year 2013, the in graph data displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" :  
+Associated toFebruary for year 2013, the "in graph (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" :  
 “year 2013 February 50 87 114 43.9 326 618 390 315 1 1”
 
 * &nbsp;&nbsp;&nbsp;&nbsp;V1 = Year 2013 (= title of the data)
