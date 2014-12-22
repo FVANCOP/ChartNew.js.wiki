@@ -18,7 +18,7 @@ see : TO BE WRITTEN
 
 **New specifications**
 
-New specifications for [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]]
+New specifications for [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]]<BR>
 New specifications for [[Radar datasets|070_040_Radar#markershape - pointdotradius - pointstrokewidth]]
 
  
