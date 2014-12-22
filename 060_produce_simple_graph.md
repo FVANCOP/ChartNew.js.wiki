@@ -1,13 +1,13 @@
 [[Previous Page|050_available_graphs]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|070_Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of contents|Home]]<BR>
 
-# How to produce a simple graph
+# How to produce a simple chart
 
-To produce a simple graph, several parts are necessary in your HTML page :
+To produce a simple chart, several parts are necessary in your HTML page :
 
 * Include the javascript file (line 2)
 * Define your data (line 3->23)
 * Define a canvas (line 29)
-* Produce the graph (line 30 -> 34)
+* Produce the chart (line 30 -> 34)
 
 ```html
 1     <!--[if lte IE 8]><SCRIPT src='excanvas.js'></script><![endif]-->
@@ -35,7 +35,7 @@ To produce a simple graph, several parts are necessary in your HTML page :
 23 </SCRIPT>
 24 <html>
 25   <head>
-26     <title>Sample line graph</title>
+26     <title>Sample line chart</title>
 27   </head>
 28   <body>
 29     <canvas id="canvas" height="600" width="1000"></canvas>
