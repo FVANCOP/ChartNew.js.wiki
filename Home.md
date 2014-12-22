@@ -7,7 +7,7 @@
 [[Introduction|010_Introduction]]<BR>
 [[1. Source location – Contribute to the project|020_source_contribute]]<BR>
 [[2. History – Purpose of the project|030_History]]<BR>
-   [[What's New in Version 2|032_version_2]]<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;[[What's New in Version 2|032_version_2]]<BR>
 [[3. Pre-requisites|040_prerequisites]]<BR>
 [[4. Available chart types|050_available_graphs]]<BR>
 [[5. How to produce a simple chart|060_produce_simple_graph]]<BR>
