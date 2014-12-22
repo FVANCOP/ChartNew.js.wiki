@@ -15,11 +15,17 @@ With this new possibility, several open requests could be resolved (Issue 169, i
 
 Options for which it has been implemented : 
 - all inGraphData options
-- markerShape, 
-- scaleSteps, scaleStartValue, scaleStepWidth
+- markerShape
+- pointDotStrokeColor
+- pointDotStrokeWidth 
+- scaleSteps
+- scaleStartValue
+- scaleStepWidth
 - AnnotateDisplay
-- bezierCurve, bezierCurveTension
-- graphMin, graphMax (a function can be associated, not an array)
+- bezierCurve
+- bezierCurveTension
+- graphMin (a function can be associated, not an array)
+- graphMax (a function can be associated, not an array)
 
 Data specification for which it is implemented : 
 - color
