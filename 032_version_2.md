@@ -30,10 +30,10 @@ Several new options have been implemented :
 - [[Chart Layout - bezierCurveTension|100_070_Graph_Layout#beziercurvetension]]
 - markerShape (you can now draw other shapes on points)
 100_015_ResponsiveChart
-- new responsive options [[responsiveMaxHeight|#responsivemaxheight]]
- ; [[responsiveMaxWidth|#responsivemaxwidth]]
-; [[responsiveMinHeight|#responsiveminheight]]
-; [[responsiveMinWidth|#responsiveminwidth]]
+- new responsive options [[responsiveMaxHeight|100_015_ResponsiveChart#responsivemaxheight]]
+ ; [[responsiveMaxWidth|100_015_ResponsiveChart#responsivemaxwidth]]
+; [[responsiveMinHeight|100_015_ResponsiveChart#responsiveminheight]]
+; [[responsiveMinWidth|100_015_ResponsiveChart#responsiveminwidth]]
 
 see : TO BE WRITTEN
 
