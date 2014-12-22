@@ -1,14 +1,14 @@
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_110_Scale]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_120_Spacing_Layout]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-# Multiple Graphs
+# Multiple Charts
 
-With ChartNew.js, it is possible to draw more than one graph in the same canvas.
+With ChartNew.js, it is possible to draw more than one chart in the same canvas.
 
 ![MultiGraph](http://fvancop.github.io/ChartNew.js/Canvas/100_115_MultiGraph.png)
 
-When multiple graphs are drawn on a canvas, the option savePgn cannot be used.
+When multiple charts are drawn on a canvas, the option savePgn cannot be used.
 
-When you plot multiple graphs on a canvas, you have to use the options spaceTop, spaceBottom, spaceRight and spaceLeft in order to define the place of each graph in the canvas. You can also use the crossText options if you want to draw a title on the canvas.
+When you plot multiple charts on a canvas, you have to use the options spaceTop, spaceBottom, spaceRight and spaceLeft in order to define the place of each chart in the canvas. You can also use the crossText options if you want to draw a title on the canvas.
 
 Example : 
 
@@ -155,16 +155,16 @@ Example :
      </html>
 
 Important to note : 
-In the call of the graph, the canvas himself (mygraph) is passed as third parameter;
-The option "multiGraph : true" has been set in the options of all graphs.
+In the call of the chart, the canvas himself (mygraph) is passed as third parameter;
+The option "multiGraph : true" has been set in the options of all charts.
 
 
 ## multiGraph
 
 
-__Description__: If you want to put multiple graph on a single canvas, you have to set the option "multiGraph" to true.
+__Description__: If you want to put multiple charts on a single canvas, you have to set the option "multiGraph" to true.
 
-**Graph types**: all.
+**Chart types**: all.
 
 **Values**: true or false
 
