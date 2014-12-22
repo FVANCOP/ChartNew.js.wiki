@@ -13,7 +13,7 @@ Examples :
 
 
 
-If you specify this value for the scaleLabel options of the line chart, the graph will appear like this : 
+If you specify this value for the scaleLabel options of the line chart, the chart will appear like this : 
 
 
 ![Line](http://fvancop.github.io/ChartNew.js/Canvas/110_Line.png)  
@@ -21,11 +21,11 @@ If you specify this value for the scaleLabel options of the line chart, the grap
 
 You can see that “km/h” sign has been displayed behind each number on the Y-Axis.
 
-If instead of presenting the graph in ‘km/h’ you want to present the data in ‘miles/h”, you can do it with only changing the template.
+If instead of presenting the chart in ‘km/h’ you want to present the data in ‘miles/h”, you can do it with only changing the template.
 
 To convert KM to Miles, you use the conversion formula  1 km = 0.6214 miles.
 
-Defining the following template, will display the graph in ‘miles/h’.
+Defining the following template, will display the chart in ‘miles/h’.
 
     scaleLabel : "<%=(Math.round(0.6214*value)).toString()+' miles/h'%>"
 
