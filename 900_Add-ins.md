@@ -2,7 +2,7 @@
 
 # Add-ins
 
-In order to help the users to customise their graphs and to avoid to overload the ChartNew.js code, additional functionnalities are provided in separate files !
+In order to help the users to customise their charts and to avoid to overload the ChartNew.js code, additional functionalities are provided in separate files !
 
 Those separate files are described here.
 
