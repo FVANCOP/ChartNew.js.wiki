@@ -18,7 +18,7 @@ Example :
 
      \<SCRIPT src='../Add-ins/gradientcolor.js'\>\</script\><BR>
 
-* In the data part of your graph, specifies "gradientColor" for the fillColor/color and specify a gradientColors variable. 
+* In the data part of your chart, specifies "gradientColor" for the fillColor/color and specify a gradientColors variable. 
 
 :
 
@@ -37,7 +37,7 @@ In the gradientColors variable, you have to specify an area of colors; Behind th
 
 In the sample ["#00FFFF 50%","green","yellow"], 50 % of the area will be associated to the color "#00FFFF"; The 50 remaining percent of the area will be filled with the remaining colors -> 25% with "green" and 25% with "yellow".
 
-A sample for all graph type can be found in the Sample folder : Sample\issue_102.html"
+A sample for all chart type can be found in the Sample folder : Sample\issue_102.html"
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_020_statistics]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_030_gradientColor.js]]<BR>
