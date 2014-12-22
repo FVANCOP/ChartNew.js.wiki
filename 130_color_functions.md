@@ -47,7 +47,7 @@ The function has 13 parameters :
 
 ## Parameter 1 : Area 
 
-The value of area will be a fixed string with value “FILLCOLOR”, “STROKECOLOR”, “POINTCOLOR”, “POINTSTROKECOLOR”, ”COLOR” or "LEGENDFILLCOLOR". The purpose of this parameter is only to make possible to write a single function for all colors and to differenciate when the call is made for drawing the legend (Area=="LEGENDFILLCOLOR") or when the call is made for drawing the graph.
+The value of area will be a fixed string with value “FILLCOLOR”, “STROKECOLOR”, “POINTCOLOR”, “POINTSTROKECOLOR”, ”COLOR” or "LEGENDFILLCOLOR". The purpose of this parameter is only to make possible to write a single function for all colors and to differenciate when the call is made for drawing the legend (Area=="LEGENDFILLCOLOR") or when the call is made for drawing the chart.
 
 For instance, we adapt previous sample like this: 
 
@@ -102,7 +102,7 @@ The second parameter is the pointer to the data and the third parameter the poin
 ## Parameter 4 & 5 : i & j
 
 
-“i” and “j”are associated to the data currently displayed. In following graph, the value of “i” and “j” are displayed in the graph.
+“i” and “j”are associated to the data currently displayed. In following chart, the value of “i” and “j” are displayed in the chart.
 
 
 ![Bar_3](http://fvancop.github.io/ChartNew.js/Canvas/130_Bar_3.png)
@@ -171,15 +171,15 @@ In this sample, during the animation the red and green colors will vary from tra
 
 The parameter "value" contains the value corresponding to the colored area.
 
-For lines and radar graph, the parameter “value” has always the value “-1”.
+For lines and radar charts, the parameter “value” has always the value “-1”.
 
 ## Parameter 8 : typegraph
 
-With this parameter you know for which graph type the call is made. The value of this parameter is one of the graph type ("Line","Bar","HorizontalBar","StackedBar","HorizontalStackedBar","Pie","Doughnut","PolarArea" or "Radar").
+With this parameter you know for which chart type the call is made. The value of this parameter is one of the chart type ("Line","Bar","HorizontalBar","StackedBar","HorizontalStackedBar","Pie","Doughnut","PolarArea" or "Radar").
 
 ## Parameter 9 : ctx
 
-This is the Context variable of the graph.
+This is the Context variable of the chart.
 
 ## Parameter 10->13 : v0, v1, v2, v3
 
@@ -207,7 +207,7 @@ v2 = 0<BR>
 v3 = Maximum value of associated dataset<BR>
 
 
-A good sample of using those parameters can be bound in Add-ins "gradientColor.js". In this Add-ins, you will see how gradient color can be implemented in graphs.
+A good sample of using those parameters can be bound in Add-ins "gradientColor.js". In this Add-ins, you will see how gradient color can be implemented in charts.
 
 
 [[Previous Page|120_Template_variables]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|140_Standard_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|130_color_functions]]<BR>
