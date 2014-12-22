@@ -2,9 +2,9 @@
 
 # Responsive Chart
 
-By default, the size of the graph, is the size defined in the canvas description (Width and Height values); When the "responsive" option is activated, the size of the graph is automatically adapted to fit the width of the window (or the width of the DIV in which it is included).  
+By default, the size of the chart, is the size defined in the canvas description (Width and Height values); When the "responsive" option is activated, the size of the chart is automatically adapted to fit the width of the window (or the width of the DIV in which it is included).  
 
-REMARK : this option is not working when multiple graphs are draw in a single canvas.
+REMARK : this option is not working when multiple charts are draw in a single canvas.
 
 ## Contents
 * [responsive](#responsive)
@@ -12,9 +12,9 @@ REMARK : this option is not working when multiple graphs are draw in a single ca
 
 ## responsive
 
-__Description__ : make a graph responsive (<=> size is adapted automatically to the width of the window (or to the width of the DIV in which it is included)).
+__Description__ : make a chart responsive (<=> size is adapted automatically to the width of the window (or to the width of the DIV in which it is included)).
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : true or false
 
@@ -30,7 +30,7 @@ __Description__ : make a graph responsive (<=> size is adapted automatically to 
 
 __Description__ : when set to true, the ratio width/height is always kept. Otherwise, the height is set to the maximum of the height and the width to the maximum of the width.
 
-**Graph types** : All
+**Chart types** : All
 
 **Values** : true or false
 
