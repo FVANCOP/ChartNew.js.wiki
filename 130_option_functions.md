@@ -37,10 +37,12 @@ In your bar chart, you want to assign the color “RED” to the bars for which 
 ![Bar](http://fvancop.github.io/ChartNew.js/Canvas/130_Bar.png)
 
 
-When a function is assigned to an option or datasets/data element, the function will be called each time the value associated has to be evaluated.
+When a function is assigned to an option or datasets/data element, the function will be called each time the associated value has to be evaluated.
 
-The function has 7 parameters : 
+The function has 7 parameters :<BR> 
+
     function myfunction(area,ctx,data,statData,posi,posj,othervars) {
+    ...
     }
 
 ## Parameter 1 : Area 
@@ -90,8 +92,7 @@ The second parameter points to the context.
 
 ## Parameter 3 : data 
 
-
-The third parameter is the pointer to the data that is passed to the Chart function as first parameter.
+The third parameter is a pointer to the data passed to the Chart function as first parameter.
 
     function setColor(area,ctx,data,statData,posi,posj,othervars)
     { 
@@ -112,107 +113,15 @@ In Line, Radar, Bar, HorizontalBar, StackedBar and HorizontalStackedBar, data[po
 
 For Pie, Doughnut and PolarArea charts, posj is always equal to “-1”; data[posi] is the value in the data for which the function is called.
 
-When there is no sense to pass a value for posi and/or posj, (for instance, when the legend is drawn), the value passed for posi and/or posj can be -1.
+When there is no sense to pass a value for posi and/or posj, (for instance, it happens when the legend is drawn in the context), the value passed for posi and/or posj can be -1.
 
 
 ## Parameter 7 : othervars
 
-Sometime, other parameters can be required by your function. It was for instance the case for the function that draw the gradient color.  
-
-
-When animation is activated, the function is called at each step of the animation. The parameter animPct is a value between 0 and 1 : 0 when the animation starts; 1 when the animation is completed.
-
-Example of use : 
-
-
-In this sample, during the animation the red and green colors will vary from transparent to “not” transparent during the animation.
-
-
-    function setColor(area,data,config,i,j,animPct,value)
-    {
-       if(value > 35)return("rgba(220,0,0,"+animPct);
-       else return("rgba(0,220,0,"+animPct);
-    }
-
-    var mydata2 = [
-	{
-		value : 30,
-		color: setColor,
-                title : "January"
-	},
-	{
-		value : 90,
-		color: setColor,
-                title : "February"
-	},
-	{
-		value : 24,
-		color: setColor,
-                title : "March"
-	},
-	{
-		value : 58,
-		color: setColor,
-                title : "April"
-	},
-	{
-		value : 82,
-		color: setColor,
-                title : "May"
-	},
-	{
-		value : 8,
-		color: setColor,
-                title : "June"
-	}
-    ]
-
-
-![Pie](http://fvancop.github.io/ChartNew.js/Canvas/130_Pie.png)
-
-
-## Parameter 7 : value
-
-
-The parameter "value" contains the value corresponding to the colored area.
-
-For lines and radar charts, the parameter “value” has always the value “-1”.
-
-## Parameter 8 : typegraph
-
-With this parameter you know for which chart type the call is made. The value of this parameter is one of the chart type ("Line","Bar","HorizontalBar","StackedBar","HorizontalStackedBar","Pie","Doughnut","PolarArea" or "Radar").
-
-## Parameter 9 : ctx
-
-This is the Context variable of the chart.
-
-## Parameter 10->13 : v0, v1, v2, v3
-
-Depending of the graphtype, v0, v1, v2 and v3 have different meaning : 
-
-### Lines, Bar, HorizontalBar, StackedBar, HorizontalStackedBar (and Legend box)
-
-v0 = left xAxis of rectangle<BR>
-v1 = top yAxis of rectangle<BR> 
-v2 = right xAxis<BR> 
-v3 = bottom yAxis<BR> 
-
-### Pie, Doughnut, PolarArea
-
-v0 = xAxis of center<BR>
-v1 = yAxis of center<BR>
-v2 = internal radius (=0 for PolarArea, Pie and Radar)<BR>
-v3 = external radius<BR>
-
-### Radar
-
-v0 = xAxis of center<BR>
-v1 = yAxis of center<BR>
-v2 = 0<BR>
-v3 = Maximum value of associated dataset<BR>
+Sometime, other parameters can be required by your function. It was for instance the case for the function that draw the gradient color (Add-ins/gradientColor.js contains an "option function"). When other parameters are required for a function, the code of ChartNew.js has to be updated : the additionnal variables have to be added in the variable "othervars" which is an array of variables.  
 
 
 A good sample of using those parameters can be bound in Add-ins "gradientColor.js". In this Add-ins, you will see how gradient color can be implemented in charts.
 
 
-[[Previous Page|120_Template_variables]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|140_Standard_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|130_color_functions]]<BR>
+[[Previous Page|120_Template_variables]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|140_Standard_Values]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|130_options_functions]]<BR>
