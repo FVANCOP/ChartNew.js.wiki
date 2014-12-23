@@ -295,7 +295,7 @@ __Description__ : by default, the maximum value of the Y Axis is computed on bas
 
 **Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
-**Values** : any real value.
+**Values** : any real value or [[an array or a function|085_option_array_func]]
 
 **Default value** : (none)
 
@@ -328,7 +328,7 @@ REMARK : By default, the minimum value is not forced to 0 in radar and polarArea
 
 **Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
-**Values** : any real value.
+**Values** : any real value or [[an array or a function|085_option_array_func]].
 
 **Default value** : (none)
 
