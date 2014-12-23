@@ -110,7 +110,7 @@ __Description__ : set this option to true if you want to activate the annotation
 
 **Chart types** : All
 
-**Values** : true or false
+**Values** : true or false or [[an array or a function|085_option_array_func]]
 
 **Default value** : false
 
