@@ -177,7 +177,7 @@ Since version 2, the algorith implemented for the bezierCurve is the one explain
 
 **Chart types** : line
 
-**Values** : true or false
+**Values** : true or false or [[an array or a function|085_option_array_func]]
 
 **Default value** :true ( round the lines)
 
@@ -194,7 +194,7 @@ __Description__ : in Rob Spencer algorith, there is a "tension" variable; By def
 
 **Chart types** : line
 
-**Values** : numeric value
+**Values** : numeric value or [[an array or a function|085_option_array_func]]
 
 **Default value** : 0.4
 
