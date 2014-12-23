@@ -41,7 +41,7 @@
 
 [[10. Templates|110_Templates]]<BR>
 [[11. Templates Variables|120_Template_variables]]<BR>
-[[12. Color functions|130_color_functions]]<BR>
+[[12. Option functions|130_option_functions]]<BR>
 [[13. Standard Values for options|140_Standard_Values]]<BR>
 [[14. Missing Values|150_Missing_Values]]<BR>
 [[15. Line Break|160_Line_break]]<BR>
