@@ -59,8 +59,9 @@ __Description__ : Per default, “in Graph (Chart) Data” are not displayed; se
 
 **Chart types** : All
 
-**Values** : true of false
+**Values** : true or false or [[an array or a function|085_option_array_func]]
 
+ 
 **Default value** : false
 
 **Sample** : `inGraphDataShow : true`
