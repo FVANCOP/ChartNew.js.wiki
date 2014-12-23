@@ -79,5 +79,8 @@ In version 2, lot of bugs were fixed. This is a list of the main fixed bugs. Lot
 - legend position problem - https://github.com/FVANCOP/ChartNew.js/issues/205
 - logarithmic option with null or negative values - https://github.com/FVANCOP/ChartNew.js/issues/176
 
+Incompatibility with version 1
+
+TODO - rewrite "color function" chapter...
 
 [[Previous Page|030_History]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|032_version_2]]<BR>
