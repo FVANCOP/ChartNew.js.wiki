@@ -1,6 +1,6 @@
 [[Previous Page|030_History]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-# Under writing - Please wait ! #
+# Under writing - Please be patient - available soon
 
 # What's New in version 2 ?
 
