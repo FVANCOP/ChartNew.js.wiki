@@ -21,6 +21,7 @@
 * [graphMax](#graphmax)
 * [graphMaximized](#graphmaximized)
 * [graphMin](#graphmin)
+* [makerShape](#markershape)
 * [percentageInnerCutout](#percentageinnercutout)
 * [pointDot](#pointdot)
 * [pointDotRadius](#pointdotradius)
