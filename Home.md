@@ -19,6 +19,7 @@
 
 [[7. Configure your chart through options|080_options]]<BR>
 [[8. Changing the default value of an option|090_change_options]]<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Options Array/Function|085_option_array_func]]<BR> 
 [[9. Available options|100_Available_options]]	
 * [[Animation|100_010_Animation]]
 * [[Responsive Chart|100_015_ResponsiveChart]]
