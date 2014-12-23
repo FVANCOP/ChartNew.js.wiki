@@ -337,6 +337,29 @@ REMARK : By default, the minimum value is not forced to 0 in radar and polarArea
 **See also** :graphMax
 
 
+## makerShape
+
+
+__Description__ : In line and radar charts, by default, a circle is displayed at each (x,y) value; If you want you can display another shape instead.
+ATTENTION : the option is used ONLY if makerShape is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]].
+
+
+**Chart types** : line, radar
+
+**Values** : "diamon", "triangle", "square", "circle", "plus", "cross" or [[an array or a function|085_option_array_func]]
+
+**Default value** : "circle"
+
+**Sample** : markerShape : ["square","diamon","circle"]
+
+**See also** : pointDot, pointDotRadius, pointDotStrokeRadius
+
+See : Samples/markers.html
+
+![markers](http://fvancop.github.io/ChartNew.js/Canvas/makers.png)
+
+
+
 ## percentageInnerCutout
 
 
