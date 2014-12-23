@@ -373,11 +373,12 @@ Remark : The color of the circle is defined in the data passed to the chart func
 ## pointDotRadius
 
 
-__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the radius of the circle with option pointDotRadius
+__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the radius of the circle with option pointDotRadius.
+ATTENTION : the option is used ONLY if pointDotRadius is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]].
 
 **Chart types** : line, radar
 
-**Values** : any positive integer
+**Values** : any positive integer or [[an array or a function|085_option_array_func]]
 
 **Default value** :<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for  radar
@@ -391,11 +392,13 @@ __Description__ : In line and radar charts, a circle is displayed at each (x,y) 
 ## pointDotStrokeWidth
 
 
-__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the width of the line around the circle with option pointDotStrokeWidth
+__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the width of the line around the circle with option pointDotStrokeWidth.
+ATTENTION : the option is used ONLY if pointDotRadius is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]].
+
 
 **Chart types** : line, radar
 
-**Values** : any positive integer
+**Values** : any positive integer or [[an array or a function|085_option_array_func]]
 
 **Default value** :<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 for radar
