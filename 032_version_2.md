@@ -39,7 +39,7 @@ Datasets specifications for which it is implemented :
 - pointDotStrokeColor
 - pointDotStrokeWidth
 
-TODO : describe the parameters for the functions;
+TODO : [[Options Array/Function|085_option_array_func]]
 
 
 **New specifications**
@@ -67,7 +67,6 @@ Several new options have been implemented :
 ; [[responsiveMinHeight|100_015_ResponsiveChart#responsiveminheight]]
 ; [[responsiveMinWidth|100_015_ResponsiveChart#responsiveminwidth]]
 
-see : TO BE WRITTEN
 
 **Main fixed bugs**
 
