@@ -11,6 +11,8 @@ This chapter describes the new things introduced with version 2 (December 2014).
 
 The biggest changes refers to the way you can specify a value for an option, a data specification of a dataset specification. With the version 2, several options, data specifications and dataset specifications can now be defined as a array of values or as a function. This could be done for almost all options, but it has been implemented to only the ones where it would make a sense. I you have a need for an option where it is not yet implemented, it should be easy to make the change in the code. Just ask for it (open an issue for it and an explanation why you will use it) and it will be implemented.
 
+See description in new wiki document [[Options Array/Function|085_option_array_func]]
+
 With this new possibility, several open requests could be resolved (Issue 169, issue 187, issue 84, issue 198).
 
 Options for which it has been implemented : 
