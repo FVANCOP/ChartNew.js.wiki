@@ -80,7 +80,10 @@ In version 2, lot of bugs were fixed. This is a list of the main fixed bugs. Lot
 
 **Incompatibility with version 1**
 
-TODO - rewrite "color function" chapter...
+In first version, it was already possible to associate a function to some data/datasets elements (the color elements). In version 2, the parameters passed to the function have been completely reviewed. 
+If you have such functions in your charts specifications, you will have to review your code.
+
+See : [[Option Functions|130_option_functions]]
 
 
 [[Previous Page|030_History]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|032_version_2]]<BR>
