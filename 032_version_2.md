@@ -35,7 +35,7 @@ Data specification for which it is implemented :
 Datasets specifications for which it is implemented : 
 - StrokeColor 
 - fillColor
-- makerShape
+- markerShape
 - pointDotStrokeColor
 - pointDotStrokeWidth
 
