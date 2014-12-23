@@ -78,7 +78,7 @@ Available variables are described in chapter “[[Template variables|120_Templat
 
 **Chart types** : All
 
-**Values** : a template text description (see chapter “[[Templates|110_Templates]]”).
+**Values** : a template text description (see chapter “[[Templates|110_Templates]]”) or [[an array or a function|085_option_array_func]].
 
 **Default value** : The default value is different for all chart type… Try and adapt if you want 
 
@@ -99,7 +99,7 @@ __Description__ : specify the color of the font in the “in Graph (Chart) Data�
 
 **Chart type** : all
 
-**Values** : any valid color
+**Values** : any valid color or [[an array or a function|085_option_array_func]]
 
 **Default value** : "#666"
 
@@ -115,7 +115,7 @@ __Description__ : specify the font for the text in the “in Graph (Chart) Data�
 
 **Chart type** : all
 
-**Values** : any valid font
+**Values** : any valid font or [[an array or a function|085_option_array_func]]
 
 **Default value** : "'Arial'"
 
@@ -131,7 +131,7 @@ __Description__ : specify the size of the font for the text in the “In Graph (
 
 **Chart type** : all
 
-**Values** : any positive integer
+**Values** : any positive integer or [[an array or a function|085_option_array_func]]
 
 **Default value** : 12
 
@@ -147,7 +147,7 @@ __Description__ :specify the style of the font for the text in the « in Graph (
 
 **Chart type** : all
 
-**Values** : any vallid font style
+**Values** : any vallid font style or [[an array or a function|085_option_array_func]]
 
 **Default value** : "normal"
 
@@ -174,7 +174,7 @@ First of all, through the options inGraphDataPaddingX and inGraphDataPaddingY, y
 
 __Description__ : With option inGraphDataPaddingX, you can specify the space in pixel on the X axis between the point on the line and the “In Graph (Chart) Position”
 
-**Values** : any integer (positive or negative)
+**Values** : any integer (positive or negative) or [[an array or a function|085_option_array_func]]
 
 **Default value** : 3
 
@@ -188,7 +188,7 @@ __Description__ : With option inGraphDataPaddingX, you can specify the space in 
 
 __Description__ : With option inGraphDataPaddingY, you can specify the space in pixel on the Y axis between the point on the line and the “In Graph (Chart) Position”
 
-**Values** : any integer (positive or negative)
+**Values** : any integer (positive or negative) or [[an array or a function|085_option_array_func]]
 
 **Default value** : -3 (negative values if you want to display the text over the point)
 
@@ -202,7 +202,7 @@ __Description__ : With option inGraphDataPaddingY, you can specify the space in 
 
 __Description__ : the “In graph (Chart) data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
 
-**Values** : any real value
+**Values** : any real value or [[an array or a function|085_option_array_func]]
 
 **Default value** : 0 ( no rotation)
 
@@ -216,7 +216,7 @@ __Description__ : the “In graph (Chart) data” text can be rotated in the can
 
 __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph (Chart) Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph (Chart) Position”
 
-**Values** : "left", "center", "right"
+**Values** : "left", "center", "right" or [[an array or a function|085_option_array_func]]
 
 **Default value** : "left"
 
@@ -230,7 +230,7 @@ __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you 
 
 __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph (Chart) Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph (Chart) Position”
 
-**Values** : "top", "middle", "bottom"
+**Values** : "top", "middle", "bottom" or [[an array or a function|085_option_array_func]]
 
 **Default value** : "bottom"
 
@@ -258,7 +258,7 @@ First of all, through the options inGraphDataXposition and inGraphDataYPosition 
 
 __Description__ : with inGraphDataXPosition, you specify where is the “In Graph (Chart) Position” horizontally in the bar.
 
-**Values** : 1, 2 or 3<BR>
+**Values** : 1, 2 or 3 or [[an array or a function|085_option_array_func]]<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : the left border of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : the center of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;3 : the right of the bar
@@ -277,7 +277,7 @@ __Description__ : with inGraphDataXPosition, you specify where is the “In Grap
 
 __Description__ : with inGraphDataYPosition, you specify where is the “In Graph (Chart) Position” vertically in the bar.
 
-**Values** : 1, 2 or 3<BR>
+**Values** : 1, 2 or 3 or [[an array or a function|085_option_array_func]]<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : the bottom border of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : the middle of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;3 : the top of the bar
@@ -295,7 +295,7 @@ __Description__ : with inGraphDataYPosition, you specify where is the “In Grap
 
 
 __Description__ : with options inGraphDataXPosition and inGraphDataYPosition, you have defined a relative position; You can shift the “in graph (chart) position” with a specific amount of pixel on the right or on the left with option inGraphDataPaddingX
-**Values** : any integer (positive for a shift on the right or negative for a shift on the left)
+**Values** : any integer (positive for a shift on the right or negative for a shift on the left) or [[an array or a function|085_option_array_func]]
 
 **Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;0 for bar and stackedBar
@@ -312,7 +312,7 @@ __Description__ : with options inGraphDataXPosition and inGraphDataYPosition, yo
 
 __Description__ : with options inGraphDataXPosition and inGraphDataYPosition, you have defined a relative position; You can shift the “in graph (chart) position” with a specific amount of pixel to the top or to the bottom with option inGraphDataPaddingY
 
-**Values** : any integer (positive for a shift to the bottom or negative for a shift on the top)
+**Values** : any integer (positive for a shift to the bottom or negative for a shift on the top) or [[an array or a function|085_option_array_func]]
 
 **Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;3 for bar
@@ -329,7 +329,7 @@ __Description__ : with options inGraphDataXPosition and inGraphDataYPosition, yo
 
 __Description__ : the “In graph (chart) data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
 
-**Values** : any real value
+**Values** : any real value or [[an array or a function|085_option_array_func]]
 
 **Default value** : 0 (<=> no rotation)
 
@@ -343,7 +343,7 @@ __Description__ : the “In graph (chart) data” text can be rotated in the can
 
 __Description__ : with options options inGraphDataXposition and inGraphDataYPosition (and inGraphDataPaddingX and inGraphDataPaddingY), you determine the “In Graph (Chart) Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph (Chart) Position”
 
-**Values** : “left”, “center”, “right”
+**Values** : “left”, “center”, “right” or [[an array or a function|085_option_array_func]]
 
 **Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;“center ” for bar and stackedBar
@@ -360,7 +360,7 @@ __Description__ : with options options inGraphDataXposition and inGraphDataYPosi
 
 __Description__ : with options options inGraphDataXposition and inGraphDataYPosition (and inGraphDataPaddingX and inGraphDataPaddingY), you determine the “In Graph (Chart) Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph (Chart) Position”
 
-**Values** : “top”, “middle”, “bottom”
+**Values** : “top”, “middle”, “bottom” or [[an array or a function|085_option_array_func]]
 
 **Default value** : <BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;“bottom” for bar
@@ -386,7 +386,7 @@ First of all, through the options inGraphDataAnglePosition and inGraphDataRadius
 
 __Description__ : with inGraphDataAnglePosition, you specify the position of  “In Graph (Chart) Position” in the angle of the piece of cake.
 
-**Values** : 1, 2 or 3<BR>
+**Values** : 1, 2 or 3 or [[an array or a function|085_option_array_func]]<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : at the beginning of the angle
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : the center of the angle
 * &nbsp;&nbsp;&nbsp;&nbsp;3 : at the end of the angle
@@ -403,7 +403,7 @@ __Description__ : with inGraphDataAnglePosition, you specify the position of  �
 
 __Description__ : If the angle of the piece is lower than inGraphDataMinimumSlice, the "In Graph (Chart) Data" of this piece is not written on the chart. This option is not available for PolarArea charts.
 
-**Values** : positive integer<BR>
+**Values** : positive integer or [[an array or a function|085_option_array_func]]<BR>
 
 **Default value** :  0
 
@@ -417,7 +417,7 @@ __Description__ : If the angle of the piece is lower than inGraphDataMinimumSlic
 
 __Description__ : with inGraphDataRadiusPosition, you specify where is the “In Graph (Chart) Position” ont the radius.
 
-**Values** : 0 (for doughtnut only), 1, 2 or 3<BR>
+**Values** : 0 (for doughtnut only), 1, 2 or 3 or [[an array or a function|085_option_array_func]]<BR>
 * &nbsp;&nbsp;&nbsp;&nbsp;0 : at the center of the doughtnut
 * &nbsp;&nbsp;&nbsp;&nbsp;1 : at the center of the circle (for doughnut : at the inside border of the doughnut)
 * &nbsp;&nbsp;&nbsp;&nbsp;2 : at the center of the piece of cacke (for doughnut : at the center of the piece of the dougthnut ) 
@@ -435,7 +435,7 @@ __Description__ : with inGraphDataRadiusPosition, you specify where is the “In
 
 __Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPosition, you have defined a relative position; You can shift the “in graph (chart) position” with a specific amount of degres in the angle with option inGraphDataPaddingAngle
 
-**Values** : any integer (positive for a shift inside the piece of cake or negative for a shift outside the piece of cake)
+**Values** : any integer (positive for a shift inside the piece of cake or negative for a shift outside the piece of cake) or [[an array or a function|085_option_array_func]]
 
 **Default value** : 0
 
@@ -448,7 +448,8 @@ __Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPos
 
 
 __Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPosition, you have defined a relative position; You can shift the “in graph (chart) position” with a specific amount of pixels in the radius with option inGraphDataPaddingRadius
-**Values** : any integer (positive for a shift to the external part of the piece of cake or negative for a shift to the center of the circle)
+
+**Values** : any integer (positive for a shift to the external part of the piece of cake or negative for a shift to the center of the circle) or [[an array or a function|085_option_array_func]]
 
 **Default value** : 0
 
@@ -462,7 +463,7 @@ __Description__ : with options inGraphDataAnglePosition and inGraphDataRadiusPos
 
 __Description__ : the “In graph (chart) data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
 
-**Values** : any real value , "inRadiusAxis" or "inRadiusAxisRotateLabels"
+**Values** : any real value , "inRadiusAxis" or "inRadiusAxisRotateLabels" or [[an array or a function|085_option_array_func]]
 “inRadiusAxis”/”inRadiusAxisRotateLabels” : If you want to display the "In Graph (Chart) Data" in the angle of the piece of cake, set “inGraphDataRotate to value “inRadiusAxis” or, probably better, “inRadiusAxisRotateLabels”.
 
 Example :
@@ -491,7 +492,7 @@ Example :
 __Description__ : with options options inGraphDataAnglePosition and inGraphDataRadiusPosition (and inGraphDataPaddingAngle and inGraphDataPaddingRadius), you determine the “In 
 Graph (Chart) Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph (Chart) Position”
 
-**Values** : “left”, “center”, “right”, “off-center” or “to-center”
+**Values** : “left”, “center”, “right”, “off-center” or “to-center” or [[an array or a function|085_option_array_func]]
 “off-center” <=> “right” for the pieces of cakes on the right and “left” for the pieces of cakes on the left.
 
 Example : 
@@ -539,7 +540,7 @@ Example :
 
 __Description__ : with options options inGraphDataAnglePosition and inGraphDataRadiusPosition (and inGraphDataPaddingAngle and inGraphDataPaddingRadius), you determine the “In Graph (Chart) Position”. Now with option inGraphDataVAlign, you specify how to vertically align the text to the “In Graph (Chart) Position”
 
-**Values** : “top”, “middle”, “bottom”, “off-center” or “to-center”
+**Values** : “top”, “middle”, “bottom”, “off-center” or “to-center” or [[an array or a function|085_option_array_func]]
 “off-center” <=> “bottom” for the pieces of cakes on the top and “top” for the pieces of cakes on the bottom.
 “to-center” <=> “top” for the pieces of cakes on the top and “bottom” for the pieces of cakes on the bottom.
 
