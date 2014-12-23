@@ -338,7 +338,7 @@ REMARK : By default, the minimum value is not forced to 0 in radar and polarArea
 **See also** :graphMax
 
 
-## makerShape
+##makerShape
 
 
 __Description__ : In line and radar charts, by default, a circle is displayed at each (x,y) value; If you want you can display another shape instead.
