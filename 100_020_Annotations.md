@@ -22,6 +22,8 @@ If you set the option “annotateDisplay” to true, the annotations will be act
 * [annotateFunction](#annotatefunction)
 * [annotateLabel](#annotatelabel)
 * [annotatePadding](#annotatepadding)
+* [detectAnnotateOnFullLine](#detectannotateonfullline)
+* [pointHitDetectionRadius](#pointhitdetectionradius)
 
 ## annotateBackgroundColor
 
@@ -231,5 +233,38 @@ __Description__ : padding of the text in the annotations (<=> space between the 
 **Sample** : annotatePadding : ‘3px 10px 20px 30px’
 
 **See also** : 
+ 
+
+## detectAnnotateOnFullLine
+
+
+__Description__ : For Line and Radar chart, you have to set the mouse around a point to display the annotation. If you prefer that the annotate is displayed when the mouse is on the "X-Axis" line, change option detectAnnotateOnFullLine to true (default value is false).
+
+**Chart types** : Line & Radar
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : detectAnnotateOnFullLine : true
+
+**See also** : Samples/issue211.html 
+
+
+## pointHitDetectionRadius
+
+
+__Description__ : For Line and Radar chart, you have to set the mouse around a point to display the annotation. The "pointHitDetectionRadius" option defines the radius (in pixels) around the points that determines the selection area.
+
+**Chart types** : Line & Radar
+
+**Values** : any positive integer
+
+**Default value** : 10
+
+**Sample** : pointHitDetectionRadius : 20
+
+**See also** : 
+
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_015_ResponsiveChart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_020_Annotations]]<BR>
