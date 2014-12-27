@@ -216,28 +216,28 @@ New variables available since ChartNew.js V2 (December 2014)
 
 #### variables for lines only
 
-xAxisPosY : position of the left axis 
-yAxisPosX : position of the zero value on Y axis
-yAxisPos : position of the bottom axis
-zeroY : difference between yAxisPosX and yAxisPos
-valueHop : space in pixels beween two labels on Y axis
-nbValueHop : number of values on Y axis
-scaleHop : space (in pixels) between two labels on X axis
-calculatedScale : pointer to the calculatedScale variable 
-logarithmic : true if the associated axis is in logarithm
-posX  : idem v9 but not formatted
-xPos : idem v9 but not formatted
-posY : idem v10 but not formatted
-lmaxvalue_offset :  difference between the posY of the maxiumum value on the line and yAxisPosX
-lminvalue_offset : difference between the posY of the minimum value on the line and yAxisPosX
-yPosOffset : difference between posY and yAxisPosX
+* &nbsp;&nbsp;&nbsp;&nbsp;xAxisPosY : position of the left axis 
+* &nbsp;&nbsp;&nbsp;&nbsp;yAxisPosX : position of the zero value on Y axis
+* &nbsp;&nbsp;&nbsp;&nbsp;yAxisPos : position of the bottom axis
+* &nbsp;&nbsp;&nbsp;&nbsp;zeroY : difference between yAxisPosX and yAxisPos
+* &nbsp;&nbsp;&nbsp;&nbsp;valueHop : space in pixels beween two labels on Y axis
+* &nbsp;&nbsp;&nbsp;&nbsp;nbValueHop : number of values on Y axis
+* &nbsp;&nbsp;&nbsp;&nbsp;scaleHop : space (in pixels) between two labels on X axis
+* &nbsp;&nbsp;&nbsp;&nbsp;calculatedScale : pointer to the calculatedScale variable 
+* &nbsp;&nbsp;&nbsp;&nbsp;logarithmic : true if the associated axis is in logarithm
+* &nbsp;&nbsp;&nbsp;&nbsp;posX  : idem v9 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;xPos : idem v9 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;posY : idem v10 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue_offset :  difference between the posY of the maxiumum value on the line and yAxisPosX
+* &nbsp;&nbsp;&nbsp;&nbsp;lminvalue_offset : difference between the posY of the minimum value on the line and yAxisPosX
+* &nbsp;&nbsp;&nbsp;&nbsp;yPosOffset : difference between posY and yAxisPosX
 
-annotateStartPosX : = statData[i][j].xPos;
-annotateEndPosX = statData[i][j].xPos;
-annotateStartPosY = othervars.xAxisPosY;
-annotateEndPosY = othervars.xAxisPosY-othervars.msr.availableHeight;
-D1A=undefined;
-D1B=undefined;
+* &nbsp;&nbsp;&nbsp;&nbsp;annotateStartPosX : = statData[i][j].xPos;
+* &nbsp;&nbsp;&nbsp;&nbsp;annotateEndPosX = statData[i][j].xPos;
+* &nbsp;&nbsp;&nbsp;&nbsp;annotateStartPosY = othervars.xAxisPosY;
+* &nbsp;&nbsp;&nbsp;&nbsp;annotateEndPosY = othervars.xAxisPosY-othervars.msr.availableHeight;
+* &nbsp;&nbsp;&nbsp;&nbsp;D1A=undefined;
+* &nbsp;&nbsp;&nbsp;&nbsp;D1B=undefined;
 
 ### Bar/StackedBar/HorizontalBar/HorizontalStackeBar
 
