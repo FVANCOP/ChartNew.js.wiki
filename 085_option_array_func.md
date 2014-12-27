@@ -26,7 +26,7 @@ If you have a stacked chart with two values on each stack ; the second value on 
 
 ![graph1](http://fvancop.github.io/ChartNew.js/Canvas/085_graph1.png)
 
-As you can see, small values from the second values overlaps the values of the first ones. 
+As you can see, small values from the second values overlap the values of the first ones. 
 
 ## Array
 
