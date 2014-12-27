@@ -191,7 +191,7 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second line of data  ; The first line (year 2012) has 0 for v11 value).
 * &nbsp;&nbsp;&nbsp;&nbsp;v12= 2 (=”sleeping” is the third data in the series)
 
-New variables available since ChartNew.js V2 (December 2014)
+#### New variables available since ChartNew.js V2 (December 2014)
 
 * &nbsp;&nbsp;&nbsp;&nbsp;lgtxt: idem v1 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;lgtxt2: idem v2 but not formatted
@@ -221,7 +221,7 @@ New variables available since ChartNew.js V2 (December 2014)
 * &nbsp;&nbsp;&nbsp;&nbsp;D1A & D1B : D1A*x+D1B = equation of the line passing on annotateStart/End
 
 
-#### variables for Line chart only
+##### variables for Line chart only
 
 * &nbsp;&nbsp;&nbsp;&nbsp;xAxisPosY : position of the zero value on Y axis 
 * &nbsp;&nbsp;&nbsp;&nbsp;yAxisPosX : position of the left axis
@@ -236,7 +236,7 @@ New variables available since ChartNew.js V2 (December 2014)
 * &nbsp;&nbsp;&nbsp;&nbsp;lminvalue_offset : difference between the posY of the minimum value on the line and yAxisPosX
 * &nbsp;&nbsp;&nbsp;&nbsp;yPosOffset : difference between posY and yAxisPosX
 
-#### variables for Radar chart only
+##### variables for Radar chart only
 
 * &nbsp;&nbsp;&nbsp;&nbsp;midPosX & midPosY : coordinate of the center
 * &nbsp;&nbsp;&nbsp;&nbsp;int_radius : internal Radius
@@ -309,6 +309,30 @@ Associated toFebruary for year 2013, the "in graph (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) = (390,315) = coordinate of bottom right corner of the rectangle
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second group of data  ; The first group (year 2014) has 0 for v11 value).
 * &nbsp;&nbsp;&nbsp;&nbsp;v12= 1 (=”February” is the second data in the series)
+
+#### New variables available since ChartNew.js V2 (December 2014)
+
+* &nbsp;&nbsp;&nbsp;&nbsp;lgtxt: idem v1 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;lgtxt2: idem v2 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;datavalue: idem v3 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;cumvalue : idem v4 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : idem v5 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v6 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;xPosLeft : idem v7 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;yPosBottom : idem v8 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;xPosRight : idem v9 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;yPosTop : idem v10 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum on axis
+* &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue : max value on line
+* &nbsp;&nbsp;&nbsp;&nbsp;lminvalue : min value on line
+* &nbsp;&nbsp;&nbsp;&nbsp;firstNotMissing : first not missing value in line
+* &nbsp;&nbsp;&nbsp;&nbsp;lastNotMissing : last not missing value in line
+* &nbsp;&nbsp;&nbsp;&nbsp;prevNotMissing : previous not missing value in axis
+* &nbsp;&nbsp;&nbsp;&nbsp;prevMissing : previous missing value in axis
+* &nbsp;&nbsp;&nbsp;&nbsp;nextNotMissing : next not missing value in axis
+* &nbsp;&nbsp;&nbsp;&nbsp;data: all the data
 
 
 [[Previous Page|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|130_option_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|120_Template_variables]]<BR>
