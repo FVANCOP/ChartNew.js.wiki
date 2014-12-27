@@ -87,8 +87,7 @@ With following definitions, you can produce a graph where the value 25 is writte
 
 Graph 085_003_canvas.png
 
-A separate chapter describes how to write a function and the parameters passed to the function. see 
-
+A separate chapter describes how to write a function and the parameters passed to the function. see [[Option functions|130_option_functions]]
 
 
 
