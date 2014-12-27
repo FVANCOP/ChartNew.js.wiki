@@ -50,9 +50,9 @@ New specifications for [[Line datasets|070_010_Line#markershape - pointdotradius
  
 **New variables for templates**
 
-With the first version of ChartNew.js, variables v1->v12/v13 could be used in templates for InGraphData and Annotates. With version 2, lot of others variables can be used. And adding a new variable would be easy. So if you have a request for an additional variable, just ask for it (open an issue for it and explain which variable you want) and it will be added. 
+With the first version of ChartNew.js, variables v1->v12/v13 could be used in templates for InGraphData and Annotates. With version 2, lot of others variables can be used. And creating a new variable would be easy. So if you have a request for an additional variable, just ask for it (open an issue for it and explain which variable you want) and it will be added. 
 
-see : TO BE WRITTEN
+See complete list of variables in [[Template Variables/Function|120_Template_variables]]
 
 **New options**
 
