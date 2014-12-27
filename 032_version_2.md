@@ -5,7 +5,7 @@
 # What's New in version 2 ?
 
 
-This chapter describes the new things introduced with version 2 (December 2014).
+This chapter describes the new possibilities introduced with version 2 (December 2014).
 
 **Option value**
 
@@ -39,7 +39,7 @@ Datasets specifications for which it is implemented :
 - pointDotStrokeColor
 - pointDotStrokeWidth
 
-TODO : [[Options Array/Function|085_option_array_func]]
+see [[Options Array/Function|085_option_array_func]]
 
 
 **New specifications**
