@@ -25,6 +25,8 @@ For inGraphDataTmpl and annotateLabel you can use much more variables. Available
 
 The signification of each variable depends of the chart type where they are used. Let’s go through all those variables for each chart type.
 
+Important: there are lot of variables available through templates; A separate book should be necessary to explain all those variables... In this chapter a short description is given; If you do not understand it, try it in a template and you will probably understand what it contains. 
+
 
 ### Pie/Doughnut/PolarArea
 
@@ -199,10 +201,11 @@ New variables available since ChartNew.js V2 (December 2014)
 * &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : idem v6 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;totvalue : idem v7 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v8 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;posX  : idem v9 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;xPos : idem v9 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;posY : idem v10 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
-
-
 * &nbsp;&nbsp;&nbsp;&nbsp;cumvalue: total on axis
 * &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum on axis
 * &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue : max value on line
@@ -213,31 +216,35 @@ New variables available since ChartNew.js V2 (December 2014)
 * &nbsp;&nbsp;&nbsp;&nbsp;prevMissing : previous missing value in axis
 * &nbsp;&nbsp;&nbsp;&nbsp;nextNotMissing : next not missing value in axis
 * &nbsp;&nbsp;&nbsp;&nbsp;data: all the data
+* &nbsp;&nbsp;&nbsp;&nbsp;annotateStartPosX & annotateStartPosY : start position of the annotate axis (used when option detectAnnotateOnFullLine = true).
+* &nbsp;&nbsp;&nbsp;&nbsp;annotateEndPosX & annotateEndPosY : end postition of the annotate axis (used when option detectAnnotateOnFullLine=true).
+* &nbsp;&nbsp;&nbsp;&nbsp;D1A & D1B : D1A*x+D1B = equation of the line passing on annotateStart/End
 
-#### variables for lines only
 
-* &nbsp;&nbsp;&nbsp;&nbsp;xAxisPosY : position of the left axis 
-* &nbsp;&nbsp;&nbsp;&nbsp;yAxisPosX : position of the zero value on Y axis
+#### variables for Line chart only
+
+* &nbsp;&nbsp;&nbsp;&nbsp;xAxisPosY : position of the zero value on Y axis 
+* &nbsp;&nbsp;&nbsp;&nbsp;yAxisPosX : position of the left axis
 * &nbsp;&nbsp;&nbsp;&nbsp;yAxisPos : position of the bottom axis
-* &nbsp;&nbsp;&nbsp;&nbsp;zeroY : difference between yAxisPosX and yAxisPos
+* &nbsp;&nbsp;&nbsp;&nbsp;zeroY : difference between xAxisPosY and yAxisPos
 * &nbsp;&nbsp;&nbsp;&nbsp;valueHop : space in pixels beween two labels on Y axis
-* &nbsp;&nbsp;&nbsp;&nbsp;nbValueHop : number of values on Y axis
-* &nbsp;&nbsp;&nbsp;&nbsp;scaleHop : space (in pixels) between two labels on X axis
+* &nbsp;&nbsp;&nbsp;&nbsp;nbValueHop : number of values on X axis (the first one is not counted)
+* &nbsp;&nbsp;&nbsp;&nbsp;scaleHop : space (in pixels) between two labels on Y axis
 * &nbsp;&nbsp;&nbsp;&nbsp;calculatedScale : pointer to the calculatedScale variable 
 * &nbsp;&nbsp;&nbsp;&nbsp;logarithmic : true if the associated axis is in logarithm
-* &nbsp;&nbsp;&nbsp;&nbsp;posX  : idem v9 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;xPos : idem v9 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;posY : idem v10 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue_offset :  difference between the posY of the maxiumum value on the line and yAxisPosX
 * &nbsp;&nbsp;&nbsp;&nbsp;lminvalue_offset : difference between the posY of the minimum value on the line and yAxisPosX
 * &nbsp;&nbsp;&nbsp;&nbsp;yPosOffset : difference between posY and yAxisPosX
 
-* &nbsp;&nbsp;&nbsp;&nbsp;annotateStartPosX : = statData[i][j].xPos;
-* &nbsp;&nbsp;&nbsp;&nbsp;annotateEndPosX = statData[i][j].xPos;
-* &nbsp;&nbsp;&nbsp;&nbsp;annotateStartPosY = othervars.xAxisPosY;
-* &nbsp;&nbsp;&nbsp;&nbsp;annotateEndPosY = othervars.xAxisPosY-othervars.msr.availableHeight;
-* &nbsp;&nbsp;&nbsp;&nbsp;D1A=undefined;
-* &nbsp;&nbsp;&nbsp;&nbsp;D1B=undefined;
+#### variables for Radar chart only
+
+* &nbsp;&nbsp;&nbsp;&nbsp;midPosX & midPosY : coordinate of the center
+* &nbsp;&nbsp;&nbsp;&nbsp;int_radius : internal Radius
+* &nbsp;&nbsp;&nbsp;&nbsp;ext_radius : external Radius
+* &nbsp;&nbsp;&nbsp;&nbsp;radiusOffset : idem ext_radius
+* &nbsp;&nbsp;&nbsp;&nbsp;calculated_offset: distance between the point and the center
+* &nbsp;&nbsp;&nbsp;&nbsp;offsetX, offsetY : offset from the center to the point 
+	
 
 ### Bar/StackedBar/HorizontalBar/HorizontalStackeBar
 
