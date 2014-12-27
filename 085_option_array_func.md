@@ -6,7 +6,7 @@ Several options and datasets/data elements can now have an array or a function a
 
 This possibility has not been implemented for all options; It has only be implemented for options where it could be useful. If you have to implement it to an additional option, minor changes in the code of ChartNew.js are necessary. 
 
-Through an example (code in Samples/issue205.html), you will understand how to use it !
+Through an example (code in Samples/issue_205.html), you will understand how to use it !
 
 If you have a stacked chart with two values on each stack ; the second value on the stack is small. If you want to get the values in the graph, you specify following options : 
 
