@@ -21,7 +21,7 @@ Example : see previous chapter.
 ## inGraphDataTmpl/annotateLabel
 
 
-For inGraphDataTmpl and annotateLabel you can use much more variables. For some chart type, you can use up to 13 different variables. The variables have for name v1, v2, v3, …. V13.
+For inGraphDataTmpl and annotateLabel you can use much more variables. Available variables are computed in function initPassVariableData_part1 and initPassVariableData_part2; It should be easy to add a new variable for inGraphDataTmpl and annotateLabels.
 
 The signification of each variable depends of the chart type where they are used. Let’s go through all those variables for each chart type.
 
@@ -100,9 +100,33 @@ Associated to February, the "in data (chart) data" displays following informatio
 * &nbsp;&nbsp;&nbsp;&nbsp;v12 = 7.29 (=stop angle in radiant of February)
 * &nbsp;&nbsp;&nbsp;&nbsp;v13 = 1 (= February is the second data in the series ; The first data (January has 0 for v13 value)).
 
+New variables available since ChartNew.js V2 (December 2014)
+
+* &nbsp;&nbsp;&nbsp;&nbsp;lgtxt: idem v1 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;datavalue: idem v2 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;cumvalue: : idem v3 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;totvalue: : idem v4 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;segmentAngle: : idem v5 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v6 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;midPosX : idem v7 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;midPosY : idem v8 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;int_radius : idem v9 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;ext_radius : idem v10 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;startAngle: idem v11 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;endAngle: idem v12 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;i: idem v13 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;realStartAngle : real cumulative angle
+* &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : maximum value in the data
+* &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum value in the data
+* &nbsp;&nbsp;&nbsp;&nbsp;firstNotMissing : first not missing value position in the data
+* &nbsp;&nbsp;&nbsp;&nbsp;lastNotMissing : last not missing value position in the data
+* &nbsp;&nbsp;&nbsp;&nbsp;prevNotMissing : position in the data of previous not missing value 
+* &nbsp;&nbsp;&nbsp;&nbsp;prevMissing : position in the data of previous missing value
+* &nbsp;&nbsp;&nbsp;&nbsp;nextNotMissing : position in the data of next not missing value;
+* &nbsp;&nbsp;&nbsp;&nbsp;firstAngle : starting Angle
+* &nbsp;&nbsp;&nbsp;&nbsp;data: all the data 
 
 ### Line/Radar
-
 
 * &nbsp;&nbsp;&nbsp;&nbsp;V1 : title associated to the line/area (= title of the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v2 : label associated to the data
@@ -165,6 +189,55 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second line of data  ; The first line (year 2012) has 0 for v11 value).
 * &nbsp;&nbsp;&nbsp;&nbsp;v12= 2 (=”sleeping” is the third data in the series)
 
+New variables available since ChartNew.js V2 (December 2014)
+
+* &nbsp;&nbsp;&nbsp;&nbsp;lgtxt: idem v1 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;lgtxt2: idem v2 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;datavalue: idem v3 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;diffprev : idem v4 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;diffnext : idem v5 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : idem v6 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;totvalue : idem v7 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v8 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
+
+
+* &nbsp;&nbsp;&nbsp;&nbsp;cumvalue: total on axis
+* &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum on axis
+* &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue : max value on line
+* &nbsp;&nbsp;&nbsp;&nbsp;lminvalue : min value on line
+* &nbsp;&nbsp;&nbsp;&nbsp;firstNotMissing : first not missing value in line
+* &nbsp;&nbsp;&nbsp;&nbsp;lastNotMissing : last not missing value in line
+* &nbsp;&nbsp;&nbsp;&nbsp;prevNotMissing : previous not missing value in axis
+* &nbsp;&nbsp;&nbsp;&nbsp;prevMissing : previous missing value in axis
+* &nbsp;&nbsp;&nbsp;&nbsp;nextNotMissing : next not missing value in axis
+* &nbsp;&nbsp;&nbsp;&nbsp;data: all the data
+
+#### variables for lines only
+
+xAxisPosY : position of the left axis 
+yAxisPosX : position of the zero value on Y axis
+yAxisPos : position of the bottom axis
+zeroY : difference between yAxisPosX and yAxisPos
+valueHop : space in pixels beween two labels on Y axis
+nbValueHop : number of values on Y axis
+scaleHop : space (in pixels) between two labels on X axis
+calculatedScale : pointer to the calculatedScale variable 
+logarithmic : true if the associated axis is in logarithm
+posX  : idem v9 but not formatted
+xPos : idem v9 but not formatted
+posY : idem v10 but not formatted
+lmaxvalue_offset :  difference between the posY of the maxiumum value on the line and yAxisPosX
+lminvalue_offset : difference between the posY of the minimum value on the line and yAxisPosX
+yPosOffset : difference between posY and yAxisPosX
+
+annotateStartPosX : = statData[i][j].xPos;
+annotateEndPosX = statData[i][j].xPos;
+annotateStartPosY = othervars.xAxisPosY;
+annotateEndPosY = othervars.xAxisPosY-othervars.msr.availableHeight;
+D1A=undefined;
+D1B=undefined;
 
 ### Bar/StackedBar/HorizontalBar/HorizontalStackeBar
 
