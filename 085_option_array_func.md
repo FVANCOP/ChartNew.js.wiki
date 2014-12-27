@@ -1,13 +1,12 @@
 [[Previous Chapter|070_Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|080_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-#TO BE WRITTEN - Please be patient... Coming soon !
 # Array / Function parameter
 
 Several options and datasets/data elements can now have an array or a function as value. This enhancement (introduced in ChartNew.js version 2) make possible the creation of more flexible charts.
 
 This possibility has not been implemented for all options; It has only be implemented for options where it could be useful. If you have to implement it to an additional option, minor changes in the code of ChartNew.js are necessary. 
 
-Through an example, you will understand how to use it !
+Through an example (code in Samples/issue205.html), you will understand how to use it !
 
 If you have a stacked chart with two values on each stack ; the second value on the stack is small. If you want to get the values in the graph, you specify following options : 
 
@@ -24,7 +23,8 @@ If you have a stacked chart with two values on each stack ; the second value on 
 	};  
 
 
-Graph 085_001_canvas.png
+
+![graph1](http://fvancop.github.io/ChartNew.js/Canvas/085_graph1.png)
 
 As you can see, small values from the second values overlaps the values of the first ones. 
 
@@ -43,7 +43,7 @@ Since version 2.0, you can now specify an array for several options among which 
 	graphTitle : "Solution 1" 
 	};  
 
-Graph 085_002_canvas.png
+![graph2](http://fvancop.github.io/ChartNew.js/Canvas/085_graph2.png)
 
 Much better !
 
@@ -85,7 +85,7 @@ With following definitions, you can produce a graph where the value 25 is writte
 	graphTitle : "Solution 3 - some options through a function" 
 	};  
 
-Graph 085_003_canvas.png
+![graph3](http://fvancop.github.io/ChartNew.js/Canvas/085_graph3.png)
 
 A separate chapter describes how to write a function and the parameters passed to the function. see [[Option functions|130_option_functions]]
 
