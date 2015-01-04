@@ -10,7 +10,7 @@ Example:
 
 In this example, on the left axis, there is a scale for the temperature; On the right axis, there is another scale for the rainfall.
 
-Charts types that can have two axis : line (other will be available soon)
+Charts types that can have two axis : Line and Bar (other will be available soon)
 
 How to define two axis : in the dataset, specify "axis:1" if the data refer to the left axis; specify "axis:2" if the data refer to the right axis.
 
