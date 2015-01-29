@@ -304,7 +304,7 @@ Associated toFebruary for year 2013, the "in graph (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;v3= 50 (= value associated to “February” in the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 = 87 (= cumulated value = 50 (year 2014) + 37 (year 2013) 
 * &nbsp;&nbsp;&nbsp;&nbsp;v5 = 114 (= total value =  50 (year 2014) + 37 (year 2013) + 27 (year 2012)) 
-* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 43.9 (= percentage = 100*v3/v6)
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 43.9 (= percentage = 100*v3/v5)
 * &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) = (326,618) = coordinate of top left corner of the rectangle
 * &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) = (390,315) = coordinate of bottom right corner of the rectangle
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second group of data  ; The first group (year 2014) has 0 for v11 value).
