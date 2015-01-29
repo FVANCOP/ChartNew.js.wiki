@@ -187,6 +187,7 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;v6 = 98 (= max value for “sleeping”)
 * &nbsp;&nbsp;&nbsp;&nbsp;v7 = 248 (= total for “sleeping” = 98+90+60)
 * &nbsp;&nbsp;&nbsp;&nbsp;v8 = 36.3 (=percentage = 100*v3/v7)
+* &nbsp;&nbsp;&nbsp;&nbsp;v8T = 36.3 (=percentage of all the data = 100*v3/grandtotal)
 * &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) = (1006,61.2) = (X,Y) coordinate of the point
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (=” year 2013” is the second line of data  ; The first line (year 2012) has 0 for v11 value).
 * &nbsp;&nbsp;&nbsp;&nbsp;v12= 2 (=”sleeping” is the third data in the series)
@@ -201,11 +202,13 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : idem v6 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;totvalue : idem v7 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v8 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;pctvalueT: idem v8T but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;posX  : idem v9 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;xPos : idem v9 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;posY : idem v10 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;grandtotal : sum of all the data
 * &nbsp;&nbsp;&nbsp;&nbsp;cumvalue: total on axis
 * &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum on axis
 * &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue : max value on line
@@ -255,6 +258,7 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 : cumulated value  for the group of bar
 * &nbsp;&nbsp;&nbsp;&nbsp;v5 : total value for the group of bar
 * &nbsp;&nbsp;&nbsp;&nbsp;v6 : percentage (=100*v3/v5) 
+* &nbsp;&nbsp;&nbsp;&nbsp;v6T : percentage of all the data (=100*v3/grandtotal) 
 * &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) :  (X,Y) coordinate of the bottom left corner of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;(v9,v10) :  (X,Y) coordinate of the top right corner of the bar
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 : position of the line
@@ -318,12 +322,14 @@ Associated toFebruary for year 2013, the "in graph (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;cumvalue : idem v4 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : idem v5 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v6 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;pctvalueT: idem v6T but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;xPosLeft : idem v7 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;yPosBottom : idem v8 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;xPosRight : idem v9 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;yPosTop : idem v10 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;grandtotal : sum of all the data
 * &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum on axis
 * &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue : max value on line
 * &nbsp;&nbsp;&nbsp;&nbsp;lminvalue : min value on line
