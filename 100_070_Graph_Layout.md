@@ -309,10 +309,11 @@ __Description__ : by default, the maximum value of the Y Axis is computed on bas
 
 
 __Description__ : The chart part in radar charts is not maximized : it most of the case, it can be greater if it is not centered. With option graphMaximized, the chart is maximized (and not centered in the canvas). 
+For Bar, StackedBar, HorizontalBar and StackedBar, the top and bottom of the graph are computed in order to be "round" values; In some cases, the top and bottom values are far-off the maximum and minimum data values. For those graph, you can reduce the lost space at the bottom (graphMaximized="bottom") or at the top (graphMaximized="top") or on both side (graphMaximized=true).
 
-**Chart types** : radar
+**Chart types** : radar, bar, stackedBar, horizontalBar, horizontalStackedBar
 
-**Values** : true or false
+**Values** : true, false, "bottom" or "top" ("bottom" and "top" are not valid for radar).
 
 **Default value** : false
 
