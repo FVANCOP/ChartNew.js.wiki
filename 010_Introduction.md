@@ -11,7 +11,7 @@ DON’T BLAME ME ! DOCUMENTATION IS AVAILABLE THAT’S THE MOST IMPORTANT… MY 
 
 When someone has reviewed a part of the document, please put the date, your name and the part of the documentation that has been reviewed here after.
 
-Checked: 020_source_contribute 26-02-2015 [Wesley Ellis](https://github.com/wezley98)
+Checked: 020_source_contribute, 26-02-2015, [Wesley Ellis](https://github.com/wezley98)
 
 
 
