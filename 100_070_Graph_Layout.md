@@ -25,6 +25,7 @@
 * [percentageInnerCutout](#percentageinnercutout)
 * [pointDot](#pointdot)
 * [pointDotRadius](#pointdotradius)
+* [pointDotStrokeStyle](#pointdotstrokestyle)
 * [pointDotStrokeWidth](#pointdotstrokewidth)
 * [pointLabelFontColor](#pointlabelfontcolor)
 * [pointLabelFontFamily](#pointlabelfontfamily)
@@ -391,7 +392,7 @@ Remark : The color of the circle is defined in the data passed to the chart func
 
 **Sample** : pointDot : false
 
-**See also** : pointDotRadius, pointDotStrokeWidth
+**See also** : pointDotRadius, pointDotStokeStyle, pointDotStrokeWidth
 
 
 
@@ -411,7 +412,24 @@ ATTENTION : the option is used ONLY if pointDotRadius is not specified in the da
 
 **Sample** : pointDotRadius : 5
 
-**See also** : pointDot, pointDotStrokeWidth
+**See also** : pointDot, pointDotStokeStyle, pointDotStrokeWidth
+
+
+## pointDotStrokeStyle
+
+
+__Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the style of the line around the circle with option pointDotStrokeStyle.
+
+
+**Chart types** : line, radar
+
+**Values** : any predefined line style or [[an array or a function|085_option_array_func]]
+
+**Default value** : "solid"<BR>
+
+**Sample** : pointDotStrokeStyle : "dotted"
+
+**See also** : pointDot, pointDotRadius, pointDotStrokeWidth
 
 
 ## pointDotStrokeWidth
@@ -431,7 +449,7 @@ ATTENTION : the option is used ONLY if pointDotRadius is not specified in the da
 
 **Sample** : pointDotStrokeWidth : 3
 
-**See also** : pointDot, pointDotRadius
+**See also** : pointDot, pointDotRadius, pointDotStokeStyle
 
 
 ## pointLabelFontColor
