@@ -423,7 +423,7 @@ __Description__ : In line and radar charts, a circle is displayed at each (x,y) 
 
 **Chart types** : line, radar
 
-**Values** : any predefined line style or [[an array or a function|085_option_array_func]]
+**Values** : [[any predefined value|190_Stroke_Styles]] or [[an array or a function|085_option_array_func]]
 
 **Default value** : "solid"<BR>
 
