@@ -395,7 +395,7 @@ REMARK : By default, the minimum value is not forced to 0 in radar and polarArea
 
 
 __Description__ : In line and radar charts, by default, a circle is displayed at each (x,y) value; If you want you can display another shape instead.
-ATTENTION : the option is used ONLY if makerShape is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]].
+ATTENTION : the option is used ONLY if makerShape is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - datasetstrokestyle - pointdotradius - pointstrokewidth]].
 
 
 **Chart types** : line, radar
@@ -451,7 +451,8 @@ Remark : The color of the circle is defined in the data passed to the chart func
 
 
 __Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the radius of the circle with option pointDotRadius.
-ATTENTION : the option is used ONLY if pointDotRadius is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]].
+ATTENTION : the option is used ONLY if pointDotRadius is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - datasetstrokestyle - pointdotradius - pointstrokewidth]].
+.
 
 **Chart types** : line, radar
 
@@ -487,7 +488,8 @@ __Description__ : In line and radar charts, a circle is displayed at each (x,y) 
 
 
 __Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the width of the line around the circle with option pointDotStrokeWidth.
-ATTENTION : the option is used ONLY if pointDotRadius is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - pointdotradius - pointstrokewidth]].
+ATTENTION : the option is used ONLY if pointDotRadius is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - datasetstrokestyle - pointdotradius - pointstrokewidth]].
+.
 
 
 **Chart types** : line, radar
