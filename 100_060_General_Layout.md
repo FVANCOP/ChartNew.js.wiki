@@ -6,6 +6,7 @@
 * [canvasBackgroundColor](#canvasbackgroundcolor)
 * [canvasBorders](#canvasborders)
 * [canvasBordersColor](#canvasborderscolor)
+* [canvasBordersStyle](#canvasbordersstyle)
 * [canvasBordersWidth](#canvasborderswidth)
 * [footNote](#footnote)
 * [footNoteFontColor](#footnotefontcolor)
@@ -69,6 +70,22 @@ __Description__ : sets  a color for the background of the canvas
 **Sample** : `canvasColor : "black"`
 
 **See also** : canvasBorders, canvasBordersWidth
+
+
+## canvasBorderStyle
+
+
+**Description**: specify the style of the canvas border
+
+**Chart types** : All
+
+**Values** : [[any predefined value|190_Stroke_Styles]] or [[an array or a function|085_option_array_func]]
+
+**Default value** : "solid"<BR>
+
+**Sample** : canvasBordersStyle : "dotted"
+
+**See also** : canvasBorders, canvasBordersColor
 
 
 ## canvasBordersWidth 
