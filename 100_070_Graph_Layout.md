@@ -4,16 +4,19 @@
 
 ## Contents
 * [angleLineColor](#anglelinecolor)
+* [angleLineStyle](#anglelinestyle)
 * [angleLineWidth](#anglelinewidth)
 * [angleShowLineOut](#angleshowlineout)
 * [barBorderRadius](#barborderradius)
 * [barDatasetSpacing](#bardatasetspacing)
 * [barShowStroke](#barshowstroke)
+* [barStrokeStyle](#barstrokestyle)
 * [barStrokeWidth](#barstrokewidth)
 * [barValueSpacing](#barvaluespacing)
 * [bezierCurve](#beziercurve)
 * [bezierCurveTension](#beziercurvetension)
 * [datasetFill](#datasetfill)
+* [datasetStrokeStyle](#datasetstrokestyle)
 * [datasetStrokeWidth](#datasetstrokewidth)
 * [defaultFillColor](#defaultfillcolor)
 * [defaultStrokeColor](#defaultstrokecolor)
@@ -35,6 +38,7 @@
 * [rotateLabels](#rotatelabels)
 * [segmentShowStroke](#segmentshowstroke)
 * [segmentStrokeColor](#segmentstrokecolor)
+* [segmentStrokeStyle](#segmentstrokestyle)
 * [segmentStrokeWidth](#segmentstrokewidth)
 * [startAngle](#startangle)
 
@@ -637,6 +641,22 @@ __Description__ : each piece of chart in Pie/Doughnut/PolarArea charts are round
 **Sample** : segmentStrokeColor : “black”
 
 **See also** : segmentShowStroke, segmentStrokeWidth
+
+
+## segmentStrokeStyle
+
+
+__Description__ : each piece of chart in Pie/Doughnut/PolarArea charts are rounded by a line; specify the style of the line with option segmentStrokeStyle.
+
+**Chart types** : pie, doughnut, polarArea
+
+**Values** : [[any predefined value|190_Stroke_Styles]] or [[an array or a function|085_option_array_func]]
+
+**Default value** : "solid"<BR>
+
+**Sample** : segmentStrokeStyle : "dotted"
+
+**See also** : segmentShowStroke, segmentStrokeColor
 
 
 ## segmentStrokeWidth
