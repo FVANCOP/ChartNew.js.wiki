@@ -10,7 +10,6 @@
 * [barBorderRadius](#barborderradius)
 * [barDatasetSpacing](#bardatasetspacing)
 * [barShowStroke](#barshowstroke)
-* [barStrokeStyle](#barstrokestyle)
 * [barStrokeWidth](#barstrokewidth)
 * [barValueSpacing](#barvaluespacing)
 * [bezierCurve](#beziercurve)
@@ -155,23 +154,6 @@ __Description__ : bars can be rouned or not by lines. Set option barShowStroke t
 **See also** : barStrokeWidth
 
 
-## barStrokeStyle
-
-
-__Description__ : Specify the style of the lines rounding the bars with option barStrokeStyle 
-
-
-**Chart types** : bar, horizontalBar, stackedBar, horizontalStackedBar
-
-**Values** : [[any predefined value|190_Stroke_Styles]] or [[an array or a function|085_option_array_func]]
-
-**Default value** : "solid"<BR>
-
-**Sample** : barStrokeStyle : "dotted"
-
-**See also** : barShowStroke
-
-
 ## barStrokeWidth
 
 
@@ -267,12 +249,10 @@ __Description__ : in line chart, the space between the X Axis (on position 0) ca
 ## datasetStrokeStyle
 
 
-__Description__ : In radar chart, lines are drawn from the center to the external part of the chart; With option angleLineStyle you can set the style of the line.
+__Description__ : specify the style of the lines with option datasetStrokeStyle
 ATTENTION : the option is used ONLY if datasetStrokeStyle is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - datasetstrokestyle - pointdotradius - pointstrokewidth]].
 
-__Description__ : specify the style of the lines with option datasetStrokeStyle
-
-**Chart types** : radar, line
+**Chart types** : radar, line, bar, stackedBar, horizontalBar, horizontalStackedBar
 
 **Default value** : "solid"<BR>
 
