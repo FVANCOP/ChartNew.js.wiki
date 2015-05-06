@@ -28,7 +28,7 @@ If you want to define a border/background color for one of those texts, use foll
 For "inGraphData", function/array can be assigned to the associated options (see chapter [[085_option_array_func|085_option_array_func]]).
 
 
-![Space_1](http://fvancop.github.io/ChartNew.js/Canvas/100_130_border_background_for_text.png)
+![Background](http://fvancop.github.io/ChartNew.js/Canvas/100_130_border_background_for_text.png)
 
 Some of the options used to produce this graph : 
 
