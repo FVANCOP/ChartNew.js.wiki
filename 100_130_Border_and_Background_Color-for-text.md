@@ -29,7 +29,34 @@ For "inGraphData", function/array can be assigned to the associated options (see
 
 
 ![Space_1](http://fvancop.github.io/ChartNew.js/Canvas/100_130_border_background_for_text.png)
- 
+
+Some of the options used to produce this graph : 
+
+      footNoteSpaceAfter : 5,
+      footNoteSpaceBefore : 5,
+      legendBordersSpaceBefore : 5,
+
+      inGraphDataBorders : true,
+      inGraphDataBackgroundColor : "rgba(210,0,230,0.3)",
+
+      graphTitleBorders : true,
+      graphTitleBackgroundColor : "rgba(200,200,0,0.3)",
+
+      graphSubTitleBorders : true,
+      graphSubTitleBackgroundColor : "rgba(0,200,230,0.3)",
+
+      footNoteBorders : true,
+      footNoteBackgroundColor : "rgba(210,200,230,0.3)",
+
+      yAxisLabelBorders : true,
+      yAxisLabelBackgroundColor : "rgba(100,150,100,0.3)",
+
+      yAxisUnitBorders : true,
+      yAxisUnitBackgroundColor : "rgba(50,0,120,0.3)",
+
+      xAxisLabelBorders : true,
+      xAxisLabelBackgroundColor : "rgba(120,0,230,0.3)"
+
 
 ## [textType]Borders
 
