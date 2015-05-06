@@ -19,22 +19,113 @@ This has been impemented for :
 If you want to define a border/background color for one of those texts, use following options : 
 * [textType]Borders (for instance : graphTitleBorders)
 * [textType]BordersColor (for instance : footNoteBordersColor)
+* [textType]BordersStyle (for instance : graphSubTitleBordersStyle)
+* [textType]BordersWidth (for instance : footNoteBordersWidth)
 * [textType]BordersXSpace (for instance : inGraphDataBordersXSpace)
 * [textType]BordersYSpace (for instance : yAxisUnitBordersYSpace)
-* [textType]BordersStyle (for instance : graphSubTitleBordersStyle)
 * [textType]BackgroundColor (for instance : yAxisLabelBackgroundColor)
 
+For "inGraphData", function/array can be assigned to the associated options (see chapter [[085_option_array_func|085_option_array_func]]).
 
-## Contents
-* [footNoteSpaceAfter](#footnotespaceafter)
+
 ![Space_1](http://fvancop.github.io/ChartNew.js/Canvas/100_120_Space_1.png)
-
  
 
 ## [textType]Borders
 
 
+__Description__: If you want to draw a border around your text, set option [textType]Borders to true.
 
+**Chart types**: all.
+
+**Values**: true or false
+
+**Default value**: false
+
+**Sample**: `graphTitleBorders : true`
+
+**See also**: other options in this chapter.
+
+
+## [textType]BordersColor
+
+
+__Description__: specify the color of the border around the text with option [textType]BordersColor.
+
+**Chart types**: all.
+
+**Values**: any valid color
+
+**Default value**: "black"
+
+**Sample**: `graphTitleBordersColor : "green"`
+
+**See also**: other options in this chapter.
+
+
+## [textType]BordersStyle
+
+
+__Description__: specify the style of the border around the text with option [textType]BordersStyle.
+
+**Chart types**: all.
+
+**Values**: a valid style (see chapter [[190_Stroke_Styles|190_Stroke_Styles]])
+
+**Default value**: "solid"
+
+**Sample**: `graphTitleBordersStyle : "dashed"`
+
+**See also**: other options in this chapter.
+
+
+## [textType]BordersWidth
+
+
+__Description__: specify the width of the border around the text with option [textType]BordersWidth.
+
+**Chart types**: all.
+
+**Values**: a positive integer.
+
+**Default value**: 1
+
+**Sample**: `graphTitleBordersWidth : 3`
+
+**See also**: other options in this chapter.
+
+
+## [textType]BordersXSpace / [textType]BordersXSpace
+
+__Description__: The border is not draw agains the text; There is a space between the text and the border. 
+[textType]BorderXSpace specifies the space between the text and the border on the horizontally.
+[textType]BorderYSpace specifies the space between the text and the border on the horizontally.
+Those two options are also used if the option [textType]BackgroundColor is defined.
+
+**Chart types**: all.
+
+**Values**: a positive integer.
+
+**Default value**: 3
+
+**Sample**: `graphTitleBordersXSpace : 5`
+
+**See also**: other options in this chapter.
+
+
+## [textType]BackgroundColor
+
+__Description__: If you want to specify a background color for your text, specify a color through option [textType]BackgroundColor.
+
+**Chart types**: all.
+
+**Values**: a valid color.
+
+**Default value**: "none" ( \<=\> no background color).
+
+**Sample**: `inGraphDataBackgroundColor : "rgba(210,0,240,0,5)"`
+
+**See also**: other options in this chapter.
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_120_Spacing_Layout]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_900_other_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_130_Border_and_Background_Color for text]]<BR>
