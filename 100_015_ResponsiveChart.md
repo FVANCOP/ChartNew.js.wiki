@@ -31,11 +31,11 @@ __Description__ : make a chart responsive (<=> size is adapted automatically to 
 **See also** : 
 
 
-## responsiveInitialWidth
+## responsiveWindowInitialWidth
 
 __Description__ : when a graph is responsive and when responsiveScaleContent option is set to true, by default, the width of the canvas as defined in your program will be considered as the normal scale. 
 For instance, you define a canvas with a width of 1200 pixels in your program and a font size of 12 for the title. If your browser window has a width of 1200 pixels, the title will be drawn with a font size of 12. If your browser window has a width of 600 pixel, the title will be drawn with a font size of 6.
-If you prefer that the font size defined for the title (12 in previous sample) is 12 if your browser has a width of 600 when the graph is first displayed, set option responsiveInitialWidth to true.
+If you prefer that the font size defined for the title (12 in previous sample) is 12 if your browser has a width of 600 when the graph is first displayed, set option responsiveWindowInitialWidth to true.
 
 **Chart types** : All
 
@@ -43,7 +43,7 @@ If you prefer that the font size defined for the title (12 in previous sample) i
 
 **Default value** : false
 
-**Sample** : responsiveInitialWidth : true
+**Sample** : responsiveWindowInitialWidth : true
 
 **See also** : responsiveScaleContent
 
@@ -120,7 +120,7 @@ __Description__ : when a graph is responsive, by default, the font size of the t
 
 **Sample** : responsiveScaleContent : true
 
-**See also** : responsiveInitialWidth 
+**See also** : responsiveWindowInitialWidth 
 
 
 ##maintainAspectRatio
