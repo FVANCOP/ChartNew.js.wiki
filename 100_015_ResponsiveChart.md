@@ -8,10 +8,12 @@ REMARK : this option is not working when multiple charts are draw in a single ca
 
 ## Contents
 * [responsive](#responsive)
+* [responsiveWindowInitialWidth](#responsivewindowinitialwidth)
 * [responsiveMaxHeight](#responsivemaxheight)
 * [responsiveMaxWidth](#responsivemaxwidth)
 * [responsiveMinHeight](#responsiveminheight)
 * [responsiveMinWidth](#responsiveminwidth)
+* [responsiveScaleContent](#responsivescalecontent)
 * [maintainAspectRatio](#maintainaspectratio)
 
 ## responsive
@@ -27,6 +29,23 @@ __Description__ : make a chart responsive (<=> size is adapted automatically to 
 **Sample** : responsive : true
 
 **See also** : 
+
+
+## responsiveInitialWidth
+
+__Description__ : when a graph is responsive and when responsiveScaleContent option is set to true, by default, the width of the canvas as defined in your program will be considered as the normal scale. 
+For instance, you define a canvas with a width of 1200 pixels in your program and a font size of 12 for the title. If your browser window has a width of 1200 pixels, the title will be drawn with a font size of 12. If your browser window has a width of 600 pixel, the title will be drawn with a font size of 6.
+If you prefer that the font size defined for the title (12 in previous sample) is 12 if your browser has a width of 600 when the graph is first displayed, set option responsiveInitialWidth to true.
+
+**Chart types** : All
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : responsiveInitialWidth : true
+
+**See also** : responsiveScaleContent
 
 
 ## responsiveMaxHeight
@@ -87,6 +106,21 @@ __Description__ : when a graph is responsive, you can limit the minimum width of
 **Sample** : responsiveMinWidth : 500
 
 **See also** : 
+
+
+## responsiveScaleContent
+
+__Description__ : when a graph is responsive, by default, the font size of the text, the lines width and space options remains the same. You can force a rescaling of all parts by setting option responsiveScaleContent to true.
+
+**Chart types** : All
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : responsiveScaleContent : true
+
+**See also** : responsiveInitialWidth 
 
 
 ##maintainAspectRatio
