@@ -234,7 +234,7 @@ __Description__ : padding of the text in the annotations (<=> space between the 
 **Sample** : annotatePadding : ‘3px 10px 20px 30px’
 
 **See also** : 
- 
+
 
 ## annotateRelocate
 
