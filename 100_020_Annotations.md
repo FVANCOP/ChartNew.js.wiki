@@ -22,7 +22,7 @@ If you set the option “annotateDisplay” to true, the annotations will be act
 * [annotateFunction](#annotatefunction)
 * [annotateLabel](#annotatelabel)
 * [annotatePadding](#annotatepadding)
-* [annotateRelocate](#annotateRelocate)
+* [annotateRelocate](#annotaterelocate)
 * [detectAnnotateOnFullLine](#detectannotateonfullline)
 * [pointHitDetectionRadius](#pointhitdetectionradius)
 
