@@ -22,6 +22,7 @@ If you set the option “annotateDisplay” to true, the annotations will be act
 * [annotateFunction](#annotatefunction)
 * [annotateLabel](#annotatelabel)
 * [annotatePadding](#annotatepadding)
+* [annotateRelocate](#annotateRelocate)
 * [detectAnnotateOnFullLine](#detectannotateonfullline)
 * [pointHitDetectionRadius](#pointhitdetectionradius)
 
@@ -234,6 +235,22 @@ __Description__ : padding of the text in the annotations (<=> space between the 
 
 **See also** : 
  
+
+## annotateRelocate
+
+
+__Description__ : Relocate the annotation if it exceeds the browser window.
+
+**Chart types** : All
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : annotateRelocate: true
+
+**See also** : 
+
 
 ## detectAnnotateOnFullLine
 
