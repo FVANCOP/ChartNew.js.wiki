@@ -19,6 +19,7 @@ Available options :
       mouseMove : activates a function when the mouse moves upon the chart;
       mouseOut : activates a function when the mouse leaves the chart area;
       mouseWheel : activates a function when the mouse wheel is used upon the chart area;
+      contextMenu : true or false ; By default, when you right click on a canvas, a menu is displayed. If you want to desactivate this menu, set contextMenu to false. When the option mouseDownRight is associated to a function, the contextMenu is always desactivated.
 
 Example : 
 
