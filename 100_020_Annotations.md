@@ -15,6 +15,8 @@ If you set the option “annotateDisplay” to true, the annotations will be act
 * [annotateBorderRadius](#annotateborderradius)
 * [annotateClassName](#annotateclassname)
 * [annotateDisplay](#annotatedisplay)
+* [annotateFunctionIn](#annotatefunctionin)
+* [annotateFunctionOut](#annotatefunctionout)
 * [annotateFontColor](#annotatefontcolor)
 * [annotateFontFamily](#annotatefontfamily)
 * [annotateFontSize](#annotatefontsize)
@@ -120,6 +122,50 @@ __Description__ : set this option to true if you want to activate the annotation
 **Sample** : annotateDisplay : true
 
 **See also** : 
+
+
+## annotateFunctionIn
+
+
+__Description__ : associate a function to this option if you want to execute a javascript when the mouse enters an annotate area. 
+Prerequiste : annotateDisplay must be set to true
+Tip : if you want to associate a function to annotateFunctionIn but don't want to display an annotate, set following options : annotateDisplay : true, annotateLabel : "", annotateBackgroundColor : "rgba(0,0,0,0)",
+
+**Chart types** : All
+
+**Values** : [[a function|085_option_array_func]]
+
+**Default value** : null 
+
+**Sample** : annotateFunctionIn : myFctIn
+
+     function myFctIn(area,ctx,data,statdata,posi,posj,othervars) {
+	     window.alert("IN of (" + posi+","+posj+")");
+     };
+
+**See also** : annotateFunctionOut
+
+
+## annotateFunctionOut
+
+
+__Description__ : associate a function to this option if you want to execute a javascript when the mouse leaves an annotate area. 
+Prerequiste : annotateDisplay must be set to true
+Tip : if you want to associate a function to annotateFunctionOut but don't want to display an annotate, set following options : annotateDisplay : true, annotateLabel : "", annotateBackgroundColor : "rgba(0,0,0,0)",
+
+**Chart types** : All
+
+**Values** : [[a function|085_option_array_func]]
+
+**Default value** : null 
+
+**Sample** : annotateFunctionOut : myFctOut
+
+     function myFctOut(area,ctx,data,statdata,posi,posj,othervars) {
+	     window.alert("Out of (" + posi+","+posj+")");
+     };
+
+**See also** : annotateFunctionIn
 
 
 ## annotateFontColor
