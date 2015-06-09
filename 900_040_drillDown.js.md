@@ -2,7 +2,7 @@
 
 # drillDown
 
-gradientColor.js is a small module but .... you will that with ChartNew.js you can realize great things with some few lines. 
+gradientColor.js is a small module but .... you will see that with ChartNew.js you can realize great things with some few lines. 
 
 What is gradient color ? Gradient colored area is a area colored with an non-uniform color.
 
