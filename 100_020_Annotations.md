@@ -143,7 +143,7 @@ Tip : if you want to associate a function to annotateFunctionIn but don't want t
 	     window.alert("IN of (" + posi+","+posj+")");
      };
 
-**See also** : annotateFunctionOut
+**See also** : annotateFunctionOut - See example in Samples\annotateFunction.html
 
 
 ## annotateFunctionOut
@@ -165,7 +165,7 @@ Tip : if you want to associate a function to annotateFunctionOut but don't want 
 	     window.alert("Out of (" + posi+","+posj+")");
      };
 
-**See also** : annotateFunctionIn
+**See also** : annotateFunctionIn - See example in Samples\annotateFunction.html
 
 
 ## annotateFontColor
