@@ -2,42 +2,155 @@
 
 # drillDown
 
-gradientColor.js is a small module but .... you will see that with ChartNew.js you can realize great things with some few lines. 
+Within ChartNew.js, it is not really difficult to create a drillDown chart. A specific Add-In has been defined for it, but you could easely define your own drilldown functions.
 
-What is gradient color ? Gradient colored area is a area colored with an non-uniform color.
+This document describes how to create a drillDown chart using the drillDown.js Add-In.
 
-Example : 
-
-![gradiantcolor](http://fvancop.github.io/ChartNew.js/Canvas/900_030_gradientcolor.png)<BR>
+Example : see Samples/drillDown.html
 
 
 ## How to achieve such a result ?
 
-* Include the "Add-ins\gradientColor.js" module.
+* Include the "Add-ins\drillDown.js" module.
 
 
-     \<SCRIPT src='../Add-ins/gradientcolor.js'\>\</script\><BR>
+     \<SCRIPT src='../Add-ins/drillDown.js'\>\</script\><BR>
 
-* In the data part of your chart, specifies "gradientColor" for the fillColor/color and specify a gradientColors variable. 
+* create one data part for each drillDown sequence. 
 
-:
+In each dataset section, you have to add a drillDownData subsection. Set it to "null" if there is no more drillDown level; otherwise, put the next drillDown data variable.
 
-    var myData = {
-	labels : (...),
-	datasets : [
-		{
-			fillColor : gradientColor,
-			gradientColors : ["#00FFFF 50%","green","yellow"],
-			(...)
+If you want, you can also define a drillDownConfig subsection if you want to associate a new option variable to the drillDown section. If the drillDownConfig subsection is not defined, the drillDown will keep the options of the previous level.
 
 
-## Value of the gradientColors variable ?
+          var mydata0_0_0 = {
+	          labels : ["Value"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [40],
+			          drillDownData : null,
+			          title : "First data - January - first third of the month"
+		          }
+	          ]
+          }
+          var mydata0_0_1 = {
+	          labels : ["Value"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [15],
+			          drillDownData : null,
+			          title : "First data - January - second third of the month"
+		          }
+	          ]
+          }
+          var mydata0_0_2 = {
+	          labels : ["Value"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [10],
+			          drillDownData : null,
+			          title : "First data - January - first third of the month"
+		          }
+	          ]
+          }
+          var mydata0_0 = {
+	          labels : ["First Third of the month","second Third of the month","last third of the month"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [40,15,10],
+			          drillDownData : [mydata0_0_0,mydata0_0_1,mydata0_0_2],
+			          drillDownConfig : [newoptspos,newoptspos,newoptspos],
+			          title : "First data - January"
+		          }
+	          ]
+          }
+          var mydata0_1 = {
+	          labels : ["first half of the month","second half of the month"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [-10,-49],
+			          drillDownData : null,
+			          title : "First data - February"
+		          }
+	          ]
+          }
+          var mydata1_0 = {
+	          labels : ["first half of the month","second half of the month"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [10,18],
+			          drillDownData : null,
+			          title : "Second data - January"
+		          }
+	          ]
+          }
+          var mydata1_1 = {
+	          labels : ["first half of the month","second half of the month"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [-12,60],
+			          drillDownData : null,
+			          title : "Second data - February"
+		          }
+	          ]
+          }
+          var mydata = {
+	          labels : ["January","February"],
+	          datasets : [
+		          {
+			          fillColor : "rgba(220,220,220,0.5)",
+			          strokeColor : "rgba(220,220,220,1)",
+			          pointColor : "rgba(220,220,220,1)",
+			          pointStrokeColor : "#fff",
+			          data : [65,-59],
+			          drillDownData : [mydata0_0,mydata0_1],
+			          drillDownConfig : [newoptspos,newoptsneg],
+			          title : "First data"
+		          },
+		          {
+			          fillColor : "rgba(151,187,205,0.5)",
+			          strokeColor : "rgba(151,187,205,1)",
+			          pointColor : "rgba(151,187,205,1)",
+			          pointStrokeColor : "#fff",
+			          data : [28,48],
+			          drillDownData : [mydata1_0,mydata1_1],
+			          drillDownConfig : [newoptspos,newopts],
+      			          title : "Second data"
+		          }
+	          ]
+          }
 
-In the gradientColors variable, you have to specify an area of colors; Behind the color you can specify a percentage - This percentage will represent the percent of area the associated to this color. 
 
-In the sample ["#00FFFF 50%","green","yellow"], 50 % of the area will be associated to the color "#00FFFF"; The 50 remaining percent of the area will be filled with the remaining colors -> 25% with "green" and 25% with "yellow".
 
-A sample for all chart type can be found in the Sample folder : Sample\issue_102.html"
+A sample  can be found in the Samples folder : Samples\drillDown.html"
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_030_gradientColor.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_040_drillDown.js]]<BR>
