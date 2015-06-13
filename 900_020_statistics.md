@@ -81,6 +81,10 @@ The stats module compute the line that best fits a distribution of points - This
 <BR>
 ![regression_line](http://fvancop.github.io/ChartNew.js/Canvas/900_020_regression_line.png)<BR>
 The program associated to this chart is available at https://github.com/FVANCOP/ChartNew.js/Samples/plot_graph.html<BR>
+
+Another program in the Samples shows how to produce a regression line for date/time data https://github.com/FVANCOP/ChartNew.js/Samples/linear_regression_date.html<BR>
+
+
 <BR>
 To compute those two values, other intermediate values have to be computed; The values listed here after are used to compute those two values.<BR>
 <BR>
