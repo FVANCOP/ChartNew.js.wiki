@@ -40,6 +40,8 @@
 * [segmentStrokeStyle](#segmentstrokestyle)
 * [segmentStrokeWidth](#segmentstrokewidth)
 * [startAngle](#startangle)
+* [totalAmplitude](#totalamplitude)
+
 
 ## angleLineColor
 
@@ -666,7 +668,7 @@ In this samples, on the right the startAngle is 90 degres; on the left, the star
 ![Pie_2](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Pie_2.png)
        
 
-**Chart types** : Pie, DoughNut, polarArea, radar
+**Chart types** : Pie, DoughNut, polarArea
 
 **Values** : any real value
 
@@ -675,6 +677,22 @@ In this samples, on the right the startAngle is 90 degres; on the left, the star
 **Sample** : startAngle : 0
 
 **See also** :
+
+
+## totalAmplitude
+
+
+__Description__ : by default, the shape of the Pie/Doughnut/PolarArea charts is a full circle; With option totalAmplitude, you can reduce the circle to an arc. For instance, if totalAmplitude is set to 180, the shape will be reduced to a half Pie/Doughnut/PolarArea. Combined with option startAngle, you can set the orientation of the shape.       
+
+**Chart types** : Pie, DoughNut, polarArea, radar
+
+**Values** : any real value
+
+**Default value** : 360
+
+**Sample** : totalAmplitude : 180
+
+**See also** : startAngle; Samples\half_pie.html.
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_060_General_Layout]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_080_In_Graph_Data]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_070_Graph_Layout]]<BR>
