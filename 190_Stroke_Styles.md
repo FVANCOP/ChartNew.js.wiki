@@ -1,4 +1,4 @@
-[[Previous Page|180_Update_Chart]]  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|900_Add ins]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [[Table of content|Home]]<BR>
+[[Previous Page|180_Update_Chart]]  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|900.Add ins]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [[Table of content|Home]]<BR>
 
 # Stroke Styles
 Several options can be used to specify the style of specific lines. Several styles have been predefined : <BR>
@@ -24,4 +24,4 @@ chartJSLineStyle["my_defined_style"]=[4,4,8,4,16,4,8,4];
 
 see : Samples/lineStyles.html
 
-[[Previous Page|180_Update_Chart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|900_Add ins]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    [[Top of Page|180_Update_Chart]]<BR>
+[[Previous Page|180_Update_Chart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Next Page|900.Add ins]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    [[Top of Page|180_Update_Chart]]<BR>
