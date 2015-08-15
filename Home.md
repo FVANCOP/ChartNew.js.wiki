@@ -11,7 +11,7 @@
 [[3. Pre-requisites|040_prerequisites]]<BR>
 [[4. Available chart types|050_available_graphs]]<BR>
 [[5. How to produce a simple chart|060_produce_simple_graph]]<BR>
-[[6. Data structure (source : http://www.chartjs.org)|070_Data_structure]]<BR>
+[[6. Data structure (source : http://www.chartjs.org)|070.Data_structure]]<BR>
 * [[Line|070_010_Line]]
 * [[Bar/StackedBar/HorizontalBar/StackedHorizontalBar|070_020_Bar]]
 * [[Pie/Doughnut/PolarArea|070_030_Pie]]
@@ -20,7 +20,7 @@
 [[7. Configure your chart through options|080_options]]<BR>
 [[8. Changing the default value of an option|090_change_options]]<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Options Array/Function|085_option_array_func]]<BR> 
-[[9. Available options|100_Available_options]]	
+[[9. Available options|100.Available_options]]	
 * [[Animation|100_010_Animation]]
 * [[Responsive Chart|100_015_ResponsiveChart]]
 * [[Annotations|100_020_Annotations]]
@@ -47,7 +47,7 @@
 [[15. Line Break|160_Line_break]]<BR>
 [[16. Math functions|170_Math_functions]]<BR>
 [[17. Update Chart|180_Update_Chart]]<BR>
-[[18. Add-ins|900_Add ins]]<BR>
+[[18. Add-ins|900.Add ins]]<BR>
 * [[format.js|900_010_format.js]]
 * [[Stats.js|900_020_statistics]]
 * [[gradientColor.js|900_030_gradientColor.js]]
