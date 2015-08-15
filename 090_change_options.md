@@ -1,4 +1,4 @@
-[[Previous Page|085_option_array_func]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_Available_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
+[[Previous Page|085_option_array_func]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100.Available_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
 # Changing the default value of an option
 
@@ -98,5 +98,5 @@ Example :
     <SCRIPT src='ChartNew.js'></script>
     <SCRIPT src= myPersonalDefaultChartNewOptions.js></script>
 
-[[Previous Page|085_option_array_func]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_Available_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|090_change_options]]<BR>
+[[Previous Page|085_option_array_func]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100.Available_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|090_change_options]]<BR>
 
