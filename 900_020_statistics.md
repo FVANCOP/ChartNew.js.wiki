@@ -23,10 +23,10 @@ mean = sum / count_not_missing;
 sum_square_diff_mean=sum of the (values-mean)^2 
 
 * sum_pow3_diff_mean<BR>
-sum_pow3_diff_mean=sum of the (values-mean)^2 
+sum_pow3_diff_mean=sum of the (values-mean)^3 
 
 * sum_pow4_diff_mean<BR>
-sum_pow3_diff_mean=sum of the (values-mean)^4 
+sum_pow4_diff_mean=sum of the (values-mean)^4 
 
 * variance<BR>
 variance=sum_square_diff_mean/count_not_missing
