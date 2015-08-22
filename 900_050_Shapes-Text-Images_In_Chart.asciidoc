@@ -4,11 +4,14 @@ DOCUMENTATION NOT YET TERMINATED - PLEASE WAIT SOME DAYS !!!!!
 
 # Shapes/Text/Images in Chart
 
-The add-ins module "ShapesInChart.js" is a powerfull module that makes possible to draw shapes, lines, arrows, text and images in a chart.
+The add-ins module "shapesInChart.js" is a powerfull module that makes possible to draw shapes (rectangle, circle, ellipse, triangle and lot of other shapes), lines, arrows, text and images in a chart.
 
 This document describes how to use the ShapesInChart.js Add-In.
 
-Example : see Samples/drillDown.html
+Example of what can be produced thanks this module : 
+
+
+![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart.png)<BR>
 
 
 ## How to achieve such a result ?
@@ -17,7 +20,7 @@ Example : see Samples/drillDown.html
 
      \<SCRIPT src='../Add-ins/shapesInChart.js'\>\</script\><BR>
 
-* For Lines/Bar/StackedBar/HorizontalBar/HorizontalStackedBar add a "shapesInChart" array; For Pie/Doughnut/PolarArea, add a "shapesInChart" array in the first data specification.
+* For Lines/Bar/StackedBar/HorizontalBar/HorizontalStackedBar charts add a "shapesInChart" array; For Pie/Doughnut/PolarArea, add a "shapesInChart" array in the first data specification.
 
 Example for Lines/Bar/StackedBar/HorizontalBar/HorizontalStackedBar : 
 
@@ -112,7 +115,7 @@ Example for Pie/Doughnut/PolarArea :
 
 
 
-A sample  can be found in the Samples folder : Samples\drillDown.html"
+Two samples can be found in the Samples folder : Samples\shapesInChart_for_LineChart.html and Samples\shapesInChart_for_DoughnutChart.html 
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_040_drillDown.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_050_Shapes/Text/Images_In_Chart]]<BR>
