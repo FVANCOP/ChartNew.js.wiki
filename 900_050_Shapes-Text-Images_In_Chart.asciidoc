@@ -1,3 +1,4 @@
+
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_040_drillDown.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
 DOCUMENTATION NOT YET TERMINATED - PLEASE WAIT SOME DAYS !!!!!
@@ -115,7 +116,9 @@ Example for Pie/Doughnut/PolarArea :
 
 
 
-Two samples can be found in the Samples folder : Samples\shapesInChart_for_LineChart.html and Samples\shapesInChart_for_DoughnutChart.html 
+Two samples can be found in the Samples folder : 
+* Samples\shapesInChart_for_LineChart.html 
+* Samples\shapesInChart_for_DoughnutChart.html 
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_040_drillDown.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_050_Shapes/Text/Images_In_Chart]]<BR>
