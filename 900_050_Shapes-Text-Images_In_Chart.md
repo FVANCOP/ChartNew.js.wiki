@@ -5,14 +5,16 @@ DOCUMENTATION NOT YET TERMINATED - PLEASE WAIT SOME DAYS !!!!!
 
 # Shapes/Text/Images in Chart
 
-The add-ins module "shapesInChart.js" is a powerfull module that makes possible to draw shapes (rectangle, circle, ellipse, triangle and lot of other shapes), lines, arrows, text and images in a chart.
+The add-ins module "shapesInChart.js" is a powerfull module that makes possible to draw shapes (rectangle, circle, ellipse, triangle and lot of other shapes), lines, arrows, text, images or self written element in a chart.
 
 This document describes how to use the ShapesInChart.js Add-In.
 
-Example of what can be produced thanks this module : 
+Examples of what can be produced thanks this module : 
 
 
-![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart.png)<BR>
+![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart.png)<BR><BR>
+![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart2.png)<BR><BR>
+![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart3.png)<BR><BR>
 
 
 ## How to achieve such a result ?
@@ -116,9 +118,10 @@ Example for Pie/Doughnut/PolarArea :
 
 
 
-Two samples can be found in the Samples folder : 
+Three samples can be found in the Samples folder : 
 * Samples\shapesInChart_for_LineChart.html 
-* Samples\shapesInChart_for_DoughnutChart.html 
+* Samples\shapesInChart_for_PolarAreaChart.html 
+* Samples\shapesInChart_for_PieChart.html 
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_040_drillDown.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_050_Shapes/Text/Images_In_Chart]]<BR>
