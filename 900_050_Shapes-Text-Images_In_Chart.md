@@ -130,13 +130,13 @@ Several variables can be specified for each element of shapesInChart; The variab
 
 ### Set of variables 2 : when should the shape be drawn ?
 
-* when :<BR>
+* when<BR>
 Allowed Value : "initFunction", "enddatafunction", "endscalefunction" or "always"<BR>
 Default Value :  "always"<BR>
 __Description__ : "when" is initialized with value "initFunction", this shape will be drawn only during the call of the initFunction; If "when" is initialized with value "enddatafunction", this shape will be drawn only during the call of the endDrawDataFunction; if "when" is initialized with value "endscalefunction", the shape will be drawn only during the call of the endDrawScaleFunction; if "when" is initialized with value "always", the shape will always be drawn regardless of the calling function.  
 
 
-* iter :<BR> 
+* iter<BR> 
 Allowed Value : "first", "last", "all" or a positive integer<BR>
 Default Value : "all"<BR>
 __Description__ : "iter" has value "first", the shape will only be drawn at first iteration of the animation; if "iter" has value "last", the shape will only be drawn at last iteration of the animation; if "iter" as a positive integer value, the shape will only be drawn at the iteration corresponding to this value; if "iter" has value "all", the shape will always be drawn.
@@ -144,39 +144,39 @@ __Description__ : "iter" has value "first", the shape will only be drawn at firs
 
 ### Set of variables 2 : which shape to drawn and shape specifications
 
-* shape : 
+* shape<BR> 
 Allowed Value : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "Image", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape" or a user written function.<BR>
 Default Value : "Circle"<BR>
 __Description__ : specify the shape that you want to be drawn.
 
 
-* strokeStyle / strokeSize / strokeColor  
+* strokeStyle / strokeSize / strokeColor<BR>  
 Applies to shapes : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text" (border around the text),  "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape"<BR>
 Default Value : strokeStyle: "solid", strokeSize:2, strokeColor : "black"<BR> 
 __Description__ : those 3 variables specifies the characteristics of the lines of the shape;
 
-* fillColor
+* fillColor<BR>
 Applies to shapes : "Circle", "Ellipse", "Rectangle", "Text" (color behind the text),  "Triangle", "Square", "Diamond", "RegularShape", "MyShape"<BR>
 Default Value : fillColor: "blue"<BR>
 __Description__ : specifies the fill color of the shape;
 
-* radius
+* radius<BR>
 Applies to shapes : "Circle", "Triangle", "Square", "Diamond", "RegularShape" <BR>
 Default Value : radius : 10<BR>
-__Description__ : radius of the smallest virtual circle surrounding the shape. 
+__Description__ : radius of the smallest virtual circle surrounding the shape.<BR> 
 If radius has a negative value, the radius of the virtual circle will be computed has the distance between (x1,y1) and (x2,y2); 
 
-* ellipseHeight, ellipseWidth 
+* ellipseHeight, ellipseWidth<BR> 
 Applies to shapes : "Ellipse"<BR>
 Default value : ellipseHeight : 20, ellipseWidth : 40<BR>
 __Description__ : dimensions of the ellipse
 
-* sideCount 
+* sideCount<BR> 
 Applies to shapes : "RegulatShape"<BR>
 Default Value : sideCount : 4<BR>
 __Description__ : number of side of the regular shape to drawn (example: sideCount=6 => hexagon).
 
-* lineCount
+* lineCount<BR>
 Applies to shapes : "Star"
 Default Value : lineCount : 3
 __Description__ : number of branch for the star (example: lineCount=2 => plus sign);
