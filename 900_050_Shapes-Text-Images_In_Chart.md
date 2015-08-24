@@ -114,7 +114,7 @@ Example for Pie/Doughnut/PolarArea :
 	}	
 	];
 
-* Associate the function "drawShapes" to at least one of the following options : initFunction, endDrawScaleFunction, endDrawDataFunction.
+* Associate the function "drawShapes" to at least one of the following options : initFunction, endDrawScaleFunction, endDrawDataFunction. See [[Other options|100_900_other_options]]
 
 
 
