@@ -123,5 +123,117 @@ Three samples can be found in the Samples folder :
 * Samples\shapesInChart_for_PolarAreaChart.html 
 * Samples\shapesInChart_for_PieChart.html 
 
+## Variables to put in each element of the shapesInChart array
+
+Several variables can be specified for each element of shapesInChart; The variables are divided in 3 sets : (1) when should the shape be drawn, (2) which shape to drawn and shape specifications, (3) where should the shape be drawn.   
+
+
+### Set of variables 2 : when should the shape be drawn ?
+
+* when :<BR>
+Allowed Value : "initFunction", "enddatafunction", "endscalefunction" or "always"<BR>
+Default Value :  "always"<BR>
+__Description__ : "when" is initialized with value "initFunction", this shape will be drawn only during the call of the initFunction; If "when" is initialized with value "enddatafunction", this shape will be drawn only during the call of the endDrawDataFunction; if "when" is initialized with value "endscalefunction", the shape will be drawn only during the call of the endDrawScaleFunction; if "when" is initialized with value "always", the shape will always be drawn regardless of the calling function.  
+
+
+* iter :<BR> 
+Allowed Value : "first", "last", "all" or a positive integer<BR>
+Default Value : "all"<BR>
+__Description__ : "iter" has value "first", the shape will only be drawn at first iteration of the animation; if "iter" has value "last", the shape will only be drawn at last iteration of the animation; if "iter" as a positive integer value, the shape will only be drawn at the iteration corresponding to this value; if "iter" has value "all", the shape will always be drawn.
+
+
+### Set of variables 2 : which shape to drawn and shape specifications
+
+* shape : 
+Allowed Value : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "Image", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape" or a user written function.<BR>
+Default Value : "Circle"<BR>
+__Description__ : specify the shape that you want to be drawn.
+
+
+* strokeStyle / strokeSize / strokeColor  
+Applies to shapes : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text" (border around the text),  "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape"<BR>
+Default Value : strokeStyle: "solid", strokeSize:2, strokeColor : "black"<BR> 
+__Description__ : those 3 variables specifies the characteristics of the lines of the shape;
+
+* fillColor
+Applies to shapes : "Circle", "Ellipse", "Rectangle", "Text" (color behind the text),  "Triangle", "Square", "Diamond", "RegularShape", "MyShape"<BR>
+Default Value : fillColor: "blue"<BR>
+__Description__ : specifies the fill color of the shape;
+
+* radius
+Applies to shapes : "Circle", "Triangle", "Square", "Diamond", "RegularShape" <BR>
+Default Value : radius : 10<BR>
+__Description__ : radius of the smallest virtual circle surrounding the shape. 
+If radius has a negative value, the radius of the virtual circle will be computed has the distance between (x1,y1) and (x2,y2); 
+
+* ellipseHeight, ellipseWidth 
+Applies to shapes : "Ellipse"<BR>
+Default value : ellipseHeight : 20, ellipseWidth : 40<BR>
+__Description__ : dimensions of the ellipse
+
+* sideCount 
+Applies to shapes : "RegulatShape"<BR>
+Default Value : sideCount : 4<BR>
+__Description__ : number of side of the regular shape to drawn (example: sideCount=6 => hexagon).
+
+* lineCount
+Applies to shapes : "Star"
+Default Value : lineCount : 3
+__Description__ : number of branch for the star (example: lineCount=2 => plus sign);
+
+
+	rotate : 0,
+
+	startAngle : 0, 
+	endAngle : 360, 
+
+	animate : false,
+
+	arrowWidth : 15,
+	arrowHeight : 20,
+	arrowTop : true,
+	arrowBottom : false,
+
+	text : "Your Text",
+	textAlign : "center",
+	textBaseline : "middle",
+	fontColor : "rgba(220,220,220,1)", 
+	fontStyle : "normal",
+	fontSize : 12,
+	fontFamily : "'Arial'",
+	textBorders : false,
+	textBordersColor : "black",
+	textBordersWidth : 1,
+	textBordersXSpace : 3,
+	textBordersYSpace : 3,
+	textBordersStyle : "solid",
+	textBackgroundColor : "none"
+
+	imagesrc : "",
+	imageAlign : "center",
+	imageBaseline : "middle",
+
+
+### Set of variables 3 : where should the shape be drawn ?
+
+	position : "INGRAPH",
+	x1:0,
+	x2:0,
+	x3:0,
+	x4:0,
+	y1:0,
+	y2:0,
+	y3:0,
+	y4:0,
+	paddingX1: 0,
+	paddingY1: 0,
+	paddingX2: 0,
+	paddingY2: 0,
+	paddingX3: 0,
+	paddingY3: 0,
+	paddingX4: 0,
+	paddingY4: 0,
+	limitToChart : true,
+
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_040_drillDown.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_050_Shapes/Text/Images_In_Chart]]<BR>
