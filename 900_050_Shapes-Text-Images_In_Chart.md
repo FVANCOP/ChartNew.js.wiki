@@ -315,5 +315,21 @@ For Radar: <BR>
 
 In some case, you may want to be limited to the chart area even if your reference exceed the chart; If you set variable limitToChart to true, you will never refers to a point outside the chart.
 
+## Self written shapes
+
+If you want to insert another shape in the chart, you can write a function to drawn you own shape.
+To do that, you have to write a function to draw your shape and assocate the name of the function to the variable "shape".
+
+See following sample : Samples\shapesInChart_for_PieChart.html. 
+
+
+## Stats.js add-ins (see [[statistics|900_020_statistics]]
+
+For all values in shapesInChart array, you can specify a value computed and replaced by the stat.js add-ins.
+
+See following samples : <BR> 
+* Samples\shapesInChart_for_LineChart.html 
+* Samples\shapesInChart_for_PolarAreaChart.html 
+
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_040_drillDown.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_050_Shapes/Text/Images_In_Chart]]<BR>
