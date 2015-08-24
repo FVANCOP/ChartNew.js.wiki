@@ -323,7 +323,7 @@ To do that, you have to write a function to draw your shape and assocate the nam
 See following sample : Samples\shapesInChart_for_PieChart.html. 
 
 
-## Stats.js add-ins (see [[statistics|900_020_statistics]]
+## Stats.js add-ins (see [[statistics|900_020_statistics]])
 
 For all values in shapesInChart array, you can specify a value computed and replaced by the stat.js add-ins.
 
