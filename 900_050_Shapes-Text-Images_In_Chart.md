@@ -7,23 +7,24 @@ DOCUMENTATION NOT YET TERMINATED - PLEASE WAIT SOME DAYS !!!!!
 
 The add-ins module "shapesInChart.js" is a powerfull module that makes possible to draw shapes (rectangle, circle, ellipse, triangle and lot of other shapes), lines, arrows, text, images or self written element in a chart.
 
-This document describes how to use the ShapesInChart.js Add-In.
+This document describes how to use the shapesInChart.js Add-In.
 
 Examples of what can be produced thanks this module : 
 
 
 ![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart.png)<BR><BR>
-![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart2.png)<BR><BR>
-![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart3.png)<BR><BR>
+![shapeinchart1](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart2.png)<BR><BR>
+![shapeinchart2](http://fvancop.github.io/ChartNew.js/Canvas/900_050_shapesInChart3.png)<BR><BR>
+![shapeinchart3](http://fvancop.github.io/ChartNew.js/Canvas/100_040_Pie.png)
 
 
 ## How to achieve such a result ?
 
-* Include the "Add-ins\shapesInChart.js" module.
+* In your sources, include the "Add-ins\shapesInChart.js" module.
 
      \<SCRIPT src='../Add-ins/shapesInChart.js'\>\</script\><BR>
 
-* For Lines/Bar/StackedBar/HorizontalBar/HorizontalStackedBar charts add a "shapesInChart" array; For Pie/Doughnut/PolarArea, add a "shapesInChart" array in the first data specification.
+* For adding shapes/text/images/lines/arrows in a Line/Bar/StackedBar/HorizontalBar/HorizontalStackedBar charts, add a "shapesInChart" array in the data; For Pie/Doughnut/PolarArea charts, add a "shapesInChart" array in the specifications of the first data.
 
 Example for Lines/Bar/StackedBar/HorizontalBar/HorizontalStackedBar : 
 
@@ -114,14 +115,21 @@ Example for Pie/Doughnut/PolarArea :
 	}	
 	];
 
-* Associate the function "drawShapes" to at least one of the following options : initFunction, endDrawScaleFunction, endDrawDataFunction. See [[Other options|100_900_other_options]]
+* Associate the function "drawShapes" to at least one of the following options : initFunction, beforeDrawFunction, endDrawScaleFunction and/or endDrawDataFunction. See [[Other options|100_900_other_options]]
 
 
 
-Three samples can be found in the Samples folder : 
+Several samples can be found in the Samples folder : 
 * Samples\shapesInChart_for_LineChart.html 
 * Samples\shapesInChart_for_PolarAreaChart.html 
 * Samples\shapesInChart_for_PieChart.html 
+* Samples\crossImages.html (*)
+* Samples\multigraphonsinglecanvas.html (*)
+* Samples\stats_doughnut.html (*)
+* Samples\issue_62.html (*)
+* Samples\clicktextwithmouse.html (*)
+
+(*) in those samples, the deprecated "crossText" and "crossImage" options have been replaced with codes associates to the Add-ins "shapesInChart.js".
 
 ## Variables to put in each element of the shapesInChart array
 
