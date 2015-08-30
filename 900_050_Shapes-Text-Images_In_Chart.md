@@ -237,8 +237,8 @@ The "text" can also be associated to a function. This is useful when the text th
 
 Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, borderX,borderY, true, data, animationValue, othervars).
 
-** shapeNumber : shape number in processed;
-** ctx : context; 
+#### shapeNumber : shape number in processed;
+#### ctx : context; 
 ** config : options for the chart;
 ** (xpos,ypos) : position in the chart where the text will be drawn;
 ** data : data used for the chart;
