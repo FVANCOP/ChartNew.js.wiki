@@ -149,7 +149,7 @@ Allowed Value : "first", "last", "all" or a positive integer<BR>
 Default Value : "all"<BR>
 __Description__ : "iter" has value "first", the shape will only be drawn at first iteration of the animation; if "iter" has value "last", the shape will only be drawn at last iteration of the animation; if "iter" as a positive integer value, the shape will only be drawn at the iteration corresponding to this value; if "iter" has value "all", the shape will always be drawn.
 
-* config.dispShapesInChart<BR>
+#### config.dispShapesInChart<BR>
 
 There is one another variable that can be used to specify if a shape has to be displayed in the chart, but this variable has to be defined in the options of the chart. The dispShapesInChart option variable can be true (default value), false or an array of integers.<BR>
 If the value is true, the shapes will be displayed according the values in the "iter" and the "when" variables;<BR>
@@ -161,74 +161,74 @@ See : Samples\crossImage.html.
 
 ### Set of variables 2 : which shape to draw and shape specifications
 
-* shape<BR> 
+#### shape<BR> 
 Allowed Value : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "Image", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape" or a user written function (see other chapter in this document).<BR>
 Default Value : "Circle"<BR>
 __Description__ : specify the shape that you want to draw.
 
 
-* strokeStyle / strokeSize / strokeColor<BR>  
+#### strokeStyle / strokeSize / strokeColor<BR>  
 Applies to shapes : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text" (border around the text),  "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape"<BR>
 Default Value : strokeStyle: "solid", strokeSize:2, strokeColor : "black"<BR> 
 __Description__ : those 3 variables specifies the characteristics of the lines of the shape;
 
 
-* fillColor<BR>
+#### fillColor<BR>
 Applies to shapes : "Circle", "Ellipse", "Rectangle", "Text" (color behind the text),  "Triangle", "Square", "Diamond", "RegularShape", "MyShape"<BR>
 Default Value : fillColor: "blue"<BR>
 __Description__ : specifies the fill color of the shape;
 
 
-* radius<BR>
+#### radius<BR>
 Applies to shapes : "Circle", "Triangle", "Square", "Diamond", "RegularShape" <BR>
 Default Value : radius : 10<BR>
 __Description__ : radius of the smallest virtual circle surrounding the shape.<BR> 
 If radius has a negative value, the radius of the virtual circle will be computed has the distance between (x1,y1) and (x2,y2); 
 
 
-* ellipseHeight, ellipseWidth<BR> 
+#### ellipseHeight, ellipseWidth<BR> 
 Applies to shapes : "Ellipse"<BR>
 Default value : ellipseHeight : 20, ellipseWidth : 40<BR>
 __Description__ : dimensions of the ellipse
 
 
-* sideCount<BR> 
+#### sideCount<BR> 
 Applies to shapes : "RegularShape"<BR>
 Default Value : sideCount : 4<BR>
 __Description__ : number of side of the regular shape to draw (example: sideCount=6 => hexagon).
 
 
-* lineCount<BR>
+#### lineCount<BR>
 Applies to shapes : "Star"<BR>
 Default Value : lineCount : 3<BR>
 __Description__ : number of branch for the star (example: lineCount=2 => plus sign);
 
 
-* rotate<BR>
+#### rotate<BR>
 Applies to shapes : "Text", "Image", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape"<BR>
 Default Value : rotate : 0<BR>
 __Description__ : shape rotation
 
 
-* startAngle, endAngle<BR>	
+#### startAngle, endAngle<BR>	
 Applies to shapes : "Circle"<BR>
 Default Value : startAngle : 0, endAngle : 360<BR>
 __Description__ : if you want to draw only a piece of the circle, specify the start and end angles; 
 
 
-* arrowTop, arrowBottom<BR>
+#### arrowTop, arrowBottom<BR>
 Applies to shape : "Arrow"<BR>
 Default value : arrowTop : true, arrowBottom : false<BR>
 __Description__ : for the "arrow" shape, use arrowTop and arrowBottom to specify on which edge you want an tip;
 
 
-* arrowWidth, arrowHeight<BR>
+#### arrowWidth, arrowHeight<BR>
 Applies to shape : "Arrow"<BR>
 Default Value : arrowWidth : 15, arrowHeight : 20<BR>
 __Description__ : for the "Arrow" shape, use arrowWidth and arrowHeight to specify the width and the height of the tip of the arrow.
 
 
-* text<BR>
+#### text<BR>
 Applies to shape : "Text"<BR>
 Default Value :	text : "Your Text"<BR>
 __Description__ : text to be displayed.
@@ -246,36 +246,37 @@ Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, b
 - othervars : see description in [[Other options|100_900_other_options]]
 
 
-* textAlign, textBaseline, fontColor, fontStyle, fontSize, fontFamily
+#### textAlign, textBaseline, fontColor, fontStyle, fontSize, fontFamily
 Applies to shape : "Text"<BR>
 Default Value : textAlign : "center", textBaseline : "middle", fontColor : "rgba(220,220,220,1)", fontStyle : "normal", fontSize : 12, fontFamily : "'Arial'"<BR>
 __Description__ : text specifications
 
 
-* textBorders<BR>
+#### textBorders<BR>
 Applies to shape : "Text"<BR>
 Default Value : textBorders : false
 __Descrition__ : should a border be drawn around the text .
 	
 
-* textBordersColor, textBordersWidth, textBordersXSpace, textBordersYSpace, textBordersStyle, textBackgroundColor<BR>
+#### textBordersColor, textBordersWidth, textBordersXSpace, textBordersYSpace, textBordersStyle, textBackgroundColor<BR>
 Applies to shape : "Text"<BR>
 Default Value : textBordersColor : "black", textBordersWidth : 1, textBordersXSpace : 3, textBordersYSpace : 3, textBordersStyle : "solid", textBackgroundColor : "none"<BR>
 __Description__ : specification of the border around the text; See Also : fillColor.
 
 
-* imagesrc<BR>
+#### imagesrc<BR>
 Applies to shape : "Image"<BR>
 Default value : imagesrc : ""<BR>
 __Description__ : source of the image (most of the time, location of the "*.JPG" file)
 
 
-* imageAlign, imageBaseline<BR>
+#### imageAlign, imageBaseline<BR>
 Applies to shape : "Image"<BR>
 Default value : imageAlign : "center", imageBaseline : "middle"<BR>
 __Description__ : image alignment to (x1,y1).
 
-* animate<BR>
+
+#### animate<BR>
 Applies to shape :  "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape"<BR>
 Default value : animate : false<BR>
 __Description__ : if set to true, the shape will appear evolutively during the animation;
@@ -297,12 +298,12 @@ But how to set the reference to a specific point in the context ?<BR>
 
 The variable "position" is the most important variable for the position. This variable can have 3 different values : "ABSOLUTE", "RELATIVE" and "INGRAPH" ("INGRAPH" is the default value).<BR>
 
-* Case 1 : "position" has the value "ABSOLUTE"<BR>
+#### Case 1 : "position" has the value "ABSOLUTE"<BR>
 
 (x1,y1) is the point associated to :<BR> 
     x1 = sum of variable x1 and variable paddingX1; y1 = sum of variable y1 and variable paddingY1;<BR>
 
-* Case 2 : "position" has the value "RELATIVE"<BR>
+#### Case 2 : "position" has the value "RELATIVE"<BR>
 
 if variable x1 has the value 0, the shape will be drawn at the left of the context with a displacement of paddingX1 points;<BR>
 if variable x1 has the value 1, the shape will be drawn at the left of the chart with a displacement of paddingX1 points;<BR>
@@ -318,7 +319,7 @@ if variable y1 has the value 3, the shape will be drawn at the bottom of the cha
 if variable y1 has the value 4, the shape will be drawn at the bottom of the context with a displacement of paddingY1 points;<BR>
 if variable y1 has the value -2, the shape will be drawn at the middle of the context with a displacement of paddingY1 points;<BR>
 
-* Case 3 : "position" has the value "INCHART"<BR>
+#### Case 3 : "position" has the value "INCHART"<BR>
 
 To be consise, if position has the value "INCHART", the variable x1 and y1 refers to the position (x1,y1) in the chart. The variables paddingX1 and paddingY1 specify a displacement in points on the X axis and on the Y axis.
 
