@@ -237,13 +237,13 @@ The "text" can also be associated to a function. This is useful when the text th
 
 Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, borderX,borderY, true, data, animationValue, othervars).
 
-#### shapeNumber : shape number in processed;
-#### ctx : context; 
-** config : options for the chart;
-** (xpos,ypos) : position in the chart where the text will be drawn;
-** data : data used for the chart;
-** animationValue : current animation value (value between 0 and 1; 1 <=> last step of the animation);
-** othervars : see description in [[Other options|100_900_other_options]]
+- shapeNumber : shape number in processed;
+- ctx : context; 
+- config : options for the chart;
+- (xpos,ypos) : position in the chart where the text will be drawn;
+- data : data used for the chart;
+- animationValue : current animation value (value between 0 and 1; 1 <=> last step of the animation);
+- othervars : see description in [[Other options|100_900_other_options]]
 
 
 * textAlign, textBaseline, fontColor, fontStyle, fontSize, fontFamily
