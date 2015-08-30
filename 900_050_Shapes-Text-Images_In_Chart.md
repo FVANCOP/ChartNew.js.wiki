@@ -151,11 +151,11 @@ __Description__ : "iter" has value "first", the shape will only be drawn at firs
 
 * config.dispShapesInChart<BR>
 
-There is one another variable that can be used to specify if a shape has to be displayed in the chart, but this variable has to be defined in the options of the chart. The dispHsapesInChart option variable can be true (default value), false or an array of integers.
-If the value is true, the shapes will be displayed according the values in the "iter" and the "when" variables;
-If the value is false, the shapes will not be displayed in the chart;
-If the value is an array of integer, only the shapes specified in the array will be displayed according the "iter" and the "when" variable. For instance, config.dispShapesInChart=[0,2] only the first and the thrid shapes will be drawn in the chart.
-Why is this usefull ? Suppose that you have a single set of data in which you have specified several shapes and that 2 charts use the same data. In one of the chart, you want to see some of the shapes and in the other chart, the other shapes. The only solution to implement this is to use the dispShapesInChart option. 
+There is one another variable that can be used to specify if a shape has to be displayed in the chart, but this variable has to be defined in the options of the chart. The dispShapesInChart option variable can be true (default value), false or an array of integers.<BR>
+If the value is true, the shapes will be displayed according the values in the "iter" and the "when" variables;<BR>
+If the value is false, shapes will not be displayed in the chart;<BR>
+If the value is an array of integer, only the shapes specified in the array will be displayed according the "iter" and the "when" variable. For instance, config.dispShapesInChart=[0,2] only the first and the thrid shapes will be drawn in the chart.<BR>
+Why is this usefull ? Suppose that you have a single set of data in which you have specified several shapes and that 2 charts use the same data. In one of the chart, you want to see some of the shapes and in the other chart, the other shapes. The only solution to implement this is to use the dispShapesInChart option.<BR> 
 See : Samples\crossImage.html.
 
 
@@ -233,9 +233,10 @@ Applies to shape : "Text"<BR>
 Default Value :	text : "Your Text"<BR>
 __Description__ : text to be displayed.
 
-The "text" can also be associated to a function. This is useful when the text that has to be displayed during the animation evoluated. See Samples\evolutiveText_in_chart.html.<BR>
+The "text" can also be associated to a function. This is useful when the text that has to be displayed during the animation evoluates. See Samples\evolutiveText_in_chart.html.<BR>
 
-Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, borderX,borderY, true, data, animationValue, othervars)<BR>
+Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, borderX,borderY, true, data, animationValue, othervars).<BR>
+
 ** shapeNumber : shape number in processed;
 ** ctx : context;
 ** config : options for the chart;
