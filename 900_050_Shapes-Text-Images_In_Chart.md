@@ -138,13 +138,13 @@ Several variables can be specified for each element of shapesInChart; The variab
 
 ### Set of variables 1 : when should the shape be drawn ?
 
-* when<BR>
+#### when<BR>
 Allowed Value : "initFunction", "enddatafunction", "endscalefunction" or "always"<BR>
 Default Value :  "always"<BR>
 __Description__ : "when" is initialized with value "initFunction", this shape will be drawn only during the call of the initFunction; If "when" is initialized with value "enddatafunction", this shape will be drawn only during the call of the endDrawDataFunction; if "when" is initialized with value "endscalefunction", the shape will be drawn only during the call of the endDrawScaleFunction; if "when" is initialized with value "always", the shape will always be drawn regardless of the calling function.  
 
 
-* iter<BR> 
+#### iter<BR> 
 Allowed Value : "first", "last", "all" or a positive integer<BR>
 Default Value : "all"<BR>
 __Description__ : "iter" has value "first", the shape will only be drawn at first iteration of the animation; if "iter" has value "last", the shape will only be drawn at last iteration of the animation; if "iter" as a positive integer value, the shape will only be drawn at the iteration corresponding to this value; if "iter" has value "all", the shape will always be drawn.
