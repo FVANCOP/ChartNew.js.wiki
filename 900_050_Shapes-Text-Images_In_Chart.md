@@ -287,10 +287,19 @@ Applies to shape :  "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "
 Default value : animate : false<BR>
 __Description__ : if set to true, the shape will appear evolutively during the animation;
 
+#### shapePoint, shapePadding<BR>
+Applies to shape : "myShape"
+Default value : none
+__Description __ : if your shape is defined has "myShape", you have to define a shapePoint and shapePadding arrays. The shapePoint array must contains all tops of your shapes.<BR>
+* shapePoint : [[x1,y1],[x2,y2],[x3,y3],[x4,y4],....]<BR>
+* shapePadding : [[paddingX1,paddingY1],[paddingX2,paddingY2],[paddingX3,paddingY3],[paddingX4,paddingY4],....]<BR>
+
+Description of (x1,y1) and (paddingX1,paddingY1) can be found here after).
+
 
 ### Set of variables 3 : where should the shape be drawn ?
 
-The position where the shape is drawn is of course important. Through variables, you can specify up to 4 points in the chart : (x1,y1), (x2,y2), (x3,y3) and (x4,y4). For some shapes, only (x1,y1) is used; for other shapes, (x1,y1) and (x2,y2) are used; (x3,y3) and (x4,y4) are for user defined shapes (through a self written function).
+The position where the shape is drawn is of course important. Through variables, you can specify up to 4 points in the chart : (x1,y1), (x2,y2), (x3,y3) and (x4,y4). For some shapes, only (x1,y1) is used; for other shapes, (x1,y1) and (x2,y2) are used; (x3,y3) and (x4,y4) are for user defined shapes (through a self written function).<BR>
 
 For "Circle", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond" and "RegularShape", the center of the shape is set through the (x1,y1) position. If the radius is a negative value, the distance between (x1,y1) and (x2,y2) is used as radius.<BR>
 
@@ -313,7 +322,8 @@ Descriptions here after always takes (x1,y1) has reference; But it is of course 
 (x1,y1) is the real position in the context associated to :<BR> 
     x1 = sum of variable x1 and variable paddingX1; y1 = sum of variable y1 and variable paddingY1;<BR>
 
-x1:0, y1:0, paddingX1:0, paddingY1:0 => top left corner of the context;
+Examples:<BR>
+x1:0, y1:0, paddingX1:0, paddingY1:0 => top left corner of the context;<BR>
 x1: context.width, y1:context.height, paddingX:0, paddingY: 0 : bottom right corner of the context.
 
 #### Case 2 : "position" has the value "RELATIVE"<BR>
@@ -332,10 +342,11 @@ if variable y1 has the value 3, the shape will be drawn at the bottom of the cha
 if variable y1 has the value 4, the shape will be drawn at the bottom of the context with a displacement of paddingY1 points;<BR>
 if variable y1 has the value -2, the shape will be drawn at the middle of the context with a displacement of paddingY1 points;<BR>
 
-x1:0, y1:0 => top left corner of the context<BR>;
+Examples:<BR>
+x1:0, y1:0 => top left corner of the context;<BR>
 x1:2, y1:2 => middle of the chart;<BR>
 x1:-2, y1:-2 => middle of the context;<BR>
-x1:4, y1:4 => bottom right corner of the context<BR>.
+x1:4, y1:4 => bottom right corner of the context.<BR>
 
 #### Case 3 : "position" has the value "INCHART"<BR>
 
@@ -351,7 +362,7 @@ For Bar, StackedBar, HorizontalBar, HorizontalStackedBar:<BR>
 
 For Pie and Doughnut: <BR>
 - x1=-0.5 for the "top" edge of the first slice; x1=0 for the midle of the first slice; x1=0.5 for the edge between the first and the second slices; x1=1 for the middle of the second slice; etc... 
-- y1=0 is associated to the position of the internal circle (the center of the Pie for Pie) and y1=1 is associated to the position of the external circle. => y1=0.5 is associated to the middle of the slices;
+- y1=0 is associated to the position of the internal circle of the doughnut (the center of the Pie for Pie) and y1=1 is associated to the position of the external circle of the doughnut. => y1=0.5 is associated to the middle of the slices;
 
 For PolarArea: <BR>
 - x1=-0.5 for the "top" edge of the first slice; x1=0 for the midle of the first slice; x1=0.5 for the edge between the first and the second slices; x1=1 for the middle of the second slice; etc... 
@@ -363,6 +374,7 @@ For Radar: <BR>
 - y1 is associated to the real position in the chart on the Y-Axis;
 
 In some case, you may want to be limited to the chart area even if your reference exceed the chart; If you set variable limitToChart to true, you will never refers to a point outside the chart.
+
 
 ## Self written shapes
 
