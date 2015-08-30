@@ -254,7 +254,7 @@ __Description__ : text specifications
 
 #### textBorders<BR>
 Applies to shape : "Text"<BR>
-Default Value : textBorders : false
+Default Value : textBorders : false<BR>
 __Descrition__ : should a border be drawn around the text .
 	
 
@@ -269,6 +269,12 @@ Applies to shape : "Image"<BR>
 Default value : imagesrc : ""<BR>
 __Description__ : source of the image (most of the time, location of the "*.JPG" file)
 
+ATTENTION : the image defined through the imagesrc option is loaded during the execution of the code of ChartNew.js but ... it could be the the load is not terminated when the image should be displayed. To avoid this you can used the loadImage variable instead.
+
+#### loadImage<BR>
+Applies to shape: "Image"<BR>
+Default value : no default value.
+__Description__ : The simplest way to specify the image that has to be drawn is to use the imagesrc variable described here before. But the imagesrc variable has a default : you are not sure that the image is loaded when it has to be displayed. To avoid this, you can use the loadImage instead. The loadImage is an 'image variable'(=new Image() ). See on the web how to use Image variables.
 
 #### imageAlign, imageBaseline<BR>
 Applies to shape : "Image"<BR>
@@ -284,9 +290,11 @@ __Description__ : if set to true, the shape will appear evolutively during the a
 
 ### Set of variables 3 : where should the shape be drawn ?
 
-The position where the shape is drawn is of course important. Through options, you can specify up to 4 points in the chart : (x1,y1), (x2,y2), (x3,y3) and (x4,y4). For some shapes, only (x1,y1) is used; for other shapes, (x1,y1) and (x2,y2) are used; (x3,y3) and (x4,y4) are for user defined shapes (through a self written function).
+The position where the shape is drawn is of course important. Through variables, you can specify up to 4 points in the chart : (x1,y1), (x2,y2), (x3,y3) and (x4,y4). For some shapes, only (x1,y1) is used; for other shapes, (x1,y1) and (x2,y2) are used; (x3,y3) and (x4,y4) are for user defined shapes (through a self written function).
 
-For "Circle", "Ellipse", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond" and "RegularShape", the center of the shape is set through the (x1,y1) position.<BR>
+For "Circle", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond" and "RegularShape", the center of the shape is set through the (x1,y1) position. If the radius is a negative value, the distance between (x1,y1) and (x2,y2) is used as radius.<BR>
+
+For "Ellipse", the center of the shape is set through the (x1,y1) position.<BR>
  
 For "Text" and "Image", (x1,y1) is the reference point associated to the alignment (see textAlign, textBaseline, imageAlign and imageBaseline).<BR>
 
@@ -298,10 +306,15 @@ But how to set the reference to a specific point in the context ?<BR>
 
 The variable "position" is the most important variable for the position. This variable can have 3 different values : "ABSOLUTE", "RELATIVE" and "INGRAPH" ("INGRAPH" is the default value).<BR>
 
+Descriptions here after always takes (x1,y1) has reference; But it is of course the same for (x2,y2), (x3,y3) and (x4,y4).<BR>
+
 #### Case 1 : "position" has the value "ABSOLUTE"<BR>
 
-(x1,y1) is the point associated to :<BR> 
+(x1,y1) is the real position in the context associated to :<BR> 
     x1 = sum of variable x1 and variable paddingX1; y1 = sum of variable y1 and variable paddingY1;<BR>
+
+x1:0, y1:0, paddingX1:0, paddingY1:0 => top left corner of the context;
+x1: context.width, y1:context.height, paddingX:0, paddingY: 0 : bottom right corner of the context.
 
 #### Case 2 : "position" has the value "RELATIVE"<BR>
 
@@ -319,9 +332,22 @@ if variable y1 has the value 3, the shape will be drawn at the bottom of the cha
 if variable y1 has the value 4, the shape will be drawn at the bottom of the context with a displacement of paddingY1 points;<BR>
 if variable y1 has the value -2, the shape will be drawn at the middle of the context with a displacement of paddingY1 points;<BR>
 
+x1:0, y1:0 => top left corner of the context<BR>;
+x1:2, y1:2 => middle of the chart;<BR>
+x1:-2, y1:-2 => middle of the context;<BR>
+x1:4, y1:4 => bottom right corner of the context<BR>.
+
 #### Case 3 : "position" has the value "INCHART"<BR>
 
-To be consise, if position has the value "INCHART", the variable x1 and y1 refers to the position (x1,y1) in the chart. The variables paddingX1 and paddingY1 specify a displacement in points on the X axis and on the Y axis.
+To be consise, if position has the value "INCHART", the variables x1 and y1 refer to the position (x1,y1) in the chart. The variables paddingX1 and paddingY1 specify a displacement in points on the X axis and on the Y axis.
+
+For Line:<BR>
+- x1=0 for the position of the first label (left of the chart); x1=1 for the position of the second label; etc... 
+- y1 is associated to the real position in the chart on the Y-Axis;
+
+For Bar, StackedBar, HorizontalBar, HorizontalStackedBar:<BR>
+- x1=0 for the middle position of the first bar group ; x1=1 for the middle position of the second group of bar; x1=-0.5, for the left edge of the chart; x1=0.5, for the position between the first and the second group of bars; etc... 
+- y1 is associated to the real position in the chart on the Y-Axis;
 
 For Pie and Doughnut: <BR>
 - x1=-0.5 for the "top" edge of the first slice; x1=0 for the midle of the first slice; x1=0.5 for the edge between the first and the second slices; x1=1 for the middle of the second slice; etc... 
@@ -331,13 +357,6 @@ For PolarArea: <BR>
 - x1=-0.5 for the "top" edge of the first slice; x1=0 for the midle of the first slice; x1=0.5 for the edge between the first and the second slices; x1=1 for the middle of the second slice; etc... 
 - y1 is associated to the real position in the chart;
 
-For Line:<BR>
-- x1=0 for the position of the first label (left of the chart); x1=1 for the position of the second label; etc... 
-- y1 is associated to the real position in the chart on the Y-Axis;
-
-For Bar, StackedBar, HorizontalBar, HorizontalStackedBar:<BR>
-- x1=0 for the middle position of the first bar group ; x1=1 for the middle position of the second group of bar; x1=-0.5, for the left edge of the chart; x1=0.5, for the position between the first and the second group of bars; etc... 
-- y1 is associated to the real position in the chart on the Y-Axis;
 
 For Radar: <BR>
 - x1=0 for the first label; x1=1 for the second label; etc... (x1 can only be initialized with an integer value); 
