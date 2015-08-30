@@ -235,15 +235,15 @@ __Description__ : text to be displayed.
 
 The "text" can also be associated to a function. This is useful when the text that has to be displayed during the animation evoluates. See Samples\evolutiveText_in_chart.html.<BR>
 
-Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, borderX,borderY, true, data, animationValue, othervars).<BR>
+Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, borderX,borderY, true, data, animationValue, othervars).
 
-** shapeNumber : shape number in processed;<BR>
-** ctx : context;<BR>
-** config : options for the chart;<BR>
-** (xpos,ypos) : position in the chart where the text will be drawn;<BR>
-** data : data used for the chart;<BR>
-** animationValue : current animation value (value between 0 and 1; 1 <=> last step of the animation);<BR>
-** othervars : see description in [[Other options|100_900_other_options]] <BR>
+** shapeNumber : shape number in processed;
+** ctx : context; 
+** config : options for the chart;
+** (xpos,ypos) : position in the chart where the text will be drawn;
+** data : data used for the chart;
+** animationValue : current animation value (value between 0 and 1; 1 <=> last step of the animation);
+** othervars : see description in [[Other options|100_900_other_options]]
 
 
 * textAlign, textBaseline, fontColor, fontStyle, fontSize, fontFamily
