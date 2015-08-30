@@ -133,7 +133,7 @@ Several samples can be found in the Samples folder :
 
 ## Variables to put in each element of the shapesInChart array
 
-Several variables can be specified for each element of shapesInChart; The variables are divided in 3 sets : (1) when should the shape be drawn, (2) which shape to draw and shape specifications, (3) where should the shape be drawn.   
+Several variables can be specified for each element of shapesInChart; The variables are divided in 3 catagories : (1) when should the shape be drawn, (2) which shape to draw and shape specifications, (3) where should the shape be drawn.   
 
 
 ### Set of variables 1 : when should the shape be drawn ?
@@ -149,13 +149,22 @@ Allowed Value : "first", "last", "all" or a positive integer<BR>
 Default Value : "all"<BR>
 __Description__ : "iter" has value "first", the shape will only be drawn at first iteration of the animation; if "iter" has value "last", the shape will only be drawn at last iteration of the animation; if "iter" as a positive integer value, the shape will only be drawn at the iteration corresponding to this value; if "iter" has value "all", the shape will always be drawn.
 
+* config.dispShapesInChart<BR>
+
+There is one another variable that can be used to specify if a shape has to be displayed in the chart, but this variable has to be defined in the options of the chart. The dispHsapesInChart option variable can be true (default value), false or an array of integers.
+If the value is true, the shapes will be displayed according the values in the "iter" and the "when" variables;
+If the value is false, the shapes will not be displayed in the chart;
+If the value is an array of integer, only the shapes specified in the array will be displayed according the "iter" and the "when" variable. For instance, config.dispShapesInChart=[0,2] only the first and the thrid shapes will be drawn in the chart.
+Why is this usefull ? Suppose that you have a single set of data in which you have specified several shapes and that 2 charts use the same data. In one of the chart, you want to see some of the shapes and in the other chart, the other shapes. The only solution to implement this is to use the dispShapesInChart option. 
+See : Samples\crossImage.html.
+
 
 ### Set of variables 2 : which shape to draw and shape specifications
 
 * shape<BR> 
-Allowed Value : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "Image", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape" or a user written function.<BR>
+Allowed Value : "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "Image", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape", "MyShape" or a user written function (see other chapter in this document).<BR>
 Default Value : "Circle"<BR>
-__Description__ : specify the shape that you want to be drawn.
+__Description__ : specify the shape that you want to draw.
 
 
 * strokeStyle / strokeSize / strokeColor<BR>  
@@ -184,7 +193,7 @@ __Description__ : dimensions of the ellipse
 
 
 * sideCount<BR> 
-Applies to shapes : "RegulatShape"<BR>
+Applies to shapes : "RegularShape"<BR>
 Default Value : sideCount : 4<BR>
 __Description__ : number of side of the regular shape to draw (example: sideCount=6 => hexagon).
 
@@ -204,13 +213,13 @@ __Description__ : shape rotation
 * startAngle, endAngle<BR>	
 Applies to shapes : "Circle"<BR>
 Default Value : startAngle : 0, endAngle : 360<BR>
-__Description__ : if you want to draw only a piece of the circle, specify the start and end angle; 
+__Description__ : if you want to draw only a piece of the circle, specify the start and end angles; 
 
 
 * arrowTop, arrowBottom<BR>
 Applies to shape : "Arrow"<BR>
 Default value : arrowTop : true, arrowBottom : false<BR>
-__Description__ : for the "arrow" shape, use arrowTop and arrowBottom to specify on which edge you want an arrow;
+__Description__ : for the "arrow" shape, use arrowTop and arrowBottom to specify on which edge you want an tip;
 
 
 * arrowWidth, arrowHeight<BR>
@@ -223,6 +232,17 @@ __Description__ : for the "Arrow" shape, use arrowWidth and arrowHeight to speci
 Applies to shape : "Text"<BR>
 Default Value :	text : "Your Text"<BR>
 __Description__ : text to be displayed.
+
+The "text" can also be associated to a function. This is useful when the text that has to be displayed during the animation evoluated. See Samples\evolutiveText_in_chart.html.<BR>
+
+Parameter passed to the function : (shapeNumber, null, ctx, config, xpos,ypos, borderX,borderY, true, data, animationValue, othervars)<BR>
+** shapeNumber : shape number in processed;
+** ctx : context;
+** config : options for the chart;
+** (xpos,ypos) : position in the chart where the text will be drawn;
+** data : data used for the chart;
+** animationValue : current animation value (value between 0 and 1; 1 <=> last step of the animation);
+** othervars : see description in [[Other options|100_900_other_options]] 
 
 
 * textAlign, textBaseline, fontColor, fontStyle, fontSize, fontFamily
