@@ -282,6 +282,12 @@ Default value : imageAlign : "center", imageBaseline : "middle"<BR>
 __Description__ : image alignment to (x1,y1).
 
 
+#### imageWidth, imageHeight<BR>
+Applies to shape : "Image"<BR>
+Default value : (real image size)<BR>
+__Description__ : make it possible to resize the image.
+
+
 #### animate<BR>
 Applies to shape :  "Circle", "Ellipse", "Rectangle", "Line", "Arrow", "Text", "Star", "Plus", "Cross", "Triangle", "Square", "Diamond", "RegularShape"<BR>
 Default value : animate : false<BR>
