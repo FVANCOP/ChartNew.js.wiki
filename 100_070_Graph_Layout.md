@@ -24,6 +24,7 @@
 * [graphMaximized](#graphmaximized)
 * [graphMin](#graphmin)
 * [makerShape](#markershape)
+* [maxBarWidth](#maxbarwidth)
 * [percentageInnerCutout](#percentageinnercutout)
 * [pointDot](#pointdot)
 * [pointDotRadius](#pointdotradius)
@@ -398,6 +399,22 @@ See : Samples/markers.html
 
 ![markers](http://fvancop.github.io/ChartNew.js/Canvas/makers.png)
 
+
+
+## maxBarWidth
+
+
+__Description__ : For all like bar charts, you can specify a maximum width (in point) for a bar through the option maxBarWidth; A negative value, means that there is no maximum for the bar width.
+
+**Chart types** : bar, stackedBar, HorizontalBar, HorizontalStackedBar
+
+**Values** : any positive or negative value
+
+**Default value** : -1
+
+**Sample** : maxBarWidth : 50
+
+**See also** :  
 
 
 ## percentageInnerCutout
