@@ -6,7 +6,7 @@ With ChartNew.js, it is possible to draw more than one chart in the same canvas.
 
 ![MultiGraph](http://fvancop.github.io/ChartNew.js/Canvas/100_115_MultiGraph.png)
 
-When multiple charts are drawn on a canvas, the option savePgn cannot be used.
+When multiple charts are drawn on a canvas, the option savePng cannot be used.
 
 When you plot multiple charts on a canvas, you have to use the options spaceTop, spaceBottom, spaceRight and spaceLeft in order to define the place of each chart in the canvas. You can also use the crossText options if you want to draw a title on the canvas.
 
