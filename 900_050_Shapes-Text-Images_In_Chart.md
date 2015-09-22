@@ -3,7 +3,7 @@
 
 # Shapes/Text/Images in Chart
 
-The add-ins module "shapesInChart.js" is a powerfull module that makes possible to draw shapes (rectangle, circle, ellipse, triangle and lot of other shapes), lines, arrows, text, images or self written element in a chart.
+The add-ins module "shapesInChart.js" is a powerful module that makes possible to draw shapes (rectangle, circle, ellipse, triangle and lot of other shapes), lines, arrows, text, images or self written element in a chart.
 
 This document describes how to use the shapesInChart.js Add-In.
 
@@ -131,7 +131,7 @@ Several samples can be found in the Samples folder :
 
 ## Variables to put in each element of the shapesInChart array
 
-Several variables can be specified for each element of shapesInChart; The variables are divided in 3 catagories : (1) when should the shape be drawn, (2) which shape to draw and shape specifications, (3) where should the shape be drawn.   
+Several variables can be specified for each element of shapesInChart; The variables are divided in 3 categories : (1) when should the shape be drawn, (2) which shape to draw and shape specifications, (3) where should the shape be drawn.   
 
 
 ### Set of variables 1 : when should the shape be drawn ?
@@ -153,7 +153,7 @@ There is one another variable that can be used to specify if a shape has to be d
 If the value is true, the shapes will be displayed according the values in the "iter" and the "when" variables;<BR>
 If the value is false, shapes will not be displayed in the chart;<BR>
 If the value is an array of integer, only the shapes specified in the array will be displayed according the "iter" and the "when" variable. For instance, config.dispShapesInChart=[0,2] only the first and the thrid shapes will be drawn in the chart.<BR>
-Why is this usefull ? Suppose that you have a single set of data in which you have specified several shapes and that 2 charts use the same data. In one of the chart, you want to see some of the shapes and in the other chart, the other shapes. The only solution to implement this is to use the dispShapesInChart option.<BR> 
+Why is this useful ? Suppose that you have a single set of data in which you have specified several shapes and that 2 charts use the same data. In one of the chart, you want to see some of the shapes and in the other chart, the other shapes. The only solution to implement this is to use the dispShapesInChart option.<BR> 
 See : Samples\crossImage.html.
 
 
@@ -253,7 +253,7 @@ __Description__ : text specifications
 #### textBorders<BR>
 Applies to shape : "Text"<BR>
 Default Value : textBorders : false<BR>
-__Descrition__ : should a border be drawn around the text .
+__Description__ : should a border be drawn around the text .
 	
 
 #### textBordersColor, textBordersWidth, textBordersXSpace, textBordersYSpace, textBordersStyle, textBackgroundColor<BR>
@@ -354,7 +354,7 @@ x1:4, y1:4 => bottom right corner of the context.<BR>
 
 #### Case 3 : "position" has the value "INCHART"<BR>
 
-To be consise, if position has the value "INCHART", the variables x1 and y1 refer to the position (x1,y1) in the chart. The variables paddingX1 and paddingY1 specify a displacement in points on the X axis and on the Y axis.
+To be concise, if position has the value "INCHART", the variables x1 and y1 refer to the position (x1,y1) in the chart. The variables paddingX1 and paddingY1 specify a displacement in points on the X axis and on the Y axis.
 
 For Line:<BR>
 - x1=0 for the position of the first label (left of the chart); x1=1 for the position of the second label; etc... 
@@ -383,7 +383,7 @@ In some case, you may want to be limited to the chart area even if your referenc
 ## Self written shapes
 
 If you want to insert another shape in the chart, you can write a function to drawn you own shape.
-To do that, you have to write a function to draw your shape and assocate the name of the function to the variable "shape".
+To do that, you have to write a function to draw your shape and associate the name of the function to the variable "shape".
 
 See following sample : Samples\shapesInChart_for_PieChart.html. 
 
