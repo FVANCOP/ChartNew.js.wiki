@@ -11,6 +11,7 @@ If you set the option “annotateDisplay” to true, the annotations will be act
 
 ## Contents
 * [annotateBackgroundColor](#annotatebackgroundcolor)
+* [annotateBarMinimumDetectionHeight](#annotatebarminimumdetectionheight)
 * [annotateBorder](#annotateborder)
 * [annotateBorderRadius](#annotateborderradius)
 * [annotateClassName](#annotateclassname)
@@ -39,6 +40,21 @@ __Description__ : background color of the annotations
 **Default value** : 'rgba(0,0,0,0.8)'
 
 **Sample** : annotateBackgroundColor : 'rgba(0,0,0,0.8)'
+
+**See also** : 
+
+
+## annotateBarMinimumDetectionHeight
+
+__Description__ : by default, when you pass hover a zero value on a bar, annotation is not displayed because the height to the area for the mouse is zero point. You can force a minimum height for the detection area with option annotateBarMinimumDetectionHeight.
+
+**Chart types** : Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+
+**Values** : any positive value
+
+**Default value** : 0
+
+**Sample** : annotateBarMinimumDetectionHeight : 10
 
 **See also** : 
 
