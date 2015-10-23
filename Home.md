@@ -53,6 +53,9 @@
 * [[gradientColor.js|900_030_gradientColor.js]]
 * [[drillDown.js|900_040_drillDown.js]]
 * [[Shapes/Text/Images_In_Chart|900_050_Shapes Text Images_In_Chart]]
+* [[bootstrap|900_060_bootstrap_ChartNew.js]]
+
+
 
 
 
