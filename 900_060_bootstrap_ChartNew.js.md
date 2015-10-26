@@ -4,7 +4,7 @@
 # bootstrap with charts 
 
 (not yet written)
-![shapeinchart](http://fvancop.github.io/ChartNew.js/Canvas/bootstrap_print_screen.jpg)<BR><BR>
+![bootstrap](http://fvancop.github.io/ChartNew.js/Canvas/bootstrap_print_screen.jpg)<BR><BR>
 
 
 
