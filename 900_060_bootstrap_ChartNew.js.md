@@ -59,5 +59,11 @@ Example :
 
      </body>   
 
+## Special variables
+
+* var tag_def_height=400 : default height for the canvas when the height is not specified in the setCanvas call;
+* var tag_def_width=800 : : default width for the canvas when the width is not specified in the setCanvas call;
+* var tag_animation_only_at_first_display=false : change this value to true, if you want that the animation of the canvas occurs only at the first display;
+
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_050_Shapes Text Images_In_Chart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_060_bootstrap_ChartNew.js]]<BR>
