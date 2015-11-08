@@ -66,10 +66,33 @@ Example : you want to use the link:"triangle" except for the second data that ha
         title : "June"
     }
     ]
-
-
-The first method is to pass the value of 
+    var myopt = {
+          inGraphDataShow : false
+    }
+    pushInGraphData("Doughnut",mydata,myopt,{link : "triangle"});
  
+## How to implement ?
+
+### Include add-ins
+
+If you want to use the add-ins "specialInGraphData.js", you have to include it but also to include the add-ins "shapesInChart.js"
+
+     <SCRIPT src='../ChartNew.js'></script>
+     <SCRIPT src='../Add-ins/shapesInChart.js'></script>
+     <SCRIPT src='../Add-ins/specialInChartData.js'></script>
+
+### Call pushInGraphData function
+
+AFTER the specification of the data and the options for your chart and BEFORE the call of the Chart function, you have to call the pushInGraphData function. This function has 4 parameters : 
+
+* parameter 1 : type of chart that will be displayed. For instance "Pie" if you will display a Pie Chart.
+* parameter 2 : your data variable;
+* parameter 3 : your options variable;
+* parameter 4 : the parameters for the specialInChartData (see method 1 in previous chapter).
+
+          pushInGraphData("Doughnut",mydata,myopt,{text: "<Title> (<Value>)",fontSize : 12,linkStrokeColorLine: "grey",piePaddingY :0.1, avoidOverwrite :true, imagePos: 1, imageLoad: image,link : "triangle"});
+
+
 
 
 
