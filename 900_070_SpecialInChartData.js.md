@@ -1,13 +1,16 @@
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_060_bootstrap_ChartNew.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-DOCUMENTATION UNDER WRITING... 
 
 # Special In Chart Data 
 
 With option inGraphDataShow, you can display information inside the graph (see https://github.com/FVANCOP/ChartNew.js/wiki/100_080_In_Graph_Data) . With the add-ins "specialInChartData.js", you can display the information in a more sophisticated way compared to the information displayed with option inGraphDataShow.
 
-Example : 
+Examples : 
+
+![example](http://fvancop.github.io/ChartNew.js/Canvas/900_070_line.jpg)<BR><BR>
+
+![example](http://fvancop.github.io/ChartNew.js/Canvas/900_070_triangle.jpg)<BR><BR>
 
 ![example](http://fvancop.github.io/ChartNew.js/Canvas/900_070_example.jpg)<BR><BR>
 
@@ -93,6 +96,11 @@ AFTER the specification of the data and the options for your chart and BEFORE th
 * parameter 4 : the parameters for the specialInChartData (see method 1 in previous chapter).
 
           pushInGraphData("Doughnut",mydata,myopt,{text: "<Title> (<Value>)",fontSize : 12,linkStrokeColorLine: "grey",piePaddingY :0.1, avoidOverwrite :true, imagePos: 1, imageLoad: image,link : "triangle"});
+
+### Global parameter
+
+Attention : you have to set the parameter inGraphDataShow to false if you use the add-ins "specialInGraphData.js".
+
 
 ## Parameters for the In Graph Data
 
