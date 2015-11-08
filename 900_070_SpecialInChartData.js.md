@@ -8,11 +8,11 @@ With option inGraphDataShow, you can display information inside the graph (see h
 
 Examples : 
 
-![example](http://fvancop.github.io/ChartNew.js/Canvas/900_070_line.jpg)<BR><BR>
+![example1](http://fvancop.github.io/ChartNew.js/Canvas/900_070_line.jpg)<BR><BR>
 
-![example](http://fvancop.github.io/ChartNew.js/Canvas/900_070_triangle.jpg)<BR><BR>
+![example2](http://fvancop.github.io/ChartNew.js/Canvas/900_070_triangle.jpg)<BR><BR>
 
-![example](http://fvancop.github.io/ChartNew.js/Canvas/900_070_example.jpg)<BR><BR>
+![example3](http://fvancop.github.io/ChartNew.js/Canvas/900_070_example.jpg)<BR><BR>
 
 The module "specialInChartData.js" uses the power of another add-ins : the shapesInChart.js module (see https://github.com/FVANCOP/ChartNew.js/wiki/900_050_Shapes-Text-Images_In_Chart ). The add-ins "specialInChartData.js" creates "shapes" entries in your data. The shapes are created according parameters specified in the data part and parameters specified in the call to the new function "pushInGraphData".
 
