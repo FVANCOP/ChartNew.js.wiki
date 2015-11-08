@@ -99,8 +99,17 @@ AFTER the specification of the data and the options for your chart and BEFORE th
 
 ### Global parameter
 
-Attention : you have to set the parameter inGraphDataShow to false if you use the add-ins "specialInGraphData.js".
+#### Parameter inGraphDataShow
+you have to set the parameter inGraphDataShow to false if you use the add-ins "specialInGraphData.js".
 
+#### Parameter endDrawDataFunction
+The parameter endDrawDataFunction has to be set to the value 'drawShapes'.
+
+          var myopt = {
+	     inGraphDataShow : false,
+	     endDrawDataFunction: drawShapes 
+          }
+ 
 
 ## Parameters for the In Graph Data
 
