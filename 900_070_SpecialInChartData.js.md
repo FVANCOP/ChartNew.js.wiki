@@ -17,6 +17,8 @@ In current version, specialInChartData.js can be used for Pie and Doughnut chart
 
 ## How to specify parameters for specialInGraphData ?
 
+To configure the way the "In Graph Data" is displayed, you have to specify parameters.
+
 To explain how to specify parameters, we will take the sample of the "link" parameter.
 
 The parameter "link" specifies the type of the link that has to be used. In the sample before, for the data on the right, the link is "line" (there is a line between the piece of Pie and the label); For the data on the left, the link is "triangle" (there is a small triangle coming out of the piece of Pie and "pointing" to the associated label).
@@ -91,6 +93,62 @@ AFTER the specification of the data and the options for your chart and BEFORE th
 * parameter 4 : the parameters for the specialInChartData (see method 1 in previous chapter).
 
           pushInGraphData("Doughnut",mydata,myopt,{text: "<Title> (<Value>)",fontSize : 12,linkStrokeColorLine: "grey",piePaddingY :0.1, avoidOverwrite :true, imagePos: 1, imageLoad: image,link : "triangle"});
+
+## Parameters for the In Graph Data
+
+In this part, we will list the parameters that can be specified for the "In Graph Data".
+
+### text parameter and associated parameters
+
+For each piece of the chart, you can associate a text. 
+
+In parameter "text", you can specify the text that has to be displayed. Specify text:"" if you don't want to display a text. 
+Example : text: "My own Text"
+Default value : "<value>".
+Special values : 
+If in the text, you specify "<value>", this will be replaced by the value associated to the piece of chart.
+If in the text, you specify "<title>", this will be replaced by the title associated to the piece of chart.
+
+The text can be caracterized with the parameters fontColor (default value "black"), fontStyle (default value "normal", fontSise (default value 25) and the fontFamily (default value "'Arial'").
+  
+Example : 
+          pushInChartData("Pie",mydata,myopt,{text : "<title> : <value>", fontColor : "green", fontStyle : "italic", fontSize : 16});
+
+### image parameter and associated parameters
+
+For each piece of the chart, you can associate an image.
+
+In parameter imageLoad, you have to specify the image that has to be displayed - Specify 'null' if you don't want to display an image (null is the default value).
+
+The image is caracterized by the parameters imageWidth (default value is 20) and a imageHeight (default value is 20).
+
+Example : 
+
+          var image=new Image();
+          image.src="plus_sign.jpg";
+          pushInChartData("Doughnut",mydata,myopt,{imageLoad : image, imageWidth : 15, imageHeight 10 });
+
+
+### Parameters associated to Image / Text 
+
+When you have an image and a text associated to a piece of chart, you can specify : 
+ 
+- the relative position with parameter imagePos : 
+     imagePos : 1 => the text is displayed before the image (this is the default value);
+     imagePos : 0 => the text is displayed after the image;
+
+- the space (in points) between the text and the image with parameter spaceBetweenTextAndImage (default value : 5)
+
+Example : 
+
+          var image=new Image();
+          image.src="plus_sign.jpg";
+          pushInChartData("Doughnut",mydata,myopt,{imageLoad : image, text : "<title>:<value>", imagePos : 0, spaceBetweenTextAndImage : 10});
+ 
+
+
+iter : "last",
+
 
 
 
