@@ -144,14 +144,43 @@ Example :
           var image=new Image();
           image.src="plus_sign.jpg";
           pushInChartData("Doughnut",mydata,myopt,{imageLoad : image, text : "<title>:<value>", imagePos : 0, spaceBetweenTextAndImage : 10});
- 
 
 
-iter : "last",
+### link parameter
+
+Has explained before, the "link" parameter can have two values : "triangle" or "line" (default value "line"). This parameter specifies what kind of "In Chart Data" has to be drawn for the piece of chart.
+
+Example: 
+          pushInChartData("Pie",mydata,myopt,{link : "triangle"}); 
+
+#### Parameters associated to the link type "line".
+
+When the link value is "line", several parameters can be specified for the displayed line.
+
+* linkStrokeColorLine (default value "black") : color of the line.
+* linkStrokeStyleLine (default value "solid") : style of the line;
+* linkStrokeSizeLine (default value 2) : size of the line
+* paddingValXLine (default value 4) : horizonal padding (in points) between the line and the "In Graph Data".
+* paddingValYLine (default value 0) : vertical padding (in points) between the line and the "In Graph Data".
+
+The drawn line is a curved line; The parameter piePaddingY can be used to change the intensity of the curve (default value : 0.1).
 
 
+#### Parameters associated to the link type "triangle".
 
+When the link value is "triangle", several parameters can be specidief fot the displayed triangle.
 
+* arrowWidth (default value 2) :  width of the base of the triangle (in degres of the Pie)
+* arrowHeight (default value 0.1) : height of the triangle (0.1 = 10 % of the height of the Piece of chart)
+* linkStrokeColorTriangle (default value  "rgba(0,0,0,0)") : color of the lines around the triangle
+* linkStrokeStyleTriangle (default value  "solid") : style of the lines around the triangle
+* linkStrokeSizeTriangle (default value 0) : size of the line around the triangle
+* paddingValXTriangle (default value 4) : horizonal padding (in points) between the triangle and the "In Graph Data".
+* paddingValYTriangle (default value  -16) : vertical padding (in points) between the triangle and the "In Graph Data".
+
+### avoidOverwrite parameter
+
+When there are lot of datas or when there are small pieces in the chart, it could be that some texts are overwritten by other ones. When the parameter avoirOverwrite is set to true (default value is true), the add-ins tries to avoid this situation by putting the text on another place.
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_060_bootstrap_ChartNew.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_070_SpecialInChartData.js]]<BR>
