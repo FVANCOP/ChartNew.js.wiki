@@ -197,7 +197,7 @@ When the link value is "triangle", several parameters can be specidief fot the d
 
 ### avoidOverwrite parameter
 
-When there are lot of datas or when there are small pieces in the chart, it could be that some texts are overwritten by other ones. When the parameter avoirOverwrite is set to true (default value is false), the add-ins tries to avoid this situation by putting the text on another place.
+When there are lot of datas or when there are small pieces in the chart, it could be that some texts are overwritten by other ones. When the parameter avoirOverwrite is set to true (default value is true), the add-ins tries to avoid this situation by putting the text on another place.
 This parameter is complicate to implement; In the current version, it will not work in all situations ....
 
 
