@@ -378,6 +378,27 @@ REMARK : By default, the minimum value is not forced to 0 in radar and polarArea
 **See also** :graphMax
 
 
+## linkType
+
+
+__Description__ : by default, in line charts, each points of the same data are linked by a line; For the lines charts, you can change that to a kind of stairs or to vertical lines.
+
+**Chart types** : line
+
+**Values** : 0, 1 or 2
+      0 : each points of the same data are linked by a line (default value);
+      1 : each points are linked to the x-Scale by a vertical line (*);
+      2 : each points of the same data are linked with a kind of stairs.
+
+(*) If you define a "origin" in the data associated to a line with linkType=1, the vertical line will not be linked to the x-scale, but to the associated origin.
+
+**Default value** : 0
+
+**Sample** : linkType : 1
+
+**See also** : Samples\linkType.html
+
+
 ## markerShape
 
 
