@@ -391,13 +391,13 @@ __Description__ : by default, in line charts, each points of the same data are l
       1 : each points are linked to the x-Scale by a vertical line (*);
       2 : each points of the same data are linked with a kind of stairs.
 
-(*) If you define a "origin" in the data associated to a line with linkType=1, the vertical line will not be linked to the x-scale, but to the associated origin.
+(*) If you define a "origin" in the data associated to a line with linkType=1, the vertical line will not be linked to the x-scale, but to the associated origin. See Samples\linkType_with_origin.html
 
 **Default value** : 0
 
 **Sample** : linkType : 1
 
-**See also** : Samples\linkType.html
+**See also** : Samples\linkType.html and Samples\linkType_with_origin.html
 
 
 ## markerShape
