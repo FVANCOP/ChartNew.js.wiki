@@ -23,6 +23,7 @@
 * [graphMax](#graphmax)
 * [graphMaximized](#graphmaximized)
 * [graphMin](#graphmin)
+* [linkType](#linktype)
 * [makerShape](#markershape)
 * [maxBarWidth](#maxbarwidth)
 * [percentageInnerCutout](#percentageinnercutout)
