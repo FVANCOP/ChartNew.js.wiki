@@ -639,7 +639,7 @@ __Description__ : each piece of chart in Pie/Doughnut/PolarArea charts are round
 
 **Chart types** : pie, doughnut, polarArea
 
-**Values** : true or false
+**Values** : true, false or "merge" (1)
 
 **Default value** : true
 
@@ -647,6 +647,7 @@ __Description__ : each piece of chart in Pie/Doughnut/PolarArea charts are round
 
 **See also** : segmentStrokeColor, segmentStrokeWidth
 
+(1) if you use dark colors and set option segmentShowStroke to false, you will see space between the pieces. To avoid those spaces, set option segmentShowStroke : "merge". See issue #389 (https://github.com/FVANCOP/ChartNew.js/issues/389) for more explanations.
 
 ## segmentStrokeColor
 
