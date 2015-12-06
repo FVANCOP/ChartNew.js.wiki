@@ -13,6 +13,7 @@ The chart can be displayed through an animation : the chart appears evolutively 
 * [animationByDataset](#animationbydataset)
 * [animationCount](#animationcount)
 * [animationEasing](#animationeasing)
+* [animationForceSetTimeOut](#animationforcesettimeout)
 * [animationLeftToRight](#animationlefttoright)
 * [animationPauseTime](#animationpausetime)
 * [AnimationStartValue](#animationstartvalue)
@@ -156,6 +157,20 @@ Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeI
 
 **See also** : 
 
+## animationForceSetTimeOut
+
+
+__Description__ : in ChartNew.js, the way that the animation is managed is related to the browser. Each browser has his own function (window.requestAnimationFrame, window.webkitRequestAnimationFrame, window.mozRequestAnimationFrame, window.oRequestAnimationFrame, window.msRequestAnimationFrame). When you work with several tabs in your browser, it can be that the display of the animation is  suspended (this is the case for several IExplorer version) or very slow (Firefox); If this problem happens in your browser, you can try to set option animationForceSetTimeOut to true, but it is not sure that the problem will be solved... With this option, the animation function is not managed by the function associated to the browser, but with the generic setTimeOut function. 
+
+**Chart types** : All
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : `animationForceSetTimeOut : true`
+
+**See also** : 
 
 ## animationLeftToRight
 
