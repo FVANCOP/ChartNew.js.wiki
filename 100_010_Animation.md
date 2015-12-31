@@ -301,7 +301,7 @@ __Description__ : when the option “animate” is set to true, the chart is dis
 
 **See also** : animate
 
-REMARK : this option is not working correctly on all devices. On some devices, the charts are not displayed at all when this option is activated.
+REMARK : this option is not working correctly on all devices. For instance, it will not work on IOS when the chart is in a Frame.
 
 
 ## onAnimationComplete
