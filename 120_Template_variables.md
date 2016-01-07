@@ -40,8 +40,8 @@ Important: there are lot of variables available through templates; A separate bo
 * &nbsp;&nbsp;&nbsp;&nbsp;v8 : Y coordinate of the mid-point of the circle;
 * &nbsp;&nbsp;&nbsp;&nbsp;v9 : inside radius 
 * &nbsp;&nbsp;&nbsp;&nbsp;v10 : outside radius of the piece of chart
-* &nbsp;&nbsp;&nbsp;&nbsp;V11 : start angle (in radiant);
-* &nbsp;&nbsp;&nbsp;&nbsp;V12 : stop angle (in radiant);
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 : start angle (in radiant);
+* &nbsp;&nbsp;&nbsp;&nbsp;v12 : stop angle (in radiant);
 * &nbsp;&nbsp;&nbsp;&nbsp;v13 : position in the data
 
 Example : 
@@ -89,7 +89,7 @@ Example :
 
 Associated to February, the "in data (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>" : 
 “February  90 120 292 1.94 30.8 600 300 0 149.01 5.36 7.29 1”
-* &nbsp;&nbsp;&nbsp;&nbsp;V1 = February
+* &nbsp;&nbsp;&nbsp;&nbsp;v1 = February
 * &nbsp;&nbsp;&nbsp;&nbsp;v2 = 90 (= value associated to February in the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v3 = 120 (= total of all value up to February = January (30) + February (90) )
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 = 282 (= grand total = January (30) + February (90) + March (24) + … + June(8))
@@ -130,7 +130,7 @@ New variables available since ChartNew.js V2 (December 2014)
 
 ### Line/Radar
 
-* &nbsp;&nbsp;&nbsp;&nbsp;V1 : title associated to the line/area (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v1 : title associated to the line/area (= title of the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v2 : label associated to the data
 * &nbsp;&nbsp;&nbsp;&nbsp;v3 : data value
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 : difference between the data of previous line and the data (v3) 
@@ -179,7 +179,7 @@ Example :
 Associated to Sleeping for year 2013, the "in data (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" : 
 “year 2013 Sleeping 90 -8 30 98 248 36.3 1006 61.2 1 2”
 
-* &nbsp;&nbsp;&nbsp;&nbsp;V1 = Year 2013 (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v1 = Year 2013 (= title of the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v2 = Sleeping (=label of  the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v3= 90 (= value associated to “sleeping” in the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 = -8 (= difference between the data of previous line (98) and the data (90)) 
@@ -252,7 +252,7 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 ### Bar/StackedBar/HorizontalBar/HorizontalStackeBar
 
 
-* &nbsp;&nbsp;&nbsp;&nbsp;V1 : title associated to the bar (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v1 : title associated to the bar (= title of the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v2 : label associated to the data
 * &nbsp;&nbsp;&nbsp;&nbsp;v3 : data value
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 : cumulated value  for the group of bar
@@ -303,7 +303,7 @@ Example :
 Associated toFebruary for year 2013, the "in graph (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12%>" :  
 “year 2013 February 50 87 114 43.9 326 618 390 315 1 1”
 
-* &nbsp;&nbsp;&nbsp;&nbsp;V1 = Year 2013 (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v1 = Year 2013 (= title of the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v2 = February (=label of  the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v3= 50 (= value associated to “February” in the data)
 * &nbsp;&nbsp;&nbsp;&nbsp;v4 = 87 (= cumulated value = 50 (year 2014) + 37 (year 2013) 
