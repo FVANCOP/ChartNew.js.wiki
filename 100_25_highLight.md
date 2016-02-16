@@ -17,7 +17,7 @@ If you set the option “highLight” to true, the piece of chart hovered by the
 * [highLightMouseFunction](#highlightmousefunction)
 * [highLightRerunEndFunction](#highlightrerunendfunction)
 * [function isHighLighted](#function_ishighlighted)
-* [function isNotHighLighted](#isnothighlighted)
+* [function isNotHighLighted](#function_isnothighlighted)
 
 
 ## highLight
@@ -86,6 +86,6 @@ __Description__ : highLight a piece of chart according a mouse action.
 
 
 
-## isNotHighLighted
+## function_isNotHighLighted
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_020_Annotations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_25_highLight]]<BR>
