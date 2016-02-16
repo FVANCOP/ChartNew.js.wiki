@@ -16,6 +16,7 @@ If you set the option “highLight” to true, the piece of chart hovered by the
 * [highLightFullLine](#highlightfullline)
 * [highLightMouseFunction](#highlightmousefunction)
 * [highLightRerunEndFunction](#highlightrerunendfunction)
+* [highLightSet](#highlightset)
 * [function isHighLighted](#function_ishighlighted)
 * [function isNotHighLighted](#function_isnothighlighted)
 
@@ -76,6 +77,26 @@ __Description__ : highLight a piece of chart according a mouse action.
 **Default value** : false
 
 **Sample** : highLightRerunEndFunction : true
+
+**See also** : 
+
+
+## highLightSet
+
+__Description__ : highLight a piece of chart according a mouse action.
+
+**Chart types** : All
+
+**Values** : table of options with values that have to be take in account for the highLighted element of chart.
+
+**Default value** : 
+       Line chart : 
+       Bar, StackedBar, HorizontalBar, HorizontalStackedBar charts : 
+       Pie, Doughnut charts : 
+       Radar chart : 
+       PolarArea chart : 
+
+**Sample** : highLightSet : {}
 
 **See also** : 
 
