@@ -16,7 +16,7 @@ If you set the option “highLight” to true, the piece of chart hovered by the
 * [highLightFullLine](#highlightfullline)
 * [highLightMouseFunction](#highlightmousefunction)
 * [highLightRerunEndFunction](#highlightrerunendfunction)
-* [function isHighLighted](#ishighlighted)
+* [function isHighLighted](#function_ishighlighted)
 * [function isNotHighLighted](#isnothighlighted)
 
 
@@ -50,7 +50,7 @@ __Description__ : highLight a piece of chart according a mouse action.
 **See also** : 
 
 
-## function ## highLightMouseFunction
+## highLightMouseFunction
 
 __Description__ : highLight a piece of chart according a mouse action.
 
@@ -80,7 +80,7 @@ __Description__ : highLight a piece of chart according a mouse action.
 **See also** : 
 
 
-## isHighLighted
+## function_isHighLighted
 
 __Description__ : highLight a piece of chart according a mouse action.
 
