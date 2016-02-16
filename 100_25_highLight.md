@@ -87,16 +87,16 @@ __Description__ : When a piece of chart is highLighted, it is simply a set of op
 
 **Chart types** : All
 
-**Values** : table of options with values that have to be take in account for the highLighted element of chart.
+**Values** : table of options with values that have to be taken in account for the highLighted element of chart.
 
 **Default value** : 
-       Line chart : 
-       Bar, StackedBar, HorizontalBar, HorizontalStackedBar charts : 
-       Pie, Doughnut charts : 
-       Radar chart : 
-       PolarArea chart : 
+       Line chart : { pointDotRadius: 15, pointDot : true }
+       Bar, StackedBar, HorizontalBar, HorizontalStackedBar charts : { pointDotRadius: 15, barStrokeWidth : 5, pointDot : true }
+       Pie, Doughnut charts : { expandOutRadius : 0.10, expandInRadius : -0.10 } 
+       Radar chart : { pointDotRadius: 15, pointDot : true }
+       PolarArea chart : { color : "red" } 
 
-**Sample** : highLightSet : {}
+**Sample** : highLightSet : { fillColor : "red"}
 
 **See also** : 
 
