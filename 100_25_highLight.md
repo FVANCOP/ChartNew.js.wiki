@@ -5,7 +5,7 @@ Page not finalized. Please wait some hours....
 # highLight
 
 
-If you want to highLight a piece of your chart when the mouse is hovered over a part of the chart, use the options described in this chapter.
+If you want to highLight a piece of your chart when the piece is hovered by the mouse, use the options described in this chapter.
 
 REMARK : this option is not working correctly in association with the add-ins "drillDown.js".
 
@@ -23,7 +23,7 @@ If you set the option “highLight” to true, the piece of chart hovered by the
 
 ## highLight
 
-__Description__ : highLight a piece of chart according a mouse action.
+__Description__ : When set to true, it highLight a piece of chart according a mouse action.
 
 **Chart types** : All
 
@@ -38,9 +38,9 @@ __Description__ : highLight a piece of chart according a mouse action.
 
 ## highLightFullLine
 
-__Description__ : highLight a piece of chart according a mouse action.
+__Description__ : By default, only the hovered piece of chart is highLighted; If you set option highLightFullLine to true, all data associated with the hovered piece of chart are highLighted; If you set option highLightFullLine to 'group', all the 'group' data is highLighted.
 
-**Chart types** : All
+**Chart types** : Line, Radar, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
 
 **Values** : true, false or 'group'
 
@@ -53,7 +53,7 @@ __Description__ : highLight a piece of chart according a mouse action.
 
 ## highLightMouseFunction
 
-__Description__ : highLight a piece of chart according a mouse action.
+__Description__ : By default, the highLighing occurs when the mouse is hover the piece of chart; If you prefer, you can change this behavious to another action : a right, left or center click on the piece of chart; In that case, the highlighting is removed when you click on another piece of chart or when you click on an "empty" part of chart.
 
 **Chart types** : All
 
@@ -68,7 +68,7 @@ __Description__ : highLight a piece of chart according a mouse action.
 
 ## highLightRerunEndFunction
 
-__Description__ : highLight a piece of chart according a mouse action.
+__Description__ : When the piece of chart is highLighted, the chart is redrawn (it is so quick, that you will not see that the chart is redrawn); By default, the function associated with the option "onAnimationComplete" is not executed; Set option highLightRerunEndFunction to true if you want that the function associated to option "onAnimationComplete" is executed.
 
 **Chart types** : All
 
@@ -83,7 +83,7 @@ __Description__ : highLight a piece of chart according a mouse action.
 
 ## highLightSet
 
-__Description__ : highLight a piece of chart according a mouse action.
+__Description__ : When a piece of chart is highLighted, it is simply a set of options that are associated to only the highLighted piece(s) of chart. The options that are associated to the highLighted piece(s) of chart are specified through the option highLightSet; If you want, you can associate other options for the highLighting.
 
 **Chart types** : All
 
@@ -103,10 +103,12 @@ __Description__ : highLight a piece of chart according a mouse action.
 
 ## function_isHighLighted
 
-__Description__ : highLight a piece of chart according a mouse action.
+__Description__ : This function can be used as the value for some options. For instance, if you set option "inGraphDataShow : isHighLighted", the inGraph data will only be displayed for the highLighted elements.
 
 
 
 ## function_isNotHighLighted
+
+__Description__ : This function is similar to the function isHighLighted, but it is the opposate : if you set option "inGraphDataShow : isNotHighLighted", the inGraph data will only be displayed for the not highLighted elements.
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_020_Annotations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_25_highLight]]<BR>
