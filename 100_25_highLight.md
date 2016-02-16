@@ -15,7 +15,7 @@ If you set the option “highLight” to true, the piece of chart hovered by the
 * [highLight](#highLight)
 * [highLightFullLine](#highlightfullline)
 * [highLightMouseFunction](#highlightmousefunction)
-* [highLightRerunEndFunction](#highlighrerunendfunction)
+* [highLightRerunEndFunction](#highlightrerunendfunction)
 * [function isHighLighted](#ishighlighted)
 * [function isNotHighLighted](#isnothighlighted)
 
