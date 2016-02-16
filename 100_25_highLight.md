@@ -50,7 +50,7 @@ __Description__ : highLight a piece of chart according a mouse action.
 **See also** : 
 
 
-## highLightMouseFunction
+## function ## highLightMouseFunction
 
 __Description__ : highLight a piece of chart according a mouse action.
 
