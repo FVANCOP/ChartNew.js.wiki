@@ -20,6 +20,9 @@ If you set the option “highLight” to true, the piece of chart hovered by the
 * [function isHighLighted](#function_ishighlighted)
 * [function isNotHighLighted](#function_isnothighlighted)
 
+Samples : 
+     <nowiki>http://fvancop.github.io/ChartNew.js/Samples/highLight1.html</nowiki>
+     <nowiki>http://fvancop.github.io/ChartNew.js/Samples/highLight2.html</nowiki>
 
 ## highLight
 
