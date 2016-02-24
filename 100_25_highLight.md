@@ -1,6 +1,5 @@
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_020_Annotations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-Page not finalized. Please wait some hours.... 
 
 # highLight
 
@@ -19,6 +18,7 @@ If you set the option “highLight” to true, the piece of chart hovered by the
 * [highLightSet](#highlightset)
 * [function isHighLighted](#function_ishighlighted)
 * [function isNotHighLighted](#function_isnothighlighted)
+* [writing your own highlighting function](#writing your own highlighting function)
 
 Samples :<BR> 
      <nowiki>http://fvancop.github.io/ChartNew.js/Samples/highLight1.html</nowiki><BR>
@@ -113,5 +113,7 @@ __Description__ : This function can be used as the value for some options. For i
 ## function_isNotHighLighted
 
 __Description__ : This function is similar to the function isHighLighted, but it is the opposate : if you set option "inGraphDataShow : isNotHighLighted", the inGraph data will only be displayed for the not highLighted elements.
+
+
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_020_Annotations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_030_Axis]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_25_highLight]]<BR>
