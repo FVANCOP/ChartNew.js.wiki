@@ -14,8 +14,8 @@ If you want that a function is called when you act with the mouse on the chart, 
 Available options : 
  
 * mouseDownLeft : activates a function when you perform a left click on the chart;
-* mouseDownRight : activates a function when you perform a left click on the chart;
-* mouseDownMiddle : activates a function when you perform a left click on the chart;
+* mouseDownRight : activates a function when you perform a right click on the chart;
+* mouseDownMiddle : activates a function when you perform a middle click on the chart;
 * mouseMove : activates a function when the mouse moves upon the chart;
 * mouseOut : activates a function when the mouse leaves the chart area;
 * mouseWheel : activates a function when the mouse wheel is used upon the chart area;
