@@ -277,7 +277,7 @@ Available variables are described in chapter “Template variables”;
 
 **Default value** : The default value is different for all chart type… Try and adapt if you want 
 
-**Sample** : annotateLabel : “<%=v3%>
+**Sample** : annotateLabel : '<%=v3%>'
 
 **See also** : 
 
