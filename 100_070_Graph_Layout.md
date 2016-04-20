@@ -235,7 +235,7 @@ __Description__ : in Rob Spencer algorith, there is a "tension" variable; By def
 ## complementaryBar
 
 
-__Description__ : in (Horizontal)Bar chart, you can draw what we define as the complementary bar. The complementary bar is a bar that is drawn over the bars upto the edge of the chart. By default, the complementary bar is not drawn (complementaryBar : false).
+__Description__ : in (Horizontal)Bar chart, you can draw what we define as the complementary bar. The complementary bar is a bar that is drawn over the bars (under the bars for negative values) upto the edge of the chart. By default, the complementary bar is not drawn (complementaryBar : false).
 
 
 **Chart types** : Bar, HorizontalBar
