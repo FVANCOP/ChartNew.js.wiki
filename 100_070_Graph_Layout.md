@@ -14,6 +14,9 @@
 * [barValueSpacing](#barvaluespacing)
 * [bezierCurve](#beziercurve)
 * [bezierCurveTension](#beziercurvetension)
+* [complementaryBar](#complementarybar)
+* [complementaryColor](#complementarycolor)
+* [complementaryStrokeColor](#complementarystrokecolor)
 * [datasetFill](#datasetfill)
 * [datasetStrokeStyle](#datasetstrokestyle)
 * [datasetStrokeWidth](#datasetstrokewidth)
@@ -227,6 +230,57 @@ __Description__ : in Rob Spencer algorith, there is a "tension" variable; By def
 **Sample** : bezierCurveTension : 0.3
 
 **See also** : [bezierCurve](#beziercurve)
+
+
+## complementaryBar
+
+
+__Description__ : in (Horizontal)Bar chart, you can draw what we define as the complementary bar. The complementary bar is a bar that is drawn over the bars upto the edge of the chart. By default, the complementary bar is not drawn (complementaryBar : false).
+
+
+**Chart types** : Bar, HorizontalBar
+
+**Values** : true or false
+
+**Default value** : false (no complementary bar)
+
+**Sample** : complementaryBar : true
+
+**See also** :  complementaryColor, complementaryStrokeColor
+
+
+## complementaryColor
+
+
+__Description__ : in (Horizontal)Bar chart, you can draw what we define as the complementary bar. The complementary bar is a bar that is drawn over the bars upto the edge of the chart. By default, the complementary bar is not drawn (complementaryBar : false). The fill color of the complementary bar is with option "complementaryColor"
+
+
+**Chart types** : Bar, HorizontalBar
+
+**Values** : any color.
+
+**Default value** : ""rgba(100,100,100,0.3)""
+
+**Sample** : complementaryColor : "rgba(10,10,220,0.2)"
+
+**See also** :  complementaryBar, complementaryStrokeColor
+
+
+## complementaryStrokeColor
+
+
+__Description__ : in (Horizontal)Bar chart, you can draw what we define as the complementary bar. The complementary bar is a bar that is drawn over the bars upto the edge of the chart. By default, the complementary bar is not drawn (complementaryBar : false). The color of the line around the complementary bar is defined with option "complementaryStrokeColor"
+
+
+**Chart types** : Bar, HorizontalBar
+
+**Values** : any color.
+
+**Default value** : ""rgba(100,100,100,0.1)""
+
+**Sample** : complementaryColor : "rgba(10,10,220,0.1)"
+
+**See also** :  complementaryBar, complementaryColor
 
 
 ## datasetFill
