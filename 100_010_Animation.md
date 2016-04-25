@@ -324,10 +324,11 @@ Five parameters are passed to the function :<BR>
 
     onAnimationComplete : endOfAnimation
 
-    function endOfAnimation(ctx,config,data,movement, animationcount){
+    function endOfAnimation(ctx,config,data,movement, animationcount,statData){
         alert(ctx.canvas.id);
         alert(config.fmtV3);
         alert(data.datasets[0].data[0]);
+        alert(statData[0][0].datavalue);
 
     }
 
