@@ -514,20 +514,20 @@ If, in your data, you want to put the value of a variable in any of the text var
 
 Example : (see Samples\stats_with_variables.html)
 
-  var mydata1 = [
-        {
-  		value : 30,
+     var mydata1 = [
+           {
+  	   	value : 30,
   		color: "#D97041",
                 title : "data1 #variable_data[0].value#",
-  	},
-  	{
+  	   },
+  	   {
   		value : 90,
   		color: "#C7604C",
                 title : "data2 #variable_data[1].value#"
-  	}
-   ]
+  	   }
+      ]
 
-  var conf = {
+     var conf = {
       canvasBorders : true,
       inGraphDataShow : true,
       inGraphDataTmpl: "<%=v2%>",
@@ -536,8 +536,8 @@ Example : (see Samples\stats_with_variables.html)
       legendPosX : 3,
       legendPosY : -2,
       maxLegendCols : 1
-  };
-  stats(mydata1,conf);
+     };
+     stats(mydata1,conf);
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_010_format.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|900_030_gradientColor.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_020_statistics]]<BR>
