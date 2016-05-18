@@ -507,6 +507,37 @@ These are very good samples : (available in the samples directory).
     </body>
     </html>
 
+## Variable replacement in your data
+
+If, in your data, you want to put the value of a variable in any of the text variables, just put #variable_<variable name># in the text. Call the stats function to perform the substitution.
+
+
+Example : (see Samples\stats_with_variables.html)
+
+  var mydata1 = [
+        {
+  		value : 30,
+  		color: "#D97041",
+                title : "data1 #variable_data[0].value#",
+  	},
+  	{
+  		value : 90,
+  		color: "#C7604C",
+                title : "data2 #variable_data[1].value#"
+  	}
+   ]
+
+  var conf = {
+      canvasBorders : true,
+      inGraphDataShow : true,
+      inGraphDataTmpl: "<%=v2%>",
+      legend : true,
+      legendFontSize : 25,
+      legendPosX : 3,
+      legendPosY : -2,
+      maxLegendCols : 1
+  };
+  stats(mydata1,conf);
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_010_format.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|900_030_gradientColor.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_020_statistics]]<BR>
