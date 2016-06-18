@@ -4,7 +4,7 @@
 
 # Special In Chart Data 
 
-With option inGraphDataShow, you can display information inside the graph (see https://github.com/FVANCOP/ChartNew.js/wiki/100_080_In_Graph_Data) . With the add-ins "specialInChartData.js", you can display the information in a more sophisticated way compared to the information displayed with option inGraphDataShow.
+With option inGraphDataShow, you can display information inside the chart (see https://github.com/FVANCOP/ChartNew.js/wiki/100_080_In_Graph_Data) . With the add-ins "specialInChartData.js", you can display the information in a more sophisticated way compared to the information displayed with option inGraphDataShow.
 
 Examples : see Samples\specialInChartData_example.html
 
