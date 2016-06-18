@@ -5,12 +5,12 @@
 
 # What's New in version 3 ?
 
-This chapter describes the new possibilities introduced with version 3 (June 2016).
+This chapter describes the changes performed to ChartNew.js through version 3 (June 2016).
 
 **Data structure**
 
 Up to version 2, two completely different data structures were used : lines, bar (all types) and radar charts had one data structure ; pie, doughnut and polarArea charts had another.
-Since version 3, the data structure used for Pie, doughtnut and polarArea is now identical to the data structure of the other charts ! 
+Since version 3, the data structure used for Pie, doughtnut and polarArea is now identical to the data structure of the other charts ! This changes simplifies the source code and the wiki documentation.
 
 In order to remain compatible with Nick's version, the old data structure is still valid if passed as parameter to a chart, but it will no more be supported through issues.
 
@@ -40,7 +40,7 @@ For instance, in the old structure, the "value" was associated to variable "v2";
 
 For the Pie/Doughnut/PolarArea chart types, the default value for the template variables have been updated to achieve the same result to what was displayed in those charts with version 2.  
 
-See Wiki document https://github.com/FVANCOP/ChartNew.js/wiki/120_Template_variables for a complete list of changes.    
+See Wiki document https://github.com/FVANCOP/ChartNew.js/wiki/120_Template_variables for a complete list of variable changes.    
 
 
 ***Case 2 : if you have a function associated to an option***
