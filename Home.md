@@ -9,8 +9,8 @@
 [[2. History – Purpose of the project|030_History]]<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;[[What's New in Version 2|032_version_2]]<BR>
 [[3. Pre-requisites|040_prerequisites]]<BR>
-[[4. Available chart types|050_available_graphs]]<BR>
-[[5. How to produce a simple chart|060_produce_simple_graph]]<BR>
+[[4. Available chart types|050_available_charts]]<BR>
+[[5. How to produce a simple chart|060_produce_simple_charts]]<BR>
 [[6. Data structure (source : http://www.chartjs.org)|070.Data_structure]]<BR>
 * [[Line|070_010_Line]]
 * [[Bar/StackedBar/HorizontalBar/StackedHorizontalBar|070_020_Bar]]
@@ -30,13 +30,13 @@
 * [[CrossImage|100_045_CrossImage]]
 * [[Format|100_050_Format]]
 * [[General Layout|100_060_General_Layout]]
-* [[chart Layout|100_070_Graph_Layout]]
+* [[chart Layout|100_070_Charts_Layout]]
 * [[In Graph (chart) Data|100_080_In_Graph_Data]]
 * [[Legend|100_090_Legend]]
 * [[Mouse Actions|100_095_Mouse_Actions]]
 * [[Save to Png file|100_100_Save_to_Png]]
 * [[Scale|100_110_Scale]]
-* [[Multiple_Charts|100_115_Multiple_Graphs]]
+* [[Multiple_Charts|100_115_Multiple_Charts]]
 * [[Spacing Layout|100_120_Spacing_Layout]]<BR>
 
 [[10. Templates|110_Templates]]<BR>
