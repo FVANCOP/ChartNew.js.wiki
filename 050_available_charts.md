@@ -26,11 +26,11 @@ In current version, 9 chart types are available&nbsp;:
 
 **6. [[Pie|070_030_Pie]]** 
 
-![Pie](http://www.favomo.be/graphjs/canvas/050_Pie.png)
+![Pie](http://fvancop.github.io/ChartNew.js/Canvas/050_Pie.png)
 
 **7. Doughnut**                      
 
-![Doughnut](http://fvancop.github.io/ChartNew.js/Canvas/050_Pie.png)
+![Doughnut](http://fvancop.github.io/ChartNew.js/Canvas/050_Doughnut.png)
 
 **8. [[Radar|070_040_Radar]]** 
 
