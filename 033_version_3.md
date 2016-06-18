@@ -1,5 +1,8 @@
 [[Previous Page|032_version_2]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
+# 18 June 2016 - Version 3 is not yet published (but available through a branch). Wiki documentation is currently revisited ; When the update to the documentation is completed, version 3 will be published.
+
+
 # What's New in version 3 ?
 
 This chapter describes the new possibilities introduced with version 3 (June 2016).
@@ -16,7 +19,7 @@ This changes implies some migration actions (see further in this wiki page).
 
 **New Options**
 
-No real changes to the options in version 3. Option "money", "currency" and "currencyPosition" have been added, but it is not related to the upgrade to version 3.
+No real changes to the options in version 3. Options "money", "currency" and "currencyPosition" have been added, but it is not related to the upgrade to version 3.
 
 See description in new wiki document [[Options Array/Function|085_option_array_func]]
 
@@ -25,16 +28,26 @@ See description in new wiki document [[Options Array/Function|085_option_array_f
 
 Because the data structure for Pie/Doughnut/PolarArea changes, it could be that several adaptations have to be brought to your code if you use one of those 3 chart types. For other chart types, no action is required.
 
-Because the old data structure for those 3 chart types is no more supported through issues, it is <B>strongly</B> recommanded to migrate to the new data structure. To help you doing this, you can temporarily set option "generateConvertedData" to true; This will display in the console log how to set the data variable in the new structure to achieve the same result.
+Because the old data structure for those 3 chart types is no more supported through issues, it is <B>strongly</B> recommanded to migrate to the new data structure. To help you doing this, you can temporarily set option "generateConvertedData" to true; When set, the data variable in the new format is displayed in the console log.
 
 However, actions are required in two cases : 
 
-***Case 1 : if you set the value to one of the template options***
-To be done
+***Case 1 : if you set the value to one of the template options (inGraphDataTmpl, scaleLabel, scaleLabel2, annotateLabel)***
+
+Because of the new data structure, variables available in templates have been renamed to what we have for the other charts.
+
+For instance, in the old structure, the "value" was associated to variable "v2"; In the new structure, the value is now associated to variable "v3" (such as for the other charts). So if you use "v2" in your template, you have to replace it by "v3".
+
+For the Pie/Doughnut/PolarArea chart types, the default value for the template variables have been updated to achieve the same result to what was displayed in those charts with version 2.  
+
+See Wiki document https://github.com/FVANCOP/ChartNew.js/wiki/120_Template_variables for a complete list of changes.    
+
 
 ***Case 2 : if you have a function associated to an option***
-To be done
 
+In the user written functions associated to options, the data variable is passed as parameter. Because the structure of the data changes, you will have to perform some changes in your function if you use the data variable in the code of the function.
+
+What do you have to change in the code ? "data[i].value" has to be changed to "data.datasets[i].data[0]" 
 
 
 [[Previous Page|032_version_2]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|033_version_3]]<BR>
