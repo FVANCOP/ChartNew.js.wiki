@@ -58,8 +58,8 @@ Several new options have been implemented :
 
 - [[Animation - animationByData|100_010_Animation#animationbydata]]
 - [[Other options - zeroValue|100_900_other_options#zerovalue]]
-- [[Chart Layout - bezierCurveTension|100_070_Graph_Layout#beziercurvetension]]
-- [[Chart Layout - markerShape|100_070_Graph_Layout#markershape]]
+- [[Chart Layout - bezierCurveTension|100_070_Charts_Layout#beziercurvetension]]
+- [[Chart Layout - markerShape|100_070_Charts_Layout#markershape]]
 - new responsive options [[responsiveMaxHeight|100_015_ResponsiveChart#responsivemaxheight]]
  ; [[responsiveMaxWidth|100_015_ResponsiveChart#responsivemaxwidth]]
 ; [[responsiveMinHeight|100_015_ResponsiveChart#responsiveminheight]]
