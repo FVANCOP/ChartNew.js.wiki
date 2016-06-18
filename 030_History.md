@@ -10,6 +10,8 @@ Currently, the code of both version are no more comparable however ChartNew.js s
 
 In December 2014, the version 2 of ChartNew.js has been published. The code has been reviewed in order to avoid code duplication, new options were added and lot of bugs were fixed.
 
+In June 2016, version 3 was published. In version 3, the structure of the data is similar for all charts. In previous version, Pie, Doughnut and PolarArea have a completely different data structure. The old data structure can still be used for those 3 charts (in order to remain compatible with Nick's Version), but you are <B>strongly</B> encouraged to use the structure as specified for other charts. 
+
 Some part of the documentation is just a copy/paste from the documentation made by Nick.
 
 
