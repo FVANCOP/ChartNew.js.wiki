@@ -14,7 +14,7 @@ Since version 3, the data structure used for Pie, doughtnut and polarArea is now
 
 In order to remain compatible with Nick's version, the old data structure is still valid if passed as parameter to a chart, but it will no more be supported through issues.
 
-This changes implies some migration actions (see further in this wiki page).
+<B>This changes implies some migration actions for Pie/Doughnut/PolarArea charts (see further in this wiki page).</B>
     
 
 **New Options**
