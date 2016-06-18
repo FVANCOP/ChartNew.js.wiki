@@ -41,4 +41,4 @@ In current version, 9 chart types are available&nbsp;:
 ![PolarArea](http://fvancop.github.io/ChartNew.js/Canvas/050_Polararea.png)
 
 
-[[Previous Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|060_produce_simple_graph]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|050_available_graphs]]<BR>
+[[Previous Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|060_produce_simple_graph]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|050_available_charts]]<BR>
