@@ -1,4 +1,4 @@
-[[Previous Page|050_available_graphs]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|070.Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of contents|Home]]<BR>
+[[Previous Page|050_available_charts]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|070.Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of contents|Home]]<BR>
 
 # How to produce a simple chart
 
@@ -47,4 +47,4 @@ To produce a simple chart, several parts are necessary in your HTML page :
 35   </body>
 36 </html>
 ```
-[[Previous Page|050_available_graphs]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|070.Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|060_produce_simple_graph]]<BR>
+[[Previous Page|050_available_charts]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|070.Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|060_produce_simple_charts]]<BR>
