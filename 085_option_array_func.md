@@ -8,7 +8,7 @@ This possibility has not been implemented for all options; It has only be implem
 
 Through an example (code in Samples/issue_205.html), you will understand how to use it !
 
-If you have a stacked chart with two values on each stack ; the second value on the stack is small. If you want to get the values in the graph, you specify following options : 
+If you have a stacked chart with two values on each stack ; the second value on the stack is small. If you want to get the values in the chart, you specify following options : 
 
       var opts1= {
   	animation : false,
@@ -59,7 +59,7 @@ Instead of defining an array, you can associate a function to an option. Using a
 
 In previous sample, the bar under "25" is big enough to write the value inside the bar.
 
-With following definitions, you can produce a graph where the value 25 is written inside the bar.
+With following definitions, you can produce a chart where the value 25 is written inside the bar.
 
 
      function computeInGraphVAlign(area, ctx, data,statData, posi,posj,othervars) {
