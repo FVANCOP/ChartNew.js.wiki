@@ -3,7 +3,7 @@
 # Border and Background color for text
 
 
-Through several options, you can add a border around several texts on your graph. You can also define a background color for those texts.
+Through several options, you can add a border around several texts on your chart. You can also define a background color for those texts.
 
 This has been impemented for : 
 * graphTitle
@@ -30,7 +30,7 @@ For "inGraphData", function/array can be assigned to the associated options (see
 
 ![Background](http://fvancop.github.io/ChartNew.js/Canvas/100_130_border_background_for_text.png)
 
-Some of the options used to produce this graph : 
+Some of the options used to produce this chart : 
 
       footNoteSpaceAfter : 5,
       footNoteSpaceBefore : 5,
