@@ -12,8 +12,9 @@ This chapter describes the changes performed to ChartNew.js through version 3 (J
 
 In version 3, there is no new charts, but ... Pie/Doughnut/PolarArea charts have been updated to allow multiple layers.
 
-![Line](http://fvancop.github.io/ChartNew.js/Canvas/050_Line.png)
+
 ![MultiPie](http://fvancop.github.io/ChartNew.js/Canvas/033_multipie.png)
+
 
 **Data structure**
 
