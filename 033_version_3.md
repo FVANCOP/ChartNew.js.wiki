@@ -7,7 +7,7 @@
 
 This chapter describes the changes performed to ChartNew.js through version 3 (June 2016).
 
-** New charts
+**New charts
 
 In version 3, there is no new charts, but ... Pie/Doughnut/PolarArea charts have been updated to allow multiple layers.
 
