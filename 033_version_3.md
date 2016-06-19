@@ -7,6 +7,12 @@
 
 This chapter describes the changes performed to ChartNew.js through version 3 (June 2016).
 
+** New charts
+
+In version 3, there is no new charts, but ... Pie/Doughnut/PolarArea charts have been updated to allow multiple layers.
+
+![multipie](http://fvancop.github.io/ChartNew.js/Canvas/033_multipie.png)
+
 **Data structure**
 
 Up to version 2, two completely different data structures were used : lines, bar (all types) and radar charts had one data structure ; pie, doughnut and polarArea charts had another.
@@ -15,7 +21,9 @@ Since version 3, the data structure used for Pie, doughtnut and polarArea is now
 In order to remain compatible with Nick's version, the old data structure is still valid if passed as parameter to a chart, but it will no more be supported through issues.
 
 <B>This changes implies some migration actions for Pie/Doughnut/PolarArea charts (see further in this wiki page).</B>
-    
+
+All samples delivered with ChartNew.js have been updated to the new structure.  
+
 
 **New Options**
 
