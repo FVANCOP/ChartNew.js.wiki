@@ -58,6 +58,7 @@
 * [[gradientColor.js|900_030_gradientColor.js]]
 * [[drillDown.js|900_040_drillDown.js]]
 * [[Shapes/Text/Images_In_Chart|900_050_Shapes Text Images_In_Chart]]
+* [[Special HighLights|900_051_highLight_with_shapesInChart.js]]
 * [[bootstrap|900_060_bootstrap_ChartNew.js]]
 * [[specialInChartData|900_070_SpecialInChartData.js]]
 * [[Hatch between two lines|900_080_hatch.js]]
