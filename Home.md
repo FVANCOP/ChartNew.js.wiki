@@ -51,7 +51,8 @@
 [[16. Line Break|160_Line_break]]<BR>
 [[17. Math functions|170_Math_functions]]<BR>
 [[18. Update Chart|180_Update_Chart]]<BR>
-[[19. Add-ins|900.Add ins]]<BR>
+[[19. Stroke Styles|190_Stroke_Styles]]<BR>
+[[20. Add-ins|900.Add ins]]<BR>
 * [[format.js|900_010_format.js]]
 * [[Stats.js|900_020_statistics]]
 * [[gradientColor.js|900_030_gradientColor.js]]
