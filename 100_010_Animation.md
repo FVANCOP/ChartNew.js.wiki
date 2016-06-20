@@ -2,7 +2,7 @@
 
 # Animation
 
-The chart can be displayed through an animation : the chart appears evolutively through an animation of a couple of seconds. Options in the paragraph are associated to the animation.
+The chart can be displayed through an animation : the chart appears evolutively through an animation of a couple of seconds. Options in this page are all associated to the animation.
 
 ## Contents
 * [animateRotate](#animaterotate)
