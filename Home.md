@@ -40,7 +40,8 @@
 * [[Scale|100_110_Scale]]
 * [[Multiple_Charts|100_115_Multiple_Charts]]
 * [[Spacing Layout|100_120_Spacing_Layout]]
-* [[Borders and Background color for text|100_130_Border_and_Background_Color-for-text]]<BR>
+* [[Borders and Background color for text|100_130_Border_and_Background_Color-for-text]]
+* [[Other options|100_900_other_options]]<BR>
 
 [[11. Templates|110_Templates]]<BR>
 [[12. Templates Variables|120_Template_variables]]<BR>
