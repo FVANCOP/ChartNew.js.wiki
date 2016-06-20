@@ -24,6 +24,7 @@
 * [[Animation|100_010_Animation]]
 * [[Responsive Chart|100_015_ResponsiveChart]]
 * [[Annotations|100_020_Annotations]]
+* [[highLight|100_025_highLight]]
 * [[Axis|100_030_Axis]]
 * [[Double Y Axis|100_035_DoubleAxis]]
 * [[CrossText|100_040_CrossText]]
