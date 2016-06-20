@@ -19,9 +19,9 @@
 * [[Radar|070_040_Radar]]<BR>
 
 [[7. Configure your chart through options|080_options]]<BR>
-[[8. Changing the default value of an option|090_change_options]]<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;[[Options Array/Function|085_option_array_func]]<BR> 
-[[9. Available options|100.Available_options]]	
+[[8. Options Array/Function|085_option_array_func]]<BR> 
+[[9. Changing the default value of an option|090_change_options]]<BR>
+[[10. Available options|100.Available_options]]	
 * [[Animation|100_010_Animation]]
 * [[Responsive Chart|100_015_ResponsiveChart]]
 * [[Annotations|100_020_Annotations]]
@@ -41,15 +41,15 @@
 * [[Multiple_Charts|100_115_Multiple_Charts]]
 * [[Spacing Layout|100_120_Spacing_Layout]]<BR>
 
-[[10. Templates|110_Templates]]<BR>
-[[11. Templates Variables|120_Template_variables]]<BR>
-[[12. Option functions|130_option_functions]]<BR>
-[[13. Standard Values for options|140_Standard_Values]]<BR>
-[[14. Missing Values|150_Missing_Values]]<BR>
-[[15. Line Break|160_Line_break]]<BR>
-[[16. Math functions|170_Math_functions]]<BR>
-[[17. Update Chart|180_Update_Chart]]<BR>
-[[18. Add-ins|900.Add ins]]<BR>
+[[11. Templates|110_Templates]]<BR>
+[[12. Templates Variables|120_Template_variables]]<BR>
+[[13. Option functions|130_option_functions]]<BR>
+[[14. Standard Values for options|140_Standard_Values]]<BR>
+[[15. Missing Values|150_Missing_Values]]<BR>
+[[16. Line Break|160_Line_break]]<BR>
+[[17. Math functions|170_Math_functions]]<BR>
+[[18. Update Chart|180_Update_Chart]]<BR>
+[[19. Add-ins|900.Add ins]]<BR>
 * [[format.js|900_010_format.js]]
 * [[Stats.js|900_020_statistics]]
 * [[gradientColor.js|900_030_gradientColor.js]]
