@@ -30,61 +30,51 @@ Important: there are lot of variables available through templates; A separate bo
 
 ### Pie/Doughnut/PolarArea
 
-* &nbsp;&nbsp;&nbsp;&nbsp;v1 : label associated to the data;
-* &nbsp;&nbsp;&nbsp;&nbsp;v2 : data value
-* &nbsp;&nbsp;&nbsp;&nbsp;v3 : cumulated Value
-* &nbsp;&nbsp;&nbsp;&nbsp;v4 : total of all data Value
-* &nbsp;&nbsp;&nbsp;&nbsp;v5 : Angle in radiant
+* &nbsp;&nbsp;&nbsp;&nbsp;v1 : title associated to the line/area (= title of the data)
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 : label associated to the data
+* &nbsp;&nbsp;&nbsp;&nbsp;v3 : data value (= v2 in version 2)
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 : cumulated Value (=v3 in version 2)
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 : total of all data Value (=v4 in version 2)
 * &nbsp;&nbsp;&nbsp;&nbsp;v6 : percentage (=100*v2/v4)
 * &nbsp;&nbsp;&nbsp;&nbsp;v7 : X coordinate of the mid-point of thecircle;
 * &nbsp;&nbsp;&nbsp;&nbsp;v8 : Y coordinate of the mid-point of the circle;
 * &nbsp;&nbsp;&nbsp;&nbsp;v9 : inside radius 
 * &nbsp;&nbsp;&nbsp;&nbsp;v10 : outside radius of the piece of chart
-* &nbsp;&nbsp;&nbsp;&nbsp;v11 : start angle (in radiant);
-* &nbsp;&nbsp;&nbsp;&nbsp;v12 : stop angle (in radiant);
-* &nbsp;&nbsp;&nbsp;&nbsp;v13 : position in the data
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 : position of the line
+* &nbsp;&nbsp;&nbsp;&nbsp;v12 : position of the data in the series
+* &nbsp;&nbsp;&nbsp;&nbsp;v13 : Angle in radiant (=v5 in version 2)
+* &nbsp;&nbsp;&nbsp;&nbsp;v14 : start angle (in radiant) (=v11 in previous version);
+* &nbsp;&nbsp;&nbsp;&nbsp;v15 : stop angle (in radiant) (=v12 in previous version);
 
 Example : 
 
     var myoptions = { 
       inGraphDataShow : true,
-      inGraphDataTmpl : "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>"
+      inGraphDataTmpl : "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+'\r '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13+' '+v14+' '+v15%>"
     }
-    var datapie = [
-	{
-		value : 30,
-		color: "#D97041",
-		title : "January"
-	},
-	{
-		value : 90,
-		color: "#C7604C",
-		title : "February"
-	},
-	{
-		value : 24,
-		color: "#21323D",
-		title : "March"
-	},
-	{
-		value : 58,
-		color: "#9D9B7F",
-		title : "April"
-	},
-	{
-		value : 82,
-		color: "#7D4F6D",
-		title : "May"
-	},
-	{
-		value : 8,
-		color: "#584A5E",
-		title : "June"
-	}
-    ]
 
+        var mydata2 = { 
+             labels : ["2015","2016"], 
+             datasets : [ 
+           { 
+              data : [30,15], 
+              fillColor : "rgba(255,255,0,0.5)", 
+              title : "January" 
+           }, 
+           { 
+              data : [90,], 
+              fillColor : "rgba(200,0,255,0.5)", 
+              title : "February"
+           }, 
+           { 
+              data : [24,10], 
+              fillColor : "rgba(0,255,200,0.5)", 
+              title : "March"
+           }
+        ] 
+       };
 
-![Pie](http://fvancop.github.io/ChartNew.js/Canvas/120_Pie.png)  
+![Doughnut](http://fvancop.github.io/ChartNew.js/Canvas/120_Doughnut.png)  
  
 
 Associated to February, the "in data (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>" : 
