@@ -30,7 +30,7 @@ All samples delivered with ChartNew.js have been updated to the new structure.
 
 No real changes to the options in version 3. Options "money", "currency" and "currencyPosition" have been added, but it is not related to the upgrade to version 3.
 
-See description in new wiki document [[Options Array/Function|085_option_array_func]]
+See description in wiki document [[Format|100_050_Format]]
 
 
 **Migration actions**
