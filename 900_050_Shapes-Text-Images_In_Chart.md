@@ -73,46 +73,165 @@ Example for Lines/Bar/StackedBar/HorizontalBar/HorizontalStackedBar :
 
 Example for Pie/Doughnut/PolarArea : 
 
-	var mydata2 = [
-	{
-		value : 30,
-		color: "#D97041",
-    		title : "data1",
-		shapesInChart : [
+	var mydata1 = { 
+            labels : [""], 
+            datasets : [ 
+           { 
+             data : [30], 
+             fillColor : "rgba(220,0,220,0.2)", 
+             title : "data1" 
+           }, 
+           { 
+             data : [90], 
+             fillColor : "rgba(0,0,220,0.2)", 
+             title : "data2"
+           }, 
+           { 
+             data : [24], 
+             fillColor : "rgba(220,0,0,0.2)", 
+             title : "data3"
+           }, 
+           { 
+             data : [58], 
+             fillColor : "rgba(0,220,220,0.2)", 
+             title : "data4"
+           }, 
+           { 
+             data : [82], 
+             fillColor : "rgba(0,220,0,0.2)", 
+             title : "data5"
+           }, 
+           { 
+             data : [8], 
+             fillColor : "rgba(50,100,150,0.2)", 
+             title : "data6"
+           } 
+       ],
+       shapesInChart : [
 		{
-			position : "INGRAPH",
-			shape: "SQUARE",
-			fillColor: "blue",
-			animate : true,
-			x1: 1, 
-			y1: 1
-
+			position : "INCHART",
+			shape: "CIRCLE",
+			fillColor: "rgba(0,0,0,0)",
+			strokeColor : "grey",
+			strokeStyle: "dashed",
+			animate : false,
+			x1: 0,
+			y1: 0,
+			radius : -1,
+			x2 : 0,
+			y2 : "<%=#mean#+#standard_deviation#%>"
+		} ,
+		{
+			position : "INCHART",
+			shape: "CIRCLE",
+			fillColor: "rgba(0,0,0,0)",
+			strokeColor : "grey",
+			strokeStyle: "dashed",
+			animate : false,
+			x1: 0,
+			y1: 0,
+			radius : -1,
+			x2 : 0,
+			y2 : "<%=#mean#%>"
 		},
 		{
-			position : "INGRAPH",
+			position : "INCHART",
 			shape: "CIRCLE",
-			radius : 30,
-			limitToChart : true,
-			fillColor: "blue",
-			strokeColor : "green",
-			strokeSize: 2,
-			strokeStyle : "dashed",
-			x1:  0, 
-			y1 : .5
-		}
-	]
-	},
-	{
-		value : 90,
-		color: "#C7604C",
-		title : "data2"
-	},
-	{
-		value : 24,
-		color: "#21323D",
-		title : "data3"
-	}	
-	];
+			fillColor: "rgba(0,0,0,0)",
+			strokeColor : "grey",
+			strokeStyle: "dashed",
+			animate : false,
+			x1: 0,
+			y1: 0,
+			radius : -1,
+			x2 : 0,
+			y2 : "<%=#mean#-#standard_deviation#%>"
+		},
+		{
+			position : "INCHART",
+			shape: "ARROW",
+			x1:  0.6,
+			y1 : "<%=#mean#+#standard_deviation#%>",
+			x2:  0.6,
+			y2 : "<%=#MAXIMUM#+30%>",
+			strokeColor : "grey",
+			strokeStyle: "dashed",
+			limitToChart : false,
+			iter : "last"
+		},
+		{
+			position : "INCHART",
+			shape: "ARROW",
+			x1:  0.7,
+			y1 : "<%=#mean#%>",
+			x2:  0.7,
+			y2 : "<%=#MAXIMUM#+30%>",
+			strokeColor : "grey",
+			strokeStyle: "dashed",
+			limitToChart : false,
+			iter : "last"
+		},
+		{
+			position : "INCHART",
+			shape: "ARROW",
+			x1:  0.8,
+			y1 : "<%=#mean#-#standard_deviation#%>",
+			x2:  0.8,
+			y2 : "<%=#MAXIMUM#+30%>",
+			strokeColor : "grey",
+			strokeStyle: "dashed",
+			limitToChart : false,
+			iter : "last"
+		},
+		{
+			position : "INCHART",
+			shape: "TEXT",
+			textAlign : "left",
+			textBaseLine : "middle",
+			fontColor : "black", 
+			fontStyle : "italic",
+			fontSize : 16,
+			text : "<%='Mean+St.Dev:\n'+roundToNumber(#mean#+#standard_deviation#,-2)%>",
+			x1:  0.6,
+			y1 : "<%=#MAXIMUM#+30%>",
+			paddingX1 : 15,
+			limitToChart : false,
+			iter : "last"
+		},
+		{
+			position : "INCHART",
+			shape: "TEXT",
+			textAlign : "left",
+			textBaseLine : "middle",
+			fontColor : "black", 
+			fontStyle : "italic",
+			fontSize : 16,
+			text : "<%='Mean:\n'+roundToNumber(#mean#,-2)%>",
+			x1:  0.7,
+			y1 : "<%=#MAXIMUM#+30%>",
+			paddingX1 : 15,
+			limitToChart : false,
+			iter : "last"
+		},
+		{
+			position : "INCHART",
+			shape: "TEXT",
+			textAlign : "left",
+			textBaseLine : "middle",
+			fontColor : "black", 
+			fontStyle : "italic",
+			fontSize : 16,
+			text : "<%='Mean-St.Dev:\n'+roundToNumber(#mean#-#standard_deviation#,-2)%>",
+			x1:  0.8,
+			y1 : "<%=#MAXIMUM#+30%>",
+			paddingX1 : 15,
+			limitToChart : false,
+			iter : "last"
+		},
+       ]
+ 
+       };
+
 
 * Associate the function "drawShapes" to at least one of the following options : initFunction, beforeDrawFunction, endDrawScaleFunction and/or endDrawDataFunction. See [[Other options|100_900_other_options]]
 
