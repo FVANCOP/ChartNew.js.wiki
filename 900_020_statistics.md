@@ -380,7 +380,7 @@ These are very good samples : (available in the samples directory).
       </html>
 
 
-![doughnut](http://fvancop.github.io/ChartNew.js/Canvas/900_020_doughnut.png)
+![doughnut1](http://fvancop.github.io/ChartNew.js/Canvas/900_020_doughnut1.png)
 
        <!doctype html>
        <SCRIPT src='../ChartNew.js'></script>
@@ -496,6 +496,8 @@ If, in your data, you want to put the value of a variable in any of the text var
 
 
 Example : (see Samples\stats_with_variables.html)
+
+![doughnut2](http://fvancop.github.io/ChartNew.js/Canvas/900_020_doughnut2.png)
 
   
        var mydata1 = { 
