@@ -101,19 +101,22 @@ New variables available since ChartNew.js V2 (December 2014)
 * &nbsp;&nbsp;&nbsp;&nbsp;datavalue: idem v3 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;cumvalue: : idem v4 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;totvalue: : idem v5 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;segmentAngle: : idem v13 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v6 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;midPosX : idem v7 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;midPosY : idem v8 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;int_radius : idem v9 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;ext_radius : idem v10 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;startAngle: idem v14 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;endAngle: idem v15 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;startRadius : idem v9 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;stopRadius : idem v10 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;segmentAngle: : idem v13 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;startAngle: idem v14 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;endAngle: idem v15 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;realStartAngle : real cumulative angle
 * &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : maximum value in the data
 * &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum value in the data
+* &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue : maximum value in the datasets for the data
+* &nbsp;&nbsp;&nbsp;&nbsp;lminvalue : minimum value in the datasets for the data
+* &nbsp;&nbsp;&nbsp;&nbsp;grandtotal : total of all datas
 * &nbsp;&nbsp;&nbsp;&nbsp;firstNotMissing : first not missing value position in the data
 * &nbsp;&nbsp;&nbsp;&nbsp;lastNotMissing : last not missing value position in the data
 * &nbsp;&nbsp;&nbsp;&nbsp;prevNotMissing : position in the data of previous not missing value 
@@ -121,6 +124,9 @@ New variables available since ChartNew.js V2 (December 2014)
 * &nbsp;&nbsp;&nbsp;&nbsp;nextNotMissing : position in the data of next not missing value;
 * &nbsp;&nbsp;&nbsp;&nbsp;firstAngle : starting Angle
 * &nbsp;&nbsp;&nbsp;&nbsp;data: all the data 
+* &nbsp;&nbsp;&nbsp;&nbsp;v6T: = datavalue/ grandtotal
+
+ 
 
 ### Line/Radar
 
