@@ -38,42 +38,45 @@ Instead of specifying the non default value in the call to function pushInGraphD
 
 Example : you want to use the link:"triangle" except for the second data that has to be  link:"line".
 
-     var mydata = [
+     var mydata = {
+    datasets : [
     {
-        value : 30,
-        color: "#D97041",
+        data : [30],
+        fillColor: "#D97041",
         title : "January"
     },
     {
     	link : "line",
-        value : 90,
-        color: "#C7604C",
+        data : [90],
+        fillColor: "#C7604C",
         title : "February"
     },
     {
-        value : 24,
-        color: "#21323D",
+        data : [24],
+        fillColor: "#21323D",
         title : "March"
     },
     {
-        value : 58,
-        color: "#9D9B7F",
+        value : [58],
+        fillColor: "#9D9B7F",
         title : "April"
     },
     {
-        value : 82,
-        color: "#7D4F6D",
+        data : [82],
+        fillColor: "#7D4F6D",
         title : "May"
     },
     {
-        value : 8,
-        color: "#584A5E",
+        data : [8],
+        fillColor: "#584A5E",
         title : "June"
     }
     ]
     var myopt = {
           inGraphDataShow : false
     }
+    ]
+    };
     pushInGraphData("Doughnut",mydata,myopt,{link : "triangle"});
  
 ## How to implement ?
