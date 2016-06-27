@@ -42,7 +42,7 @@ Important: there are lot of variables available through templates; A separate bo
 * &nbsp;&nbsp;&nbsp;&nbsp;v10 : outside radius of the piece of chart
 * &nbsp;&nbsp;&nbsp;&nbsp;v11 : position of the line
 * &nbsp;&nbsp;&nbsp;&nbsp;v12 : position of the data in the series
-* &nbsp;&nbsp;&nbsp;&nbsp;v13 : Angle in radiant (=v5 in version 2)
+* &nbsp;&nbsp;&nbsp;&nbsp;v13 : Angle amplitude in radiant (=v5 in version 2) (=v15-V14)
 * &nbsp;&nbsp;&nbsp;&nbsp;v14 : start angle (in radiant) (=v11 in previous version);
 * &nbsp;&nbsp;&nbsp;&nbsp;v15 : stop angle (in radiant) (=v12 in previous version);
 
@@ -77,36 +77,40 @@ Example :
 ![Doughnut](http://fvancop.github.io/ChartNew.js/Canvas/120_Doughnut.png)  
  
 
-Associated to February, the "in data (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+' '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13%>" : 
-“February  90 120 292 1.94 30.8 600 300 0 149.01 5.36 7.29 1”
+Associated to February 2015, the "in data (chart) data" displays following information when option inGraphDataTmpl has value "<%=v1+' '+v2+' '+v3+' '+v4+' '+v5+' '+v6+' '+v7+'\r '+v8+' '+v9+' '+v10+' '+v11+' '+v12+' '+v13+' '+v14+' '+v15%>" : 
+“February 2015 90 120 144 62.5 600 300 134 268 1 0 3.93 6.02 9.95"
 * &nbsp;&nbsp;&nbsp;&nbsp;v1 = February
-* &nbsp;&nbsp;&nbsp;&nbsp;v2 = 90 (= value associated to February in the data)
-* &nbsp;&nbsp;&nbsp;&nbsp;v3 = 120 (= total of all value up to February = January (30) + February (90) )
-* &nbsp;&nbsp;&nbsp;&nbsp;v4 = 282 (= grand total = January (30) + February (90) + March (24) + … + June(8))
-* &nbsp;&nbsp;&nbsp;&nbsp;v5 = 1.94 (= angle in radiant of the “February” piece of chart)
-* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 30.8 (= percent of the chart for February = 100*v2/v4)
+* &nbsp;&nbsp;&nbsp;&nbsp;v2 = 2015
+* &nbsp;&nbsp;&nbsp;&nbsp;v3 = 90 (= value associated to February 2016)
+* &nbsp;&nbsp;&nbsp;&nbsp;v4 = 120 (= total of all value up to February = January (30) + February (90) )
+* &nbsp;&nbsp;&nbsp;&nbsp;v5 = 144 (= grand total 2015 = January (30) + February (90) + March (24) )
+* &nbsp;&nbsp;&nbsp;&nbsp;v6 = 62.5 (= percent of the chart for February 2016 = 100*v3/v5)
 * &nbsp;&nbsp;&nbsp;&nbsp;(v7,v8) = (600,300) = (X,Y) coordinate of the center of the Pie
-* &nbsp;&nbsp;&nbsp;&nbsp;v9 = 0 (=radius of the inside part (0 for Pie chart; >0 for doughnut)
-* &nbsp;&nbsp;&nbsp;&nbsp;v10 = 149.01 (=radius of the Pie chart)
-* &nbsp;&nbsp;&nbsp;&nbsp;v11 =  5.36 (=start angle in radiant of February)
-* &nbsp;&nbsp;&nbsp;&nbsp;v12 = 7.29 (=stop angle in radiant of February)
-* &nbsp;&nbsp;&nbsp;&nbsp;v13 = 1 (= February is the second data in the series ; The first data (January has 0 for v13 value)).
+* &nbsp;&nbsp;&nbsp;&nbsp;v9 = 134 (=radius of the inside part)
+* &nbsp;&nbsp;&nbsp;&nbsp;v10 = 268 (=radius of the outside part of the Doughnut)
+* &nbsp;&nbsp;&nbsp;&nbsp;v11 = 1 (= February is the second data in the datasets tabel ; The first data (January has 0 for v11 value)).
+* &nbsp;&nbsp;&nbsp;&nbsp;v12 = 0 (= 2016 is the first data in the series).
+* &nbsp;&nbsp;&nbsp;&nbsp;v13 = 3.93 (= angle amplitude in radiant for the “February 2016 ” piece of chart) = V15-v14
+* &nbsp;&nbsp;&nbsp;&nbsp;v14 =  6.02 (=start angle in radiant of February 2016)
+* &nbsp;&nbsp;&nbsp;&nbsp;v15 = 9.95 (=stop angle in radiant of February 2016)
 
 New variables available since ChartNew.js V2 (December 2014)
 
 * &nbsp;&nbsp;&nbsp;&nbsp;lgtxt: idem v1 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;datavalue: idem v2 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;cumvalue: : idem v3 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;totvalue: : idem v4 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;segmentAngle: : idem v5 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;lgtxt2: idem v2 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;datavalue: idem v3 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;cumvalue: : idem v4 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;totvalue: : idem v5 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;segmentAngle: : idem v13 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;pctvalue: idem v6 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;midPosX : idem v7 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;midPosY : idem v8 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;int_radius : idem v9 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;ext_radius : idem v10 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;startAngle: idem v11 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;endAngle: idem v12 but not formatted
-* &nbsp;&nbsp;&nbsp;&nbsp;i: idem v13 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;startAngle: idem v14 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;endAngle: idem v15 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;realStartAngle : real cumulative angle
 * &nbsp;&nbsp;&nbsp;&nbsp;maxvalue : maximum value in the data
 * &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum value in the data
