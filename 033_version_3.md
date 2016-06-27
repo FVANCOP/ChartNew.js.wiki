@@ -1,7 +1,5 @@
 [[Previous Page|032_version_2]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|040_prerequisites]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-# 18 June 2016 - Version 3 is not yet published (but available through a branch). Wiki documentation is currently revisited ; When the update to the documentation is completed, version 3 will be published.
-
 
 # What's New in version 3 ?
 
