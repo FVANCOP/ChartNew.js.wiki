@@ -15,6 +15,7 @@
 * [bezierCurve](#beziercurve)
 * [bezierCurveTension](#beziercurvetension)
 * [complementaryBar](#complementarybar)
+* [complementaryBarFullHeight](#complementarybarfullheight)
 * [complementaryColor](#complementarycolor)
 * [complementaryStrokeColor](#complementarystrokecolor)
 * [datasetFill](#datasetfill)
@@ -247,6 +248,23 @@ __Description__ : in (Horizontal)Bar chart, you can draw what we define as the c
 **Sample** : complementaryBar : true
 
 **See also** :  complementaryColor, complementaryStrokeColor
+
+
+## complementaryBarFullHeight
+
+
+__Description__ : By default, for posive (and null) values, the complementary bar is drawn over the bar and for negative values the bar is drawn under the bar. If you set the option complementaryBarFullHeight the complementary bar will be drawn over and under the bar. This option will have an effect only if there are posive and negative values in the data.
+
+
+**Chart types** : Bar, HorizontalBar
+
+**Values** : true or false
+
+**Default value** : false (complementary bar not of full height)
+
+**Sample** : complementaryBarFullHeight : true
+
+**See also** :  complementaryBar, complementaryColor, complementaryStrokeColor
 
 
 ## complementaryColor
