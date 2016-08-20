@@ -15,15 +15,20 @@ This has been impemented for :
 * yAxisUnit
 * inGraphData
 * crossText
+* legend
+* canvas border
 
 If you want to define a border/background color for one of those texts, use following options : 
 * [textType]Borders (for instance : graphTitleBorders)
 * [textType]BordersColor (for instance : footNoteBordersColor)
+* [textType]BordersRadius (for instance : graphSubTitleBordersRadius)
+* [textType]BordersSelection (for instance : graphSubTitleBordersSelection)
 * [textType]BordersStyle (for instance : graphSubTitleBordersStyle)
 * [textType]BordersWidth (for instance : footNoteBordersWidth)
 * [textType]BordersXSpace (for instance : inGraphDataBordersXSpace)
 * [textType]BordersYSpace (for instance : yAxisUnitBordersYSpace)
 * [textType]BackgroundColor (for instance : yAxisLabelBackgroundColor)
+ 
 
 For "inGraphData", function/array can be assigned to the associated options (see chapter [[085_option_array_func|085_option_array_func]]).
 
@@ -86,6 +91,45 @@ __Description__: specify the color of the border around the text with option [te
 **Default value**: "black"
 
 **Sample**: `graphTitleBordersColor : "green"`
+
+**See also**: other options in this chapter.
+
+
+## [textType]BordersRadius
+
+
+__Description__: the corners of the borders can be rounded. To do this use option [textType]BordersRadius.
+
+**Chart types**: all.
+
+**Values**: positive integer or null value.
+
+**Default value**: 0
+
+**Sample**: `graphTitleBordersRadius : 3
+
+**See also**: other options in this chapter.
+
+
+## [textType]BordersSelection
+
+
+__Description__: By default, all borders are drawn (top, right, bottom and left lines of the border). To produce another effect (for instance, to underline something), you can change this behavior by changing the value of the option [textType]BordersSelection.
+
+**Chart types**: all.
+
+**Values**: Any integer between 0 and 15. 
+       1 is for the bottom line,
+       2 is for the left line,
+       4 is for the top line,
+       7 is for the right line.
+   If you specify 5 as value, top bottom line (=1) and the top line (=4) will be drawn : 1 + 4 =5.
+   By default , all lines are drawn ; The default value is 15 (=1+2+4+7)
+   A value of 1 will simply underline the [textType].
+
+**Default value**: 15
+
+**Sample**: `graphTitleBordersSelection : 5
 
 **See also**: other options in this chapter.
 
