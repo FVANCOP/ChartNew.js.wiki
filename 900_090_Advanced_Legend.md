@@ -10,6 +10,8 @@ Example :
 
 ENCORE A FAIRE !!!!!!!!!!!
 
+![example1](http://fvancop.github.io/ChartNew.js/Canvas/900_090_example1.png)<BR><BR>
+
 
 ## General considerations
 
@@ -17,11 +19,11 @@ In the core of ChartNew.js, two functions have been defined and are used to draw
 
 If no additional specifications are defined in the code of your program, the new drawLegend and measureLegend functions will behave similar to the functions included in the core of ChartNew.js : the same legend will be drawn.
 
-If you want to use the extended possibilities given by the add-ins, you have to specify a legend sections in your data.
+If you want to use the extended possibilities given by the add-ins, you have to specify a legend section in your data.
 
 Example : 
 
-
+![example2](http://fvancop.github.io/ChartNew.js/Canvas/900_090_example2.png)<BR><BR>
 
 
       var mydata = {
@@ -45,17 +47,9 @@ Example :
       		},
       		{
       			text : "title of the legend",
-      			textHPos : 2,
-      			textVPos : 1,
       			elementWidth: "titre1",
       			elementHeight : "titre1",
       			element : "shapeText",
-      			shape : "rectangle",
-      			shapeBordersWidth : 2,
-      			shapeBordersSelection : 1,
-      			shapeBorders : true,
-      			shapeBordersColor :  "black",
-      			shapeFillColor : "rgba(0,0,0,0)",
       			fontSize : 20,
       			fontStyle : "bold italic",
       			fontColor: "black"
@@ -92,6 +86,44 @@ Example :
       		}
       	]
       }
+
+We will now explain what you have to specify in the legend section !
+
+## Legend description
+
+A legend is a collection of elements; An element is composed of a shape and/or a text.
+
+In previous example, there are 3 elements : "Title of the legend" is the first one (this element has no shape associated), "First Element" and the green rectangle around is the second element; "Second element" and the red rectangle around is the third one. For each of those elements, there is a specification in the legend section in the data.
+
+Those 3 elements have to be positionned in the legend. In the example, two additionnal specifications are necessary : one for the title to specify that the title has to be centered and one after the title to force the display of the 2 other elements on another line. 2 additionnal specifications have been inserted in the legend section.
+
+So for the example, the legend section is composed of five specifications : one for each of the 3 elements and 2 for the positionning of those elements.
+
+The legend is described through a table composed of two types of elements : "shape and/or text" elements and "positionning" elements.
+
+
+     var mydata = {
+        labels : [...],
+        datasets : [...],
+        legend : [<element 1>,<element 2>,...,<element n>]
+     }
+ 
+
+  
+
+
+
+
+can be one of the following : 
+* A shape <B>and<B> a text
+* A shape
+* A text
+
+## legend section composition
+
+The legend section is a table composed of one or more elements.
+
+Each elements can have several variables  
 
 
 
