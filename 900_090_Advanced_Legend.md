@@ -139,39 +139,109 @@ In the next sections, we will explain the other variables.
 
 Each time you want to force the positionning of an element on the next line, you have to insert a "CR" element. 
 
-By default, (1) "shapeText" element are left aligned; (2) between two lines, there is a space of 5 points; (3) on a same line, each element are centered on the line; (4) there is no maximum number of element on a line.
+By default, (1) "shapeText" element are left aligned; (2) between two lines, there is a space of 5 points; (3) on a same line, each element are centered on the line; (4) the maximum number of element on a line is the value of config.maxLegendCols.
+
+When you want to change one of those default values, you have to add a variable in the "CR" element.
+
+Example :
+ 
+      {
+           element : "CR",
+           CRSpace : 10,
+           maxLegendCols : 2,
+           nextLineAlign : "center",
+           nextLineBaseline : "bottom"
+      }
 
 
+### CRSpace
 
-When you want to change one of those default values, you have to add variable in the "CR" element.
+To change the space between two lines, you have to specify the space in the variable "CRSpace". The new value will be applied for the subsequent part of the legend.
+
+Allowed value for variable CRSpace : any positive integer. 
+
+If the CRSpace variable is not specified in the "CR" element, the space between two lines remain unchanged.
+
+### maxLegendCols
+
+To change the maximum number of element that may be drawn on the subsequent lines, specify the maximum number of elements through variable maxLegendCols. The new value will be applied for the subsequent part of the legend.
+
+Allowed value for variable maxLegendCols : any positive integer. 
+
+If the maxLegendCols variable is not specified in the "CR" element, the value remain unchanged.
+
+### nextLineAlign
 
 To change the alignment of the "shapeText", you have to specify the alignment in the variable "nextLineAlign". The new alignment will be applied for the "shapeText" elements specified after the change.
 
 Allowed value for variable nextLineAlign : "left", "center", "right". 
 
+If the nextLineAlign variable is not specified in a "CR" element, the alignment remains unchanged.
+
+### nextLineBaseline
+
+To change the vertical alignment of the "shapeText", you have to specify the vertical alignment in the variable "nextLineBaseline". The new vertical alignment will be applied for the "shapeText" elements specified after the change.
+
+Allowed value for variable nextLineBaseline : "top", "center", "bottom". 
+
+If the nextLineBaseline variable is not specified in a "CR" element, the vertical alignment remains unchanged.
+
+
+## Variables for a shape and/or text element (element : "shapeText")
+
+The "shapeText" elements has 4 kinds of variables : (1) variables that describe the text, (2) variables that describe the shape, (3) variables that describe the relative position of text and the shape and (4) some other variables. 
+
+### variables that describe the text
+
+	text : "",
+	textPaddingX : 0,
+	textPaddingY : 0,
+////	textAlign : "left",             // not implemented - put text at a logic position;
+////	textBaseline : "bottom"		// not implemented - put text at a logic position;
+//	fontFamily: config.legendFontFamily,
+//	fontSize: config.legendFontSize,
+//	fontStyle: config.legendFontStyle,
+//	fontColor: config.legendFontColor
+
+
+### variables that describe the shape
+
+	shape : "",         // "line", "rectangle", "ellipse" ou "none"
+//	shapeHeight : config.legendFontSize,  // a string or an integer
+//	shapeWidth : config.legendBlockSize,  // a string or an integer 
+	markerShape : "",
+	markerCount : 1,        // number of marker to draw
+//	markerRadius : config.pointDotRadius,
+//	markerStrokeStyle : config.pointDotStrokeStyle,
+//	markerFillColor : config.defaultStrokeColor,
+//      markerLineWidth : config.pointDotStrokeWidth,
+	shapeBorders :   true,
+	shapePaddingX : 0,
+	shapePaddingY : 0,
+	shapeBordersRadius :  0,
+	shapeBordersSelection : 15,
+//	shapeBordersWidth : config.datasetStrokeWidth,
+//	shapeBordersStyle : config.datasetStrokeStyle,
+//	shapeBordersColor :  config.legendBordersColors,
+//	shapeFillColor : config.defaultFillColor,
 
 
 
+### variables that describe the relative position of the text and the shape
 
-  
+	textHPos : 4,           // 0 : text at the left of the shape, 1 : text in the shape and left aligned, 2 : text in the shape and centered,
+	                       // 3 : text in the shape and right aligned, 4 : text at the right of the shape,
+	textVPos : 2,          // 0 : text under the shape, 1 : text in the shape and bottom aligned, 2 : text in the shape and centered,
+	                       // 3 : text in the shape and top aligned, 4 : text over the shape,
+//	HspaceBetweenShapeAndText : config.legendSpaceBetweenBoxAndText,
+	VspaceBetweenShapeAndText : 5,
 
-  
+### other variables
 
-
-
-
-can be one of the following : 
-* A shape <B>and<B> a text
-* A shape
-* A text
-
-## legend section composition
-
-The legend section is a table composed of one or more elements.
-
-Each elements can have several variables  
-
-
+	spaceBefore : 5,
+	spaceAfter : 5,
+	elementWidth : "maxwidth",    //  a string or an integer
+	elementHeight : "maxheight",   //  a string or an integer
 
 
 
