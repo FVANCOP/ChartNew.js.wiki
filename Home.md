@@ -62,7 +62,7 @@
 * [[bootstrap|900_060_bootstrap_ChartNew.js]]
 * [[specialInChartData|900_070_SpecialInChartData.js]]
 * [[Hatch between two lines|900_080_hatch.js]]
-* [[Advanced_Legend|900_090_Advanced_Legend]]
+* [[Advanced Legend|900_090_Advanced_Legend]]
 
 
 
