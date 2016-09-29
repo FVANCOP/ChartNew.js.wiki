@@ -1,10 +1,14 @@
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_080_hatch.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
+# UNDER CONSTRUCTION - WILL BE AVAILABLE SOON !!!!!
+
 
 # Advanced Legend (Add-ins\drawLegend.js)
 
-In the core module of ChartNew.js, a "standard" legend can be drawn : very limited possibilities to format it. With this "Add-ins", you get lot of possibilities to draw a legend.
+## Introduction
+
+In the core module of ChartNew.js, a "standard" legend with very limited possibilites to format it can be drawn. With this "Add-ins", you get lot of possibilities to format the legend.
 
 Example : 
 
@@ -16,6 +20,9 @@ ENCORE A FAIRE !!!!!!!!!!!
 ## General considerations
 
 In the core of ChartNew.js, two functions have been defined and are used to draw the legend : drawLegend and measureLegend. In order to use this "Add-ins", you have to include it AFTER the ChartNew.js. This Add-ins, will replace those two functions by two new ones with more possibilites.
+
+     <SCRIPT src='../ChartNew.js'></script>
+     <SCRIPT src='../Add-ins/drawLegend.js'></script>
 
 If no additional specifications are defined in the code of your program, the new drawLegend and measureLegend functions will behave similar to the functions included in the core of ChartNew.js : the same legend will be drawn.
 
@@ -46,10 +53,10 @@ Example :
       			nextLineAlign : "center", 
       		},
       		{
+      			element : "shapeText",
       			text : "title of the legend",
       			elementWidth: "titre1",
       			elementHeight : "titre1",
-      			element : "shapeText",
       			fontSize : 20,
       			fontStyle : "bold italic",
       			fontColor: "black"
@@ -59,6 +66,7 @@ Example :
       			nextLineAlign : "center"
       		},
       		{
+      			element : "shapeText",
       			text : "First Element",
       			fontStyle : "bold",
       			fontColor: "black",
@@ -67,11 +75,11 @@ Example :
       			elementWidth: "width1",
       			elementHeight : "height1",
       			shapeWidth : "widthShape1",
-      			element : "shapeText",
       			shape : "rectangle",
       			shapeFillColor : "green"
       		},
       		{
+      			element : "shapeText",
       			text : "Second Element",
       			fontStyle : "bold",
       			fontColor: "black",
@@ -79,7 +87,6 @@ Example :
       			textHPos : 2,
       			elementWidth: "width1",
       			elementHeight : "height1",
-      			element : "shapeText",
       			shapeWidth : "widthShape1",
       			shape : "rectangle",
       			shapeFillColor : "red"
@@ -108,6 +115,12 @@ The legend is described through a table composed of two types of elements : "sha
         legend : [<element 1>,<element 2>,...,<element n>]
      }
  
+Each element in the legend section is a group of variable. One of these variable is "element" which describe the type of the element. The value of element has to be "shapeText" for an element associated to a "shape and/or text" element; "CR" for a positionning element.
+
+
+
+
+  
 
   
 
