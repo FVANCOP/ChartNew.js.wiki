@@ -450,6 +450,40 @@ The purpose of specifying a string as value is to have a legend that is well str
 
 The default value for elementWidth is the string "maxwidth" and for elementHeight, it is "maxheight".
 
+## Tip : How to underline a text in a legend ?
+
+If you want to put a title in your legend, it is possible to underline it !
+
+How to define an underlined title ?
+
+Put following as first element of your legend : 
+
+     legend : [
+	{
+		element:"CR",
+		nextLineAlign : "center", 
+	},
+	{
+                textHPos : 2,
+                textVPos : 2,
+		text : "title of the legend",
+		elementWidth: "titre1",
+		elementHeight : "titre1",
+		element : "shapeText",
+                shape : "rectangle",
+                shapeBorders : true,
+                shapeBordersSelection : 1,
+                shapeFillColor : "rgba(0,0,0,0)",
+		fontSize : 20,
+		fontStyle : "bold italic",
+		fontColor: "black"
+	},
+	{
+		element:"CR",
+                CRSpace : 10
+	},
+        (...)
+     ]
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_080_hatch.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_090_Advanced_Legend]]<BR>
