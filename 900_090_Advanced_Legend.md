@@ -485,5 +485,6 @@ Put following as first element of your legend :
         (...)
      ]
 
+![example4](http://fvancop.github.io/ChartNew.js/Canvas/900_090_example4.png)<BR><BR>
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_080_hatch.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_090_Advanced_Legend]]<BR>
