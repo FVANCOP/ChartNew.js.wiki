@@ -131,15 +131,15 @@ Each element in the legend section is a group of variable. One of these variable
              ]
       }
 
-It the variable element is not specificed, the default value for it is "shapeText".
+If the variable "element" is not specificed, the default value for it is "shapeText".
 
 In the next sections, we will explain the other variables.
 
 ## Variables for a positionning element (element : "CR")
 
-Each time you want to force the positionning of an element on the next line, you have to insert a "CR" element. 
+Each time you want to force the positionning of an element on the next line, you have to insert a "CR" element. Each time that a "CR" element is specified, the "shape and/or text" elements that follows will be drawn on another line. 
 
-By default, (1) "shapeText" element are left aligned; (2) between two lines, there is a space of 5 points; (3) on a same line, each element are centered on the line; (4) the maximum number of element on a line is the value of config.maxLegendCols.
+By default, (1) "shapeText" element are left aligned; (2) between two lines, there is a space of 5 points; (3) on a same line, each element are vertically centered on the line; (4) the maximum number of element on a line is the value of config.maxLegendCols (if not defined, the limit is the width of the chart).
 
 When you want to change one of those default values, you have to add a variable in the "CR" element.
 
@@ -152,7 +152,6 @@ Example :
            nextLineAlign : "center",
            nextLineBaseline : "bottom"
       }
-
 
 ### CRSpace
 
@@ -172,7 +171,7 @@ If the maxLegendCols variable is not specified in the "CR" element, the value re
 
 ### nextLineAlign
 
-To change the alignment of the "shapeText", you have to specify the alignment in the variable "nextLineAlign". The new alignment will be applied for the "shapeText" elements specified after the change.
+To change the alignment of the "shapeText" elements, you have to specify the alignment in the variable "nextLineAlign". The new alignment will be applied for the "shapeText" elements specified after the change.
 
 Allowed value for variable nextLineAlign : "left", "center", "right". 
 
@@ -193,37 +192,172 @@ The "shapeText" elements has 4 kinds of variables : (1) variables that describe 
 
 ### variables that describe the text
 
-	text : "",
-	textPaddingX : 0,
-	textPaddingY : 0,
-////	textAlign : "left",             // not implemented - put text at a logic position;
-////	textBaseline : "bottom"		// not implemented - put text at a logic position;
-//	fontFamily: config.legendFontFamily,
-//	fontSize: config.legendFontSize,
-//	fontStyle: config.legendFontStyle,
-//	fontColor: config.legendFontColor
+Example :
+ 
+      {
+           element : "shapeText",
+           text : "Text to be printed",
+           textPaddingX : -10,
+           textPaddingY : 5,
+           fontFamily : "'Arial'",
+           fontSize: config.legendFontSize,
+	   fontStyle: "bold italic",
+	   fontColor: "black"
+        
+      }
+
+
+
+#### text
+
+The most important variable is "text". In this variable, you specify the text that is to be associated to the "shapeText" element.
+
+Allowed value : any character string.
+
+If the text variable is not specified (or is an empty string), only the shape associated to the "shapeText" will be drawn. 
+
+
+#### textPaddingX
+
+The text will be positioned at a specific place (see textPosX and textPosY later on). With textPaddingX and textPaddingY, you can adjust the position of the text. textPaddingX to move horizontally the text; textPaddingY to move vertically the text.
+
+If not specified, both variable are initialized with 0.
+
+Allowed value : any positive or negative integer.
+
+
+#### fontFamily, fontSize, fontStyle and fontColor
+
+Through the variables fontFamily, fontSize, fontStyle and fontColor, you can specify the characteristic of the font.
+
+If not specified, the font will be the value defined in the options "config.legendFontFamily", "config.legendFontSize", "config.legendFontStyle" and "config.legendFontColorArial.
 
 
 ### variables that describe the shape
 
-	shape : "",         // "line", "rectangle", "ellipse" ou "none"
-//	shapeHeight : config.legendFontSize,  // a string or an integer
-//	shapeWidth : config.legendBlockSize,  // a string or an integer 
-	markerShape : "",
-	markerCount : 1,        // number of marker to draw
-//	markerRadius : config.pointDotRadius,
-//	markerStrokeStyle : config.pointDotStrokeStyle,
-//	markerFillColor : config.defaultStrokeColor,
-//      markerLineWidth : config.pointDotStrokeWidth,
+Example : 
+
+      {
+	shape : "line",
+	shapeHeight : 12,
+	shapeWidth : 50, 
+	markerShape : "square",
+	markerCount : 3,        // number of marker to draw
+	markerRadius : 2,
+	markerStrokeStyle : "solid",
+	markerFillColor : "green",
+        markerLineWidth : 1,
 	shapeBorders :   true,
-	shapePaddingX : 0,
-	shapePaddingY : 0,
-	shapeBordersRadius :  0,
+	shapeBordersRadius :  3,
 	shapeBordersSelection : 15,
-//	shapeBordersWidth : config.datasetStrokeWidth,
-//	shapeBordersStyle : config.datasetStrokeStyle,
-//	shapeBordersColor :  config.legendBordersColors,
-//	shapeFillColor : config.defaultFillColor,
+	shapeBordersWidth : c1,
+	shapeBordersStyle : "dashed",
+	shapeBordersColor :  "black",
+	shapeFillColor : "green",
+	shapePaddingX : 3,
+	shapePaddingY : -2,
+        (...)
+      }
+
+
+#### shape
+
+The most important variable is "shape". In this variable, you specify the shape that is to be associated to the "shapeText" element.
+
+In the current version, the allowed values are "rectangle", "line" or "ellipse" if you want to draw one of those 3 shape; Specify "none" if you only want to draw a text in the "shapeText" element.
+
+#### shapeHeight, shapeWidth
+
+With the shapeHeight and shapeWidth variables, you specify the size of the shape. For those variable you can specify a positive integer or ... a string variable.
+
+##### case 1: you specify a positive integer
+
+If you specify a positive integer and if the element has no text associated or a text displayed outside the shape (*), the shape will have the width/height specified. 
+
+If you specify a positive integer and if the element has a text associated (variable "text" not empty) and if the text is inside the shape (*), the shape will have the maximum value between the specified width/height and the text width/height.
+
+##### case 2 : you specify a string
+
+Example : 
+
+     legend : [
+         {   // element 1
+             shape : "rectangle",
+             shapeHeight : "height1",
+             shapeWidth : "width1",
+             (...)
+         },
+         {   // element 2
+             shape : "rectangle",
+             shapeHeight : "height1",
+             shapeWidth : "width2",
+             (...)
+         },
+         {   // element 3
+             shape : "rectangle",
+             shapeHeight : "height2",
+             shapeWidth : "width1",
+             (...)
+         },
+         {   // element 4
+             shape : "rectangle",
+             shapeHeight : "height2",
+             shapeWidth : "width2",
+             (...)
+         }
+    ]
+
+If you specify a string value for shapeHeight/shapeWidth, all legend elements of type "shapeText" having a shapeHeight/shapeWidth with the same string value, will have the same width/height.
+
+In our sample, the shape of elements 1 and 2 will have the same height; the shape of elements 3 and 4 will have the same height; the shape of elements 1 and 3 will have the same width; the shape of elements 2 and 4 will have the same width.
+
+What will be the width / height
+
+If the element has a text associated (variable "text" not empty) and if the text is inside the shape (*), the shape will have at least the width/height of the text.
+
+If the element has no text associated or if the text is ouside the shape, the shape will have at least the value of config.legendBlockSize as width / config.legendFontSize as height.
+
+The purpose of specifying a string as value is to have a legend that is well structured where all shapes have the same width/height.
+
+(*) the text is inside the shape if the variables textHPos <B>and</B> textVPos have a value of 1, 2 or 3.  
+
+#### markerShape, markerCount, markerRadius, markerStrokeStyle, markerFillColor, markerLineWidth
+
+Those variables applies only if the shape is "line".
+
+If the shape is a line, you can draw one or more markers on it. With the variable markerCount, you specify the number of markers that have to be drawn on the legend line.The other variables describes the marker him self. If markerShape is empty (default value), no markers are drawn on the line. See https://github.com/FVANCOP/ChartNew.js/wiki/100_070_Charts_Layout#markershape for more informations about markers.
+
+
+#### shapeFillColor
+
+Specify the fill color of the shape through the variable shapeFillColor.If not specified, the default value is specified by option config.defaultFillColor.
+shapeFillColor does not apply for lines. The color of the line is defined through the variable shapeBordersColor.
+
+
+#### shapeBorders, shapeBordersRadius, shapeBordersSelection, shapeBordersWidth, shapeBordersStyle, shapeBordersColor
+
+If you want to draw a border around the shape (does not apply for shape="line"), you have to set the variable shapeBorders to true ("true" is the  default value for shapeBorders). Through shapeBordersWidth, shapeBordersStyle, shapeBordersStyle, shapeBordersColor and shapeBordersSelection, you can specify the specifications of the border.  
+
+Allowed values : 
+
+shapeBorders : true or false;
+shapeBordersWidth : any positive integer;
+shapeBordersStyle : see https://github.com/FVANCOP/ChartNew.js/wiki/190_Stroke_Styles
+shapeBordersSelection : see [textType]BordersSelection in https://github.com/FVANCOP/ChartNew.js/wiki/100_130_Border_and_Background_Color-for-text
+shapeBordersColor : any valid color.
+
+Default value when not specified: 
+
+shapeBorders : true ;
+shapeBordersWidth : value defined in option config.datasetStrokeWidth;
+shapeBordersStyle : value defined in option config.datasetStrokeStyle;
+shapeBordersSelection : 15;
+shapeBordersColor : value defined in option config.legendBordersColors.
+
+
+#### shapePaddingX, shapePaddingY
+
+The shape will be positioned at a specific place (see textPosX and textPosY later on). With shapePaddingX and shapePaddingY, you can adjust the position of the shape. shapePaddingX to move horizontally the shape; shapePaddingY to move vertically the shape.
 
 
 
@@ -235,6 +369,8 @@ The "shapeText" elements has 4 kinds of variables : (1) variables that describe 
 	                       // 3 : text in the shape and top aligned, 4 : text over the shape,
 //	HspaceBetweenShapeAndText : config.legendSpaceBetweenBoxAndText,
 	VspaceBetweenShapeAndText : 5,
+
+
 
 ### other variables
 
