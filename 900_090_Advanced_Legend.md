@@ -319,6 +319,8 @@ If the element has no text associated or if the text is ouside the shape, the sh
 
 The purpose of specifying a string as value is to have a legend that is well structured where all shapes have the same width/height.
 
+The default value for shapeWidth is the value of option config.legendBlockSize; The default value for shapeWidth is the value of option config.legendFontSize.
+
 (*) the text is inside the shape if the variables textHPos <B>and</B> textVPos have a value of 1, 2 or 3.  
 
 #### markerShape, markerCount, markerRadius, markerStrokeStyle, markerFillColor, markerLineWidth
@@ -363,22 +365,90 @@ The shape will be positioned at a specific place (see textPosX and textPosY late
 
 ### variables that describe the relative position of the text and the shape
 
-	textHPos : 4,           // 0 : text at the left of the shape, 1 : text in the shape and left aligned, 2 : text in the shape and centered,
-	                       // 3 : text in the shape and right aligned, 4 : text at the right of the shape,
-	textVPos : 2,          // 0 : text under the shape, 1 : text in the shape and bottom aligned, 2 : text in the shape and centered,
-	                       // 3 : text in the shape and top aligned, 4 : text over the shape,
-//	HspaceBetweenShapeAndText : config.legendSpaceBetweenBoxAndText,
-	VspaceBetweenShapeAndText : 5,
+In the standard legend (delivered with the code of ChartNew.js), the text is always displayed at the right of a rectangle. With the drawLegend.js add-ins, you can set the text at another position.
 
+#### textHPos
+
+With textHPos, you specify the horizontal position of the text : 
+   0 : the text will be drawn at the left of the shape;
+   1 : the text will be drawn in the shape and aligned at the left of the shape;
+   2 : the text will be horizontally centered to the shape;
+   3 : the text will be drawn in the shape and aligned at the right of the shape;
+   4 : the text will be drawn at the right of the shape (this is the default value for textHPos)
+
+With textVPos, you specify the vertical position of the text : 
+   0 : the text will be drawn under the shape;
+   1 : the text will be drawn in the shape and aligned at the left of the shape;
+   2 : the text will be vertically centered to the shape (this is the default value for textVPos);
+   3 : the text will be drawn in the shape and aligned at the right of the shape;
+   4 : the text will be drawn over the shape 
+
+![example3](http://fvancop.github.io/ChartNew.js/Canvas/900_090_example3.png)<BR><BR>
+
+#### HspaceBetweenShapeAndText and VspaceBetweenShapeAndText 
+
+Between the text and the shape, you can specify the space (in point) through the variable HspaceBetweenShapeAndText for the horizontal space and the variable VspaceBetweenShapeAndText for the vertical space. 
+
+Allowed value : any positive integer
+
+The default value for HspaceBetweenShapeAndText is the value of option config.legendSpaceBetweenBoxAndText; For : For VspaceBetweenShapeAndText, the default value is 5.
 
 
 ### other variables
 
-	spaceBefore : 5,
-	spaceAfter : 5,
-	elementWidth : "maxwidth",    //  a string or an integer
-	elementHeight : "maxheight",   //  a string or an integer
+#### spaceBefore
 
+The space between two "shapeText" element is defined through the variable spaceBefore on the second element.
+
+#### elementWidth and elementHeight
+
+Such as what you did for the shape through the variable shapeWidth and shapeHeight, you can specify the width and height of the "shapeText" element.
+
+Similary, you can define a positive integer or a string.
+
+##### case 1: you specify a positive integer
+
+If you specify a positive integer, the element will have at least this size in point. If the shape and text of the element do not fit in this width/height, the width/height will be increased to fit at least the shape and text.
+
+
+##### case 2 : you specify a string
+
+Example : 
+
+     legend : [
+         {   // element 1
+             elementHeight : "height1",
+             elementWidth : "width1",
+             (...)
+         },
+         {   // element 2
+             elementHeight : "height1",
+             elementWidth : "width2",
+             (...)
+         },
+         {   // element 3
+             elementHeight : "height2",
+             elementWidth : "width1",
+             (...)
+         },
+         {   // element 4
+             elementHeight : "height2",
+             elementWidth : "width2",
+             (...)
+         }
+    ]
+
+If you specify a string value for elementHeight/elementWidth, all legend elements of type "shapeText" having a elementHeight/elementWidth with the same string value, will have the same width/height.
+
+In our sample, the element 1 and 2 will have the same height; the elements 3 and 4 will have the same height; the elements 1 and 3 will have the same width; the elements 2 and 4 will have the same width.
+
+What will be the width / height
+
+For each element, we compute the minimum width/height necessary to draw the text and/or shape element it contains; The width/height will be the maximum of those computed width/height.
+
+The purpose of specifying a string as value is to have a legend that is well structured where all elements have the same width/height.
+
+The default value for elementWidth is the string "maxwidth" and for elementHeight, it is "maxheight".
 
 
 
