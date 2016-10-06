@@ -1,8 +1,6 @@
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_080_hatch.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Table of content|Home]]<BR>
 
-# UNDER CONSTRUCTION - WILL BE AVAILABLE SOON !!!!!
-
 
 # Advanced Legend (Add-ins\drawLegend.js)
 
