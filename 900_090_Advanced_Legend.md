@@ -10,8 +10,6 @@ In the core module of ChartNew.js, a "standard" legend with very limited possibi
 
 Example : 
 
-ENCORE A FAIRE !!!!!!!!!!!
-
 ![example1](http://fvancop.github.io/ChartNew.js/Canvas/900_090_example1.png)<BR><BR>
 
 
