@@ -46,6 +46,7 @@
 * [segmentStrokeStyle](#segmentstrokestyle)
 * [segmentStrokeWidth](#segmentstrokewidth)
 * [startAngle](#startangle)
+* [showZeroValue](#showzerovalue)
 * [totalAmplitude](#totalamplitude)
 
 
@@ -767,6 +768,22 @@ __Description__ : each piece of chart in Pie/Doughnut/PolarArea charts are round
 **Sample** : segmentStrokeWidth : 1
 
 **See also** : segmentShowStroke, segmentStrokeColor
+
+
+## showZeroValue
+
+
+__Description__ : by default, a small var is displayed when the value is zero. By doing this, you can see an annotation even when the value is zero. If you don't want to see something for zero values, set option showZeroValue to false.
+
+**Chart types** : Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+
+**Values** : true or false
+
+**Default value** : true
+
+**Sample** : showZeroValue : false
+
+**See also** :
 
 
 ## startAngle
