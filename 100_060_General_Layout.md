@@ -9,20 +9,26 @@
 * [canvasBordersStyle](#canvasbordersstyle)
 * [canvasBordersWidth](#canvasborderswidth)
 * [footNote](#footnote)
+* [footNoteAlign](#footnotealign)
 * [footNoteFontColor](#footnotefontcolor)
 * [footNoteFontFamily](#footnotefontfamily)
 * [footNoteFontSize](#footnotefontsize)
 * [footNoteFontStyle](#footnotefontstyle)
+* [footNoteShift](#footnoteshift)
 * [graphSubTitle](#graphsubtitle)
+* [graphSubTitleAlign](#graphsubtitlealign)
 * [graphSubTitleFontColor](#graphsubtitlefontcolor)
 * [graphSubTitleFontFamily](#graphsubtitlefontfamily)
 * [graphSubTitleFontSize](#graphsubtitlefontsize)
 * [graphSubTitleFontStyle](#graphsubtitlefontstyle)
+* [graphSubTitleShift](#graphsubtitleShift)
 * [graphTitle](#graphtitle)
+* [graphTitleAlign](#graphtitlealign)
 * [graphTitleFontColor](#graphtitlefontcolor)
 * [graphTitleFontFamily](#graphtitlefontfamily)
 * [graphTitleFontSize](#graphtitlefontsize)
 * [graphTitleFontStyle](#graphtitlefontstyle)
+* [graphTitleShift](#graphtitleshift)
 
 ## canvasBackgroundColor
 
@@ -120,6 +126,22 @@ __Description__ : sets  a color for the background of the canvas
 **See also** : graphTitle, graphSubTitle,footNoteFontColor, footNoteFontFamily, footNoteFontSize, footNoteFontStyle
 
 
+## footNoteAlign
+
+
+**Description**: by default, the footnote will be displayed at the center of the canvas. To put it on the right or on the left, change option footNoteAlign.
+
+**Chart types** : All
+
+**Values** : "center", "left", "right" 
+
+**Default value** : "center"
+
+**Sample** : `footNoteAlign : "left"`
+
+**See also** : footNoteShift
+
+
 ## footNoteFontColor
 
 
@@ -184,6 +206,22 @@ __Description__ : sets  a color for the background of the canvas
 **See also** : footNote,footNoteFontColor, footNoteFontFamily, footNoteFontSize
 
 
+## footNoteShift
+
+
+**Description**: when the foot note is not at the center (see option footNoteAlign) you can specify the amount of points to leave between the border and the sub-title through option footNoteShift.
+
+**Chart types** : All
+
+**Values** : any positive value
+
+**Default value** : 10
+
+**Sample** : footNoteShift: 25
+
+**See also** : footNoteAlign
+
+
 ## graphSubTitle
 
 
@@ -198,6 +236,22 @@ __Description__ : sets  a color for the background of the canvas
 **Sample** : `graphSubTitle : "text to be displayed as sub-title"`
 
 **See also** : footnote, graphTitle, graphSubTitleFontColor, graphSubTitleFontFamily, graphSubTitleFontSize, graphSubTitleFontStyle
+
+
+## graphSubTitleAlign
+
+
+**Description**: by default, the sub-Title will be displayed at the center of the canvas. To put it on the right or on the left, change option graphSubTitleAlign.
+
+**Chart types** : All
+
+**Values** : "center", "left", "right" 
+
+**Default value** : "center"
+
+**Sample** : `graphSubTitleAlign : "left"`
+
+**See also** : graphSubTitleShift
 
 
 ## graphSubTitleFontColor
@@ -264,6 +318,22 @@ __Description__ : sets  a color for the background of the canvas
 **See also** : graphSubTitle, graphSubTitleFontColor, graphSubTitleFontFamily, graphSubTitleFontSize
 
 
+## graphSubTitleShift
+
+
+**Description**: when the sub-title is not at the center (see option graphSubTitleAlign) you can specify the amount of points to leave between the border and the sub-title through option graphSubTitleShift.
+
+**Chart types** : All
+
+**Values** : any positive value
+
+**Default value** : 10
+
+**Sample** : graphSubTitleShift : 25
+
+**See also** : graphSubTitleAlign
+
+
 ## graphTitle
 
 
@@ -278,6 +348,22 @@ __Description__ : sets  a color for the background of the canvas
 **Sample** : `graphTitle : "text to be displayed as title"`
 
 **See also** : footnote, graphSubTitle, graphTitleFontColor, graphTitleFontFamily, graphTitleFontSize, graphTitleFontStyle
+
+
+## graphTitleAlign
+
+
+**Description**: by default, the title will be displayed at the center of the canvas. To put it on the right or on the left, change option graphTitleAlign.
+
+**Chart types** : All
+
+**Values** : "center", "left", "right" 
+
+**Default value** : "center"
+
+**Sample** : `graphTitleAlign : "left"`
+
+**See also** : graphTitleShift
 
 
 ## graphTitleFontColor
@@ -342,6 +428,22 @@ __Description__ : sets  a color for the background of the canvas
 **Sample** : `graphTitleFontStyle : "bold"`
 
 **See also** : graphTitle, graphTitleFontColor, graphTitleFontFamily, graphTitleFontSize, Chart Layout
+
+
+## graphTitleShift
+
+
+**Description**: when the title is not at the center (see option graphTitleAlign) you can specify the amount of points to leave between the border and the title through option graphTitleShift.
+
+**Chart types** : All
+
+**Values** : any positive value
+
+**Default value** : 10
+
+**Sample** : graphTitleShift : 25
+
+**See also** : graphTitleAlign
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_050_Format]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_070_Charts_Layout]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_060_General_Layout]]<BR>
