@@ -21,7 +21,7 @@
 * [graphSubTitleFontFamily](#graphsubtitlefontfamily)
 * [graphSubTitleFontSize](#graphsubtitlefontsize)
 * [graphSubTitleFontStyle](#graphsubtitlefontstyle)
-* [graphSubTitleShift](#graphsubtitleShift)
+* [graphSubTitleShift](#graphsubtitleshift)
 * [graphTitle](#graphtitle)
 * [graphTitleAlign](#graphtitlealign)
 * [graphTitleFontColor](#graphtitlefontcolor)
