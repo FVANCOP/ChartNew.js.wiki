@@ -124,7 +124,7 @@ For each piece of the chart, you can associate a text.
 
 In parameter "text", you can specify the text that has to be displayed. Specify text:"" if you don't want to display a text.<BR> 
 Example : text: "My own Text"<BR>
-Default value : "<<value>>".<BR>
+Default value : "<<>value<>>".<BR>
 Special values :<BR>
 If in the text, you specify "<<Value>>", this will be replaced by the value associated to the piece of chart.<BR>
 If in the text, you specify "<<Title>>", this will be replaced by the title associated to the piece of chart.<BR>
