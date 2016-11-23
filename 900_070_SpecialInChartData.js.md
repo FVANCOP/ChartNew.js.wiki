@@ -98,7 +98,7 @@ AFTER the specification of the data and the options for your chart and BEFORE th
 * parameter 3 : your options variable;
 * parameter 4 : the parameters for the specialInChartData (see method 1 in previous chapter).
 
-          pushInGraphData("Doughnut",mydata,myopt,{text: "<Title> (<Value>)",fontSize : 12,linkStrokeColorLine: "grey",piePaddingY :0.1, avoidOverwrite :true, imagePos: 1, imageLoad: image,link : "triangle"});
+          `pushInGraphData("Doughnut",mydata,myopt,{text: "<Title> (<Value>)",fontSize : 12,linkStrokeColorLine: "grey",piePaddingY :0.1, avoidOverwrite :true, imagePos: 1, imageLoad: image,link : "triangle"});`
 
 ### Global parameter
 
