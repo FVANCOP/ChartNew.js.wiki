@@ -122,12 +122,12 @@ In this part, we will list the parameters that can be specified for the "In Grap
 
 For each piece of the chart, you can associate a text. 
 
-In parameter "text", you can specify the text that has to be displayed. Specify text:"" if you don't want to display a text. 
-Example : text: "My own Text"
-Default value : "<value>".
-Special values : 
-If in the text, you specify "<value>", this will be replaced by the value associated to the piece of chart.
-If in the text, you specify "<title>", this will be replaced by the title associated to the piece of chart.
+In parameter "text", you can specify the text that has to be displayed. Specify text:"" if you don't want to display a text.<BR> 
+Example : text: "My own Text"<BR>
+Default value : "%<value/>".<BR>
+Special values :<BR>
+If in the text, you specify "<Value>", this will be replaced by the value associated to the piece of chart.<BR>
+If in the text, you specify "<Title>", this will be replaced by the title associated to the piece of chart.<BR>
 
 The text can be caracterized with the parameters fontColor (default value "black"), fontStyle (default value "normal", fontSise (default value 25) and the fontFamily (default value "'Arial'").
   
