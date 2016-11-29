@@ -6,6 +6,8 @@
 
 With option inGraphDataShow, you can display information inside the chart (see https://github.com/FVANCOP/ChartNew.js/wiki/100_080_In_Graph_Data) . With the add-ins "specialInChartData.js", you can display the information in a more sophisticated way compared to the information displayed with option inGraphDataShow.
 
+THIS ADD-INS IS ONLY IMPLEMENTED FOR PIE AND DOUGHNUT CHARTS. NOT FOR OTHER CHARTS.
+
 Examples : see Samples\specialInChartData_example.html
 
 ![example1](http://fvancop.github.io/ChartNew.js/Canvas/900_070_line.png)<BR><BR>
