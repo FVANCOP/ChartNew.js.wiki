@@ -5,6 +5,7 @@
 The chart can be displayed through an animation : the chart appears evolutively through an animation of a couple of seconds. Options in this page are all associated to the animation.
 
 ## Contents
+* [alwaysRunFunctionAtCompletion](#alwaysrunfunctionatcompletion)
 * [animateRotate](#animaterotate)
 * [animateScale](#animatescale)
 * [animation](#animation)
@@ -23,6 +24,22 @@ The chart can be displayed through an animation : the chart appears evolutively 
 * [AnimationStopValue](#animationstopvalue)
 * [dynamicDisplay](#dynamicdisplay)
 * [onAnimationComplete](#onanimationcomplete)
+
+
+## alwaysRunFunctionAtCompletion
+
+
+__Description__ : when animation is completed (or when the chart is drawn when there is no animation), a function can be called (see [onAnimationComplete](#onanimationcomplete) ). By default, the function is not executed when the chart is redrawn (because it is resized for instance). With option "alwaysRunFunctionAtCompletion", you can change the behavior so that the function is executed each time the chart is redrawn.
+
+**chart types** : all
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : `alwaysRunFunctionAtCompletion : true`
+
+**See also** : [onAnimationComplete](#onanimationcomplete)
 
 
 ## animateRotate
