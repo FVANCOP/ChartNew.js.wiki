@@ -45,9 +45,9 @@ When the chart is completely drawn, points is equal to the number of points draw
 Those variables are initialised at the end of the animation.
 
 
-For an example, check Samples\testChartIsDrawn.html
+For an example, check Samples/testChartIsDrawn.html
 
- 
+ http://fvancop.github.io/ChartNew.js/Samples/testChartIsDrawn.html<BR>
 
 
 [[Previous Chapter|070.Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|070_040_Radar]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|080_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|075_Return_value]]<BR>
