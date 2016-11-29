@@ -49,5 +49,7 @@ For an example, check Samples/testChartIsDrawn.html
 
  http://fvancop.github.io/ChartNew.js/Samples/testChartIsDrawn.html<BR>
 
+In this sample, if you reduce the size of the window browser, when sufficienltly small, the second chart is not drawn. At that time you will see that the variable "all_drawn" is set to false.
+
 
 [[Previous Chapter|070.Data_structure]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|070_040_Radar]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|080_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|075_Return_value]]<BR>
