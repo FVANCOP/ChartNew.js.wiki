@@ -24,9 +24,10 @@ Playing with the highLightSet option, you can specify additional characteristics
 <BR>
 First of all, you have to define the "general" highligthing options. For instance, you can set the default value that you have for the highLighting (see https://github.com/FVANCOP/ChartNew.js/wiki/100_25_highLight#highlightset ). If you do this, the highlighting will be as defined by default with the additional black arrow.<BR>
 <BR>
-Two different highlighting layout have been defined through the shapesInChartjs add-ins : <BR>
+Three different highlighting layouts have been defined through the shapesInChartjs add-ins : <BR>
 The first one is the "arrow". This is the default and can be used for all chart type. With this layout, an arrow will point to the highLighted element. <BR>
 The seconde one is the "ellipse". This can be used for Line, Radar, Bar, StackedBar, HorizontalBar and HorizontalStackeBar charts. With this second layout, the highlighted element will be sourrounded by an ellipse.<BR>
+The Third one is the "rectangle". This can be used for Line, Bar, StackedBar, HorizontalBar and HorizontalStackeBar charts. With this third layout, the highlighted element will be sourrounded by a rectangle (for this third one, you should preferably use option endDrawScaleFunction : addIns_HighLight_endDraw so that the rectangle is displayed in the background).<BR>
 <BR>
 You can select the layout by setting the option "addIns_shape" in the highLightSet option. Specify "arrow" or "ellipse".<BR>
 
@@ -46,6 +47,15 @@ Example 2 : <BR>
 	               },
 	highLightRerunEndFunction : true,
 	onAnimationComplete : addIns_highLight,
+
+Example 3 : <BR>
+
+	highLight : true,
+	highLightSet : { addIns_shape : "RECTANGLE", addIns_strokeColor : "black", addIns_fillColor : "rgba(200,220,230,0.5)" 
+	               },
+	highLightRerunEndFunction : true,
+	endDrawScaleFunction : addIns_HighLight_endDraw,
+
 
 
 Without any additional option, the arrow or the ellipse will be displayed with the default options associated to this shape in the shapesInChart.js add-ins. If you want to change any of the default option associated to a shape, you have to specify the option "addIns_<name of the option to change>".<BR>
