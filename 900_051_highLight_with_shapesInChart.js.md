@@ -7,13 +7,16 @@
 Some very special highlighting have been written. Those special highlightings have been written with the usage of the shapesInChart.js add-ins.
 
 If you want to use them, you have to include the Add-ins/shapesInChart.js add-ins and to specify those three options : <BR>
-        highLight : true<BR>
-        highLightRerunEndFunction : true<BR>
-        onAnimationComplete : addIns_highLight<BR>
+    1.    highLight : true<BR>
+    2.    highLightRerunEndFunction : true<BR>
+    3.    onAnimationComplete : addIns_highLight<BR> 
+       or <BR>
+          endDrawScaleFunction : addIns_HighLight_endDraw<BR>
 <BR>
-Two samples are available :<BR> 
+Three samples are available :<BR> 
       http://fvancop.github.io/ChartNew.js/Samples/highLight3.html<BR>
       http://fvancop.github.io/ChartNew.js/Samples/highLight4.html<BR>
+      http://fvancop.github.io/ChartNew.js/Samples/highLight5.html<BR>
 
 If you specify those options without additional options, you will get a simple black arrow that points to the highlighted element in the chart. This is the default.<BR>
 <BR>
