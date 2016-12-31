@@ -20,7 +20,7 @@ If you want to use the annotate.js add-ins, you have to insert it <B><U>AFTER</B
 ###annotatePaddingX/annotatePaddingY
 
 Description : Through the options annotatePaddingX and annotatePaddingY, you can specify a offset value in pixels for the annotate. A positive value for annotatePaddingX will offset the annotate on the right. A positive value for annotatePaddingY will offset the annotate to the bottom.
-By defautl, if no annotate position options is specified, the annotate is displayed next to the mouse cursor. The offset between the mouse and the annotate is specified through the annotatePaddingX and annotatePaddingY wich have, by default, a non null value.
+By default, if no annotate position options is specified, the annotate is displayed next to the mouse cursor. The offset between the mouse and the annotate is specified through the annotatePaddingX and annotatePaddingY wich have, by default, a non null value.
  
 Chart Type : All charts
 
@@ -28,23 +28,33 @@ Values : any integer
 
 Default value : 10
 
-###annotatePaddingY
-Description : 
-Chart Type : All charts
-Values : any integer  
-Default value : 10
+
 
 ###annotatePositionAngle
-Description : 
+
+Description : For all "circular" charts, you can specify at which angular position in the annotate has to be displayed. It can be displayed at the center of the angle ("center" or "middle"), at the start of the angle ("start"), at the end of the angle ("end") or at the mouse position ("atMousePosition").   
+
 Chart Type : Pie, Doughnut, PolarArea
+
 Values : "center", "middle", "start", "end", "atMousePosition".  
+
 Default value : "atMousePosition"
 
+![annotatepositionangle](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositionangle.png)<BR><BR>
+
+
 ###annotatePositionRadius
+
 Description : 
+
 Chart Type : Pie, Doughnut, PolarArea, Radar
+
 Values : "out", "Xout", "MXout", "in", "Xin", "MXin", "center", "middle", "Lcenter", "Lmiddle", "MXcenter"," MXmiddle".  
+
 Default value : "atMousePosition"
+
+![annotatepositionradius](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositionradius.png)<BR><BR>
+
 
 ###annotatePositionY
 Description : 
@@ -88,6 +98,6 @@ Allowed value for the annotateClassName option : "TopCenter", "TopRight", "Right
         var options={ annotateClassName:"BottomCenter"; }
 
 
-![example4](http://fvancop.github.io/ChartNew.js/Canvas/900_090_example4.png)<BR><BR>
+![example4](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositionradius.png)<BR><BR>
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_090_Advanced_Legend]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_100_Annotate_add-ins]]<BR>
