@@ -8,7 +8,7 @@ UNDER CONSTRUCTION !!!!!
 
 ## Introduction
 
-By default, annotates are displayed next to the mouse cursor. With the annotate.js add-ins, it is possible to display the annotate at other places : in the middle, on top, at the bottom, on a specific place in the chart, etc... It is also possible to display annotates with special shapes : a bubble, a rectangle with an arrow, ...
+By default, annotates are displayed next to the mouse cursor. With the annotate.js add-ins, it is possible to display the annotate at other places : in the middle, on top, at the bottom, on a specific place in the chart, etc... It is also possible to display annotates with special shapes (instead of the standard rectangle) : a bubble, a rectangle with an arrow, ...
 
 
 ## How to implement
@@ -57,11 +57,21 @@ Default value : "atMousePosition"
 
 ## Shape of the annotate
 
+The shape of the annotate is not specified through an option : the shape of the annotate has to be the same for all charts in a page : if you have more than a chart in a page, you cannot specify that the shape for one chart is different to the shape of other charts in the page. The shape of the annotates is specified throught the global variable "annotate_shape".
+
 ### Bubble shape
+
+To set the shape of the annotate to a bubble, set the value of annotate_shape to 'bubble_tooltip'.
+
+        var annotate_shape='bubble_tooltip';
+
+Bubble annotates are always displayed next to the mouse; You cannot place bubble annotates at other place through the options specified in previous chapter. 
 
 ### Arrow shape
 
+By default, the shape of the annotate is a simple rectangle. If you want, ChartNew.js can add an arrow in the direction of the piece that is associated to the annotate. In ordre to get this result, you have to set the variable annotate_shape to the value 'ARROW'.
 
+        var annotate_shape='ARROW'; 
 
 
 
