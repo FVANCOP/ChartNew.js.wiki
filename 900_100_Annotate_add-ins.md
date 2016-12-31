@@ -73,6 +73,14 @@ By default, the shape of the annotate is a simple rectangle. If you want, ChartN
 
         var annotate_shape='ARROW'; 
 
+The position of the arrow in the shape is computed by an algorithm and vary according the position of the annotate and the piece that is related to the annotate.. 
+
+If you want, you can force the arrow to be always at the same place on the annotate. To do this specify the arrow position in the config option annotateClassName.
+
+Allowed value for the annotateClassName option : "TopCenter", "TopRight", "RightTop", "RightCenter", "RightBottom", "BottomRight", "BottomCenter", "BottomLeft", "LeftBottom", "LeftCenter", "LeftTop" or "TopLeft" (options are listed according to the direction of a clock).   
+
+        var annotate_shape='ARROW'; 
+        var options={ annotateClassName:"BottomCenter"; }
 
 
 ![example4](http://fvancop.github.io/ChartNew.js/Canvas/900_090_example4.png)<BR><BR>
