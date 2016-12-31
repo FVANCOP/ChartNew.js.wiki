@@ -17,10 +17,15 @@ If you want to use the annotate.js add-ins, you have to insert it <B><U>AFTER</B
 
 ## Additional options for specifying the location of the annotates 
 
-###annotatePaddingX
-Description : 
+###annotatePaddingX/annotatePaddingY
+
+Description : Through the options annotatePaddingX and annotatePaddingY, you can specify a offset value in pixels for the annotate. A positive value for annotatePaddingX will offset the annotate on the right. A positive value for annotatePaddingY will offset the annotate to the bottom.
+By defautl, if no annotate position options is specified, the annotate is displayed next to the mouse cursor. The offset between the mouse and the annotate is specified through the annotatePaddingX and annotatePaddingY wich have, by default, a non null value.
+ 
 Chart Type : All charts
+
 Values : any integer  
+
 Default value : 10
 
 ###annotatePaddingY
