@@ -13,20 +13,20 @@ By default, annotates are displayed next to the mouse cursor. With the annotate.
 
 ## How to implement
 
-If you want to use the annotate.js add-ins, you have to insert it <B><U>AFTER<B><U> the ChartNew.js module (annotate.js replaces some functions from ChartNew.js). The specification about where the annotates have to be displayed is done through new options that are only working when then annotate.js module is used - See chapter "Additional options for specifying the location of the annotates. If you want to use another shape for the annotate (something else than the normal rectangle), it is explained in the chapter "Shape of the annotate".
+If you want to use the annotate.js add-ins, you have to insert it <B><U>AFTER</B></U> the ChartNew.js module (annotate.js replaces some functions from ChartNew.js). The specification about where the annotates have to be displayed is done through new options that are only working when then annotate.js module is used - See chapter "Additional options for specifying the location of the annotates. If you want to use another shape for the annotate (something else than the normal rectangle), it is explained in the chapter "Shape of the annotate".
 
 ## Additional options for specifying the location of the annotates 
 
 ###annotatePaddingX
 ####Description : 
-####Chart Type : Pie, Doughnut, PolarArea
-####Values : "center", "middle", "start", "end", "atMousePosition".  
+####Chart Type : All charts
+####Values : any integer  
 ####default value : 10
 
 ###annotatePaddingY
 ####Description : 
-####Chart Type : Pie, Doughnut, PolarArea
-####Values : "center", "middle", "start", "end", "atMousePosition".  
+####Chart Type : All charts
+####Values : any integer  
 ####default value : 10
 
 ###annotatePositionAngle
@@ -37,20 +37,20 @@ If you want to use the annotate.js add-ins, you have to insert it <B><U>AFTER<B>
 
 ###annotatePositionRadius
 ####Description : 
-####Chart Type : Pie, Doughnut, PolarArea
-####Values : "center", "middle", "start", "end", "atMousePosition".  
+####Chart Type : Pie, Doughnut, PolarArea, Radar
+####Values : "out", "Xout", "MXout", "in", "Xin", "MXin", "center", "middle", "Lcenter", "Lmiddle", "MXcenter"," MXmiddle".  
 ####default value : "atMousePosition"
 
 ###annotatePositionY
 ####Description : 
-####Chart Type : Pie, Doughnut, PolarArea
-####Values : "center", "middle", "start", "end", "atMousePosition".  
+####Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+####Values : "top", "Stop", "Xtop", "SXtop", "MXtop", "LXtop", "bottom", "Sbottom", "Xbottom", "SXbottom", "MXbottom", "LXbottom", "center", "middle", "Xcenter", "Xmiddle"  
 ####default value : "atMousePosition"
 
 ###annotatePositionX
 ####Description : 
-####Chart Type : Pie, Doughnut, PolarArea
-####Values : "center", "middle", "start", "end", "atMousePosition".  
+####Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+####Values : "right", "Sright", "Xright", "MXright", "SXright", "left", "Sleft", "Xleft", "MXleft", "SXleft", "center", "middle", "Xcenter", "Xmiddle".  
 ####default value : "atMousePosition"
 
 
