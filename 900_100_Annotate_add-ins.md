@@ -18,40 +18,40 @@ If you want to use the annotate.js add-ins, you have to insert it <B><U>AFTER</B
 ## Additional options for specifying the location of the annotates 
 
 ###annotatePaddingX
-####Description : 
-####Chart Type : All charts
-####Values : any integer  
-####default value : 10
+Description : 
+Chart Type : All charts
+Values : any integer  
+Default value : 10
 
 ###annotatePaddingY
-####Description : 
-####Chart Type : All charts
-####Values : any integer  
-####default value : 10
+Description : 
+Chart Type : All charts
+Values : any integer  
+Default value : 10
 
 ###annotatePositionAngle
-####Description : 
-####Chart Type : Pie, Doughnut, PolarArea
-####Values : "center", "middle", "start", "end", "atMousePosition".  
-####default value : "atMousePosition"
+Description : 
+Chart Type : Pie, Doughnut, PolarArea
+Values : "center", "middle", "start", "end", "atMousePosition".  
+Default value : "atMousePosition"
 
 ###annotatePositionRadius
-####Description : 
-####Chart Type : Pie, Doughnut, PolarArea, Radar
-####Values : "out", "Xout", "MXout", "in", "Xin", "MXin", "center", "middle", "Lcenter", "Lmiddle", "MXcenter"," MXmiddle".  
-####default value : "atMousePosition"
+Description : 
+Chart Type : Pie, Doughnut, PolarArea, Radar
+Values : "out", "Xout", "MXout", "in", "Xin", "MXin", "center", "middle", "Lcenter", "Lmiddle", "MXcenter"," MXmiddle".  
+Default value : "atMousePosition"
 
 ###annotatePositionY
-####Description : 
-####Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
-####Values : "top", "Stop", "Xtop", "SXtop", "MXtop", "LXtop", "bottom", "Sbottom", "Xbottom", "SXbottom", "MXbottom", "LXbottom", "center", "middle", "Xcenter", "Xmiddle"  
-####default value : "atMousePosition"
+Description : 
+Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+Values : "top", "Stop", "Xtop", "SXtop", "MXtop", "LXtop", "bottom", "Sbottom", "Xbottom", "SXbottom", "MXbottom",  "Xbottom", "center", "middle", "Xcenter", "Xmiddle" or an integer or a string with an integer followed by "%". 
+Default value : "atMousePosition"
 
 ###annotatePositionX
-####Description : 
-####Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
-####Values : "right", "Sright", "Xright", "MXright", "SXright", "left", "Sleft", "Xleft", "MXleft", "SXleft", "center", "middle", "Xcenter", "Xmiddle".  
-####default value : "atMousePosition"
+Description : 
+Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+Values : "right", "Sright", "Xright", "MXright", "SXright", "left", "Sleft", "Xleft", "MXleft", "SXleft", "center", " "middle", "Xcenter", "Xmiddle" or an integer or a string with an integer followed by "%".  
+Default value : "atMousePosition"
 
 
 
