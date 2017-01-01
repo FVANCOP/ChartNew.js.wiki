@@ -107,7 +107,7 @@ Values : "right", "Sright", "Xright", "MXright", "SXright", "left", "Sleft", "Xl
 
 Default value : "atMousePosition"
 
-![annotatepositiony](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositionx.png)<BR><BR>
+![annotatepositionx](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositionx.png)<BR><BR>
 
 
 ## Shape of the annotate
