@@ -30,6 +30,19 @@ Default value : 10
 
 
 
+###annotatePaddingAngle/annotatePaddingRadius
+
+Description : Through the options annotatePaddingAngle and annotatePaddingRadius, you can specify a offset value in degrees/pixels for the annotate. A positive value for annotatePaddingAngle will offset the annotate in dregrees (clockwise). A positive value for annotatePaddingRadius will offset the annotate to the external part of the chart.
+By default, if no annotate position options is specified, the annotate is displayed next to the mouse cursor. 
+ 
+Chart Type : Pie, Doughnut, PolarArea.
+
+Values : any integer  
+
+Default value : 0
+
+
+
 ###annotatePositionAngle
 
 Description : For all "circular" charts, you can specify at which angular position in the annotate has to be displayed. It can be displayed at the center of the angle ("center" or "middle"), at the start of the angle ("start"), at the end of the angle ("end") or at the mouse position ("atMousePosition").   
@@ -45,11 +58,13 @@ Default value : "atMousePosition"
 
 ###annotatePositionRadius
 
-Description : 
+Description : For all "circular" charts, you can specify at which radius position the annotate has to be displayed. It can be displayed at the center of the radius ("center" or "middle"), at the start of the radius ("in"), at the end of the radius ("out") or at the mouse position ("atMousePosition").
+You can also set the annotate at the most external position from all pieces ("Xout"), at the most internal position ("Xin") at the center of the most internal and the most external position ("MXcenter" or "MXmiddle").
+For group of data, you can set at the most internal position of the group ("Xin"), the most external position of the group ("Xout") or at the center of the group ("Lcenter" or "Lmiddle").   
 
 Chart Type : Pie, Doughnut, PolarArea, Radar
 
-Values : "out", "Xout", "MXout", "in", "Xin", "MXin", "center", "middle", "Lcenter", "Lmiddle", "MXcenter"," MXmiddle".  
+Values : "out", "Xout", "MXout", "in", "Xin", "MXin", "center", "middle", "Lcenter", "Lmiddle", "MXcenter"," MXmiddle", "atMousePosition"  
 
 Default value : "atMousePosition"
 
@@ -57,17 +72,38 @@ Default value : "atMousePosition"
 
 
 ###annotatePositionY
-Description : 
+
+Description : For all non "circular" charts, you can specify the position of the annotate on Y axis. 
+- It can be displayed at the center of the point/bar ("center" or "middle"), at the top of the point/bar ("top"), at the bottom of the point/bar ("bottom") or at the mouse position ("atMousePosition").
+- you can set the annotate at a specific location on the Y axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the Y axis, "0%" at the top and "100%" at the bottom).
+<U>For lines, Bar and StackedBar only:</U><BR>
+- If you have negative and positive values on your Y axis, you can have that the annotate is displayed over the point/bar for positive values and under the point/Bar for negative values by specifying "Stop". Similary, "Sbottom" will put the annotate under the point/bar for positive values and over the point/var for negative values .
+- You can also set the annotate at the maximum of all values ("MXtop"), at the minimum value ("MXbottom") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
+- For group of data, you can set the annotate at the maximum of the group ("Xtop") , the minimum ot the group ("Xbottom"). "SXbottom" and "SXtop" are also implemented.
+- For lines chart, "LXtop" and "LXbottom" are available : annotate are displayed respectively at the maximum value (resp. minimum value) of the line.
+
 Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+
 Values : "top", "Stop", "Xtop", "SXtop", "MXtop", "LXtop", "bottom", "Sbottom", "Xbottom", "SXbottom", "MXbottom",  "Xbottom", "center", "middle", "Xcenter", "Xmiddle" or an integer or a string with an integer followed by "%". 
+
 Default value : "atMousePosition"
+
 
 ###annotatePositionX
-Description : 
-Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
-Values : "right", "Sright", "Xright", "MXright", "SXright", "left", "Sleft", "Xleft", "MXleft", "SXleft", "center", " "middle", "Xcenter", "Xmiddle" or an integer or a string with an integer followed by "%".  
-Default value : "atMousePosition"
 
+Description : For all non "circular" charts, you can specify the position of the annotate on X axis. 
+- It can be displayed at the center of the point/bar ("center" or "middle"), at the right of the point/bar ("right"), at the left of the point/bar ("left") or at the mouse position ("atMousePosition").
+- you can set the annotate at a specific location on the X axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the X axis, "0%" at the left and "100%" at the right).
+<U>For HorizontalBar and HorizontalStackedBar only :</U><BR>
+- if you have negative and positive values on your X axis, you can have that the annotate is displayed at the right of the bar for positive values and at the left of the Bar for negative values by specifying "Sright". Similary, "Sleft" will put the annotate at the left of the bar for positive values and at the right of the bar for negative values ("Sleft").
+- You can also set the annotate at the maximum of all values ("MXright"), at the minimum value ("MXleft") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
+- For group of data, you can set the annotate at the maximum of the group ("Xright") , the minimum ot the group ("Xleft"). "SXright" and "SXleft" are also implemented.
+
+Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+
+Values : "right", "Sright", "Xright", "MXright", "SXright", "left", "Sleft", "Xleft", "MXleft", "SXleft", "center", " "middle", "Xcenter", "Xmiddle" or an integer or a string with an integer followed by "%".  
+
+Default value : "atMousePosition"
 
 
 ## Shape of the annotate
