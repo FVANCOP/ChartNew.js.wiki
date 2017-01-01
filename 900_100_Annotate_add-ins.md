@@ -75,7 +75,7 @@ Default value : "atMousePosition"
 
 Description : For all non "circular" charts, you can specify the position of the annotate on Y axis. 
 - It can be displayed at the center of the point/bar ("center" or "middle"), at the top of the point/bar ("top"), at the bottom of the point/bar ("bottom") or at the mouse position ("atMousePosition").
-- you can set the annotate at a specific location on the Y axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the Y axis, "0%" at the top and "100%" at the bottom).
+- you can set the annotate at a specific location on the Y axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the Y axis, "0%" at the top and "100%" at the bottom).<BR>
 <U>For lines, Bar and StackedBar only:</U><BR>
 - If you have negative and positive values on your Y axis, you can have that the annotate is displayed over the point/bar for positive values and under the point/Bar for negative values by specifying "Stop". Similary, "Sbottom" will put the annotate under the point/bar for positive values and over the point/var for negative values .
 - You can also set the annotate at the maximum of all values ("MXtop"), at the minimum value ("MXbottom") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
@@ -93,7 +93,7 @@ Default value : "atMousePosition"
 
 Description : For all non "circular" charts, you can specify the position of the annotate on X axis. 
 - It can be displayed at the center of the point/bar ("center" or "middle"), at the right of the point/bar ("right"), at the left of the point/bar ("left") or at the mouse position ("atMousePosition").
-- you can set the annotate at a specific location on the X axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the X axis, "0%" at the left and "100%" at the right).
+- you can set the annotate at a specific location on the X axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the X axis, "0%" at the left and "100%" at the right).<BR>
 <U>For HorizontalBar and HorizontalStackedBar only :</U><BR>
 - if you have negative and positive values on your X axis, you can have that the annotate is displayed at the right of the bar for positive values and at the left of the Bar for negative values by specifying "Sright". Similary, "Sleft" will put the annotate at the left of the bar for positive values and at the right of the bar for negative values ("Sleft").
 - You can also set the annotate at the maximum of all values ("MXright"), at the minimum value ("MXleft") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
