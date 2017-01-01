@@ -118,6 +118,9 @@ Default value : "atMousePosition"
 
 The shape of the annotate is not specified through an option : the shape of the annotate has to be the same for all charts in a page : if you have more than a chart in a page, you cannot specify that the shape for one chart is different to the shape of other charts in the page. The shape of the annotates is specified throught the global variable "annotate_shape".
 
+![annotatearrow](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotateshapes.png)<BR><BR>
+
+
 ### Bubble shape
 
 To set the shape of the annotate to a bubble, set the value of annotate_shape to 'bubble_tooltip'.
@@ -125,8 +128,6 @@ To set the shape of the annotate to a bubble, set the value of annotate_shape to
         var annotate_shape='bubble_tooltip';
 
 Bubble annotates are always displayed next to the mouse; You cannot place bubble annotates at other place through the options specified in previous chapter. 
-
-![annotatebubble](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatebubble.png)<BR><BR>
 
 ### Arrow shape
 
@@ -142,9 +143,6 @@ Allowed value for the annotateClassName option : "TopCenter", "TopRight", "Right
 
         var annotate_shape='ARROW'; 
         var options={ annotateClassName:"BottomCenter"; }
-
-
-![annotatearrow](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatearrow.png)<BR><BR>
 
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_090_Advanced_Legend]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_100_Annotate_add-ins]]<BR>
