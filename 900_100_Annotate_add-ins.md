@@ -80,7 +80,9 @@ Description : For all non "circular" charts, you can specify the position of the
 - If you have negative and positive values on your Y axis, you can have that the annotate is displayed over the point/bar for positive values and under the point/Bar for negative values by specifying "Stop". Similary, "Sbottom" will put the annotate under the point/bar for positive values and over the point/var for negative values .
 - You can also set the annotate at the maximum of all values ("MXtop"), at the minimum value ("MXbottom") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
 - For group of data, you can set the annotate at the maximum of the group ("Xtop") , the minimum ot the group ("Xbottom"). "SXbottom" and "SXtop" are also implemented.
-- For lines chart, "LXtop" and "LXbottom" are available : annotate are displayed respectively at the maximum value (resp. minimum value) of the line.
+- For lines chart, "LXtop" and "LXbottom" are available : annotate are displayed respectively at the maximum value (resp. minimum value) of the line.<BR><BR>
+<B><U>For HorizontalBar only:</U></B><BR>
+- You can also set the annotate at the center of all the bars of the group ("Xcenter" or "Xmiddle")
 
 Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
 
