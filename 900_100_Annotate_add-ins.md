@@ -75,8 +75,8 @@ Default value : "atMousePosition"
 
 Description : For all non "circular" charts, you can specify the position of the annotate on Y axis. 
 - It can be displayed at the center of the point/bar ("center" or "middle"), at the top of the point/bar ("top"), at the bottom of the point/bar ("bottom") or at the mouse position ("atMousePosition").
-- you can set the annotate at a specific location on the Y axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the Y axis, "0%" at the top and "100%" at the bottom).<BR>
-<U>For lines, Bar and StackedBar only:</U><BR>
+- you can set the annotate at a specific location on the Y axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the Y axis, "0%" at the top and "100%" at the bottom).<BR><BR>
+<B><U>For lines, Bar and StackedBar only:</U></B><BR>
 - If you have negative and positive values on your Y axis, you can have that the annotate is displayed over the point/bar for positive values and under the point/Bar for negative values by specifying "Stop". Similary, "Sbottom" will put the annotate under the point/bar for positive values and over the point/var for negative values .
 - You can also set the annotate at the maximum of all values ("MXtop"), at the minimum value ("MXbottom") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
 - For group of data, you can set the annotate at the maximum of the group ("Xtop") , the minimum ot the group ("Xbottom"). "SXbottom" and "SXtop" are also implemented.
@@ -88,13 +88,15 @@ Values : "top", "Stop", "Xtop", "SXtop", "MXtop", "LXtop", "bottom", "Sbottom", 
 
 Default value : "atMousePosition"
 
+![annotatepositiony](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositiony.png)<BR><BR>
+
 
 ###annotatePositionX
 
 Description : For all non "circular" charts, you can specify the position of the annotate on X axis. 
 - It can be displayed at the center of the point/bar ("center" or "middle"), at the right of the point/bar ("right"), at the left of the point/bar ("left") or at the mouse position ("atMousePosition").
-- you can set the annotate at a specific location on the X axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the X axis, "0%" at the left and "100%" at the right).<BR>
-<U>For HorizontalBar and HorizontalStackedBar only :</U><BR>
+- you can set the annotate at a specific location on the X axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the X axis, "0%" at the left and "100%" at the right).<BR><BR>
+<B><U>For HorizontalBar and HorizontalStackedBar only :</U></B><BR>
 - if you have negative and positive values on your X axis, you can have that the annotate is displayed at the right of the bar for positive values and at the left of the Bar for negative values by specifying "Sright". Similary, "Sleft" will put the annotate at the left of the bar for positive values and at the right of the bar for negative values ("Sleft").
 - You can also set the annotate at the maximum of all values ("MXright"), at the minimum value ("MXleft") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
 - For group of data, you can set the annotate at the maximum of the group ("Xright") , the minimum ot the group ("Xleft"). "SXright" and "SXleft" are also implemented.
@@ -104,6 +106,8 @@ Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
 Values : "right", "Sright", "Xright", "MXright", "SXright", "left", "Sleft", "Xleft", "MXleft", "SXleft", "center", " "middle", "Xcenter", "Xmiddle" or an integer or a string with an integer followed by "%".  
 
 Default value : "atMousePosition"
+
+![annotatepositiony](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositionx.png)<BR><BR>
 
 
 ## Shape of the annotate
@@ -117,6 +121,8 @@ To set the shape of the annotate to a bubble, set the value of annotate_shape to
         var annotate_shape='bubble_tooltip';
 
 Bubble annotates are always displayed next to the mouse; You cannot place bubble annotates at other place through the options specified in previous chapter. 
+
+![annotatebubble](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatebubble.png)<BR><BR>
 
 ### Arrow shape
 
@@ -134,6 +140,7 @@ Allowed value for the annotateClassName option : "TopCenter", "TopRight", "Right
         var options={ annotateClassName:"BottomCenter"; }
 
 
-![example4](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatepositionradius.png)<BR><BR>
+![annotatearrow](http://fvancop.github.io/ChartNew.js/Canvas/900_100_annotatearrow.png)<BR><BR>
+
 
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_090_Advanced_Legend]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_100_Annotate_add-ins]]<BR>
