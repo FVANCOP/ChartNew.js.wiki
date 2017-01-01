@@ -100,8 +100,10 @@ Description : For all non "circular" charts, you can specify the position of the
 - you can set the annotate at a specific location on the X axis by specifying a positive integer or a percentage of the chart (for instance "50%" will put the annotate at the middle of the X axis, "0%" at the left and "100%" at the right).<BR><BR>
 <B><U>For HorizontalBar and HorizontalStackedBar only :</U></B><BR>
 - if you have negative and positive values on your X axis, you can have that the annotate is displayed at the right of the bar for positive values and at the left of the Bar for negative values by specifying "Sright". Similary, "Sleft" will put the annotate at the left of the bar for positive values and at the right of the bar for negative values ("Sleft").
-- You can also set the annotate at the maximum of all values ("MXright"), at the minimum value ("MXleft") or at the center between the maximum and the minimum ("Xcenter" or "Xmiddle") .
-- For group of data, you can set the annotate at the maximum of the group ("Xright") , the minimum ot the group ("Xleft"). "SXright" and "SXleft" are also implemented.
+- You can also set the annotate at the maximum of all values ("MXright") or at the minimum value ("MXleft").
+- For group of data, you can set the annotate at the maximum of the group ("Xright") , the minimum ot the group ("Xleft"). "SXright" and "SXleft" are also implemented.<BR><BR>
+<B><U>For Bar only :</U></B><BR>
+- You can set the annotate at the center of the group ("Xcenter" or "Xmiddle") .
 
 Chart Type : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
 
