@@ -4,7 +4,6 @@
 
 # Annotate Add-ins (Add-ins\annotate.js)
 
-UNDER CONSTRUCTION !!!!!
 
 ## Introduction
 
