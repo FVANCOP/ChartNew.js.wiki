@@ -24,6 +24,8 @@
 * [defaultFillColor](#defaultfillcolor)
 * [defaultStrokeColor](#defaultstrokecolor)
 * [extrapolateMissingData](#extrapolatemissingdata)
+* [forceGraphMax](#forcegraphmax)
+* [forceGraphMin](#forcegraphmin)
 * [graphMax](#graphmax)
 * [graphMaximized](#graphmaximized)
 * [graphMin](#graphmin)
@@ -400,6 +402,38 @@ Description: When there are missing values in line charts, the not missing point
 Sample: extrapolateMissingData : false
 
 **See also** : https://github.com/FVANCOP/ChartNew.js/wiki/150_Missing_Values
+
+
+## forceGraphMax
+
+
+__Description__ : when option graphMax is specified, the maximum value of the Y axis is set by the value associated to graphMax even if the maximum value to be displayed is greater that this value. Is you set option forceGraphMax to false (default value is true), the maximum value of the axis will at least the value of graphMax but will be greater if the maximum of the value to be displayed is greater than graphMax. 
+
+**Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+
+**Values** : true or false
+
+**Default value** : true
+
+**Sample** : forceGraphMax : false
+
+**See also** : graphMax, forceGraphMin
+
+
+## forceGraphMin
+
+
+__Description__ : when option graphMin is specified, the minimum value of the Y axis is set by the value associated to graphMin even if the minimum value to be displayed is lower that this value. Is you set option forceGraphMin to false (default value is true), the minimum value of the axis will at most the value of graphMin but will be lower if the minimum of the value to be displayed is lower than graphMin. 
+
+**Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+
+**Values** : true or false
+
+**Default value** : true
+
+**Sample** : forceGraphMin : false
+
+**See also** : graphMin, forceGraphMax
 
 
 ## graphMax
