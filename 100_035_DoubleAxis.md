@@ -65,6 +65,7 @@ Options associated to the second axis :
 
 
 
+* [forceSecondScale](100_030_Axis#scaleoverlay)
 * [scaleOverlay2](100_030_Axis#scaleoverlay)
 * [scaleOverride2](100_030_Axis#scaleoverride)
 * [scaleStartValue2](100_030_Axis#scalestartvalue)
