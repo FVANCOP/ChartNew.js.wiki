@@ -63,9 +63,11 @@ Attention : the second Y Axis will only be displayed if the option yAxisRight is
 Several options are associated to the second axis; There will not be described here. For a description of them see the corresponding options on the primary axis (same name, without the '2' at the end).
 Options associated to the second axis : 
 
-
-
+* [forceGraphMax2](100_070_Charts_Layout#forcegraphmax)
+* [forceGraphMin2](100_070_Charts_Layout#forcegraphmin)
 * [forceSecondScale](#forcesecondscale)
+* [graphMax2](100_070_Charts_Layout#graphmax)
+* [graphMin2](100_070_Charts_Layout#graphmin)
 * [scaleOverlay2](100_030_Axis#scaleoverlay)
 * [scaleOverride2](100_030_Axis#scaleoverride)
 * [scaleStartValue2](100_030_Axis#scalestartvalue)
