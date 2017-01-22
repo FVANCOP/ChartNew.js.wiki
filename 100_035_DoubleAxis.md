@@ -65,7 +65,7 @@ Options associated to the second axis :
 
 
 
-* [forceSecondScale](100_030_Axis#scaleoverlay)
+* [forceSecondScale](#forcesecondscale)
 * [scaleOverlay2](100_030_Axis#scaleoverlay)
 * [scaleOverride2](100_030_Axis#scaleoverride)
 * [scaleStartValue2](100_030_Axis#scalestartvalue)
@@ -75,8 +75,23 @@ Options associated to the second axis :
 * [yAxisUnit2](100_030_Axis#yaxisunit)
 * [xAxisLabel2](100_030_Axis#xaxislabel)
 
+* [yScaleLabelsMinimumWidth](#yscalelabelsminimumwidth)
 
 
+## forceSecondScale
+
+
+__Description__ : the second axis xAxis is computed on basis of the data associated to the seconde axis. If you don't have data associated to the second axis, the second axis will be identical to the first axis even if scaleOverride2 is set to true. If you want to force the second axis to be displayed according the "override" options, you have to set option forceSecondScale to true.
+
+**Chart types** : line, bar, stackedBar, horizontalBar, horizontalStackedBar
+
+**Values** : true or false
+
+**Default value** : false
+
+**Sample** : `forceSecondScale: true`
+
+**See also** : 
 
 
 
