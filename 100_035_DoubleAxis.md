@@ -81,7 +81,7 @@ Options associated to the second axis :
 ## forceSecondScale
 
 
-__Description__ : the second axis xAxis is computed on basis of the data associated to the seconde axis. If you don't have data associated to the second axis, the second axis will be identical to the first axis even if scaleOverride2 is set to true. If you want to force the second axis to be displayed according the "override" options, you have to set option forceSecondScale to true.
+__Description__ : the second axis Axis is computed on basis of the data associated to the second axis. If you don't have data associated to the second axis, the second axis will be identical to the first axis even if scaleOverride2 option is set to true. If you want to force the second axis to be displayed according the "override" options, you have to set option forceSecondScale to true.
 
 **Chart types** : line, bar, stackedBar, horizontalBar, horizontalStackedBar
 
