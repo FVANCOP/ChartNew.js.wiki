@@ -33,6 +33,16 @@ When the width is defined as a percentage of the container width, you probably w
 
 ## Style definitions outside the canvas definition
 
-Example : `<canvas id="mycanvas" height=250 style="width:50%"/>`
+Example : 
+      `<style>
+	#mycanvas {
+		width: 50%;
+	}
+       </style>
+     <canvas id="mycanvas" height=250/>`
+
+Such a definition is similar to define the width in a style inside the canvas definition.
+ 
+
 
 [[Previous Page|120_Template_variables]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|130_option_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|125_Canvas_dimensions]]<BR>
