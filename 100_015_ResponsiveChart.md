@@ -15,6 +15,7 @@ REMARK : this option is not working when multiple charts are draw in a single ca
 * [responsiveMinWidth](#responsiveminwidth)
 * [responsiveScaleContent](#responsivescalecontent)
 * [maintainAspectRatio](#maintainaspectratio)
+* [forceAspectRatio](#forcedaspectratio)
 
 ## responsive
 
@@ -137,6 +138,23 @@ __Description__ : when set to true, the ratio width/height is always kept. Other
 **Sample** : maintainAspectRatio : false
 
 **See also** : 
+
+
+##forcedAspectRatio
+
+
+__Description__ : The height of the canvas is specified through the height property of the canvas. if you want that the height is a percentage of the width, you can define it through option "forcedAspectRatio". 
+If you set option forcedAspectRatio to 1, the height of the chart will be same as the width. If you set forcedAspectRatio to "0.5", the height of the chart will be the half of the width. You can set forcedAspectRatio to any positive value that you want. A value of 0 means that the height of the chart is the height specified in the canvas definition.
+
+**Chart types** : All
+
+**Values** : any positive value
+
+**Default value** : 0
+
+**Sample** : forcedAspectRatio: 1
+
+**See also** : [[Canvas dimensions documentation|125_Canvas_dimensions]].
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_010_Animation]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_020_Annotations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_015_ResponsiveChart]]<BR>
