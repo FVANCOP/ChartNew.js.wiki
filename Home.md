@@ -45,14 +45,15 @@
 
 [[11. Templates|110_Templates]]<BR>
 [[12. Templates Variables|120_Template_variables]]<BR>
-[[13. Option functions|130_option_functions]]<BR>
-[[14. Standard Values for options|140_Standard_Values]]<BR>
-[[15. Missing Values|150_Missing_Values]]<BR>
-[[16. Line Break|160_Line_break]]<BR>
-[[17. Math functions|170_Math_functions]]<BR>
-[[18. Update Chart|180_Update_Chart]]<BR>
-[[19. Stroke Styles|190_Stroke_Styles]]<BR>
-[[20. Add-ins|900.Add ins]]<BR>
+[[13. Canvas dimensions|125_Canvas_dimensions]]<BR>
+[[14. Option functions|130_option_functions]]<BR>
+[[15. Standard Values for options|140_Standard_Values]]<BR>
+[[16. Missing Values|150_Missing_Values]]<BR>
+[[17. Line Break|160_Line_break]]<BR>
+[[18. Math functions|170_Math_functions]]<BR>
+[[19. Update Chart|180_Update_Chart]]<BR>
+[[20. Stroke Styles|190_Stroke_Styles]]<BR>
+[[21. Add-ins|900.Add ins]]<BR>
 * [[format.js|900_010_format.js]]
 * [[Stats.js|900_020_statistics]]
 * [[gradientColor.js|900_030_gradientColor.js]]
