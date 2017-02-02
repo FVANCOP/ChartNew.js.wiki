@@ -14,9 +14,11 @@ With the simplest method, you specify the dimensions in pixels.
 
 Example : `<canvas id="mycanvas" height=250 width=600/>`
 
-If the option "responsive" is set to true for the chart drawn in such canvas, the width of the chart will automatically fit the width of the container it belong (the width of the window if no container).
+With such a definition, if the option "responsive" is set to false (=default value for option responsive), the width of the chart will be the number of pixels as specified in the definition.
 
-By default, the height of the chart will be increased at the same scale than the width : if the width of the responsive chart is doubled, the height will also be doubled. This behavior is ensured by option "maintainAspectRatio" which has a default value of true. If you want to keep the height of the chart unchanged, set the value of option "maintainAspectRatio" to false.
+If the option "responsive" is set to true for the chart drawn in such canvas, the width of the chart will automatically fit the width of the container it belong (=the width of the window if no container).
+
+By default, the height of the chart will be increased at the same scale than the width : if the width of the responsive chart is doubled, the height will also be doubled. This behavior is ensured by option "maintainAspectRatio" which has a default value of true. If you want to keep the height of the chart unchanged (why not ?), set the value of option "maintainAspectRatio" to false.
 
 
 ## Style definition in canvas
@@ -42,7 +44,12 @@ Example :
      <canvas id="mycanvas" height=250/>`
 
 Such a definition is similar to define the width in a style inside the canvas definition.
- 
+
+## Conclusion
+
+There are several methods for specifying the dimensions of the canvas. Up to you to choose the most appropriate that you want.
+
+See also options defined in [[100_015_ResponsiveChart|100_015_ResponsiveChart]].
 
 
 [[Previous Page|120_Template_variables]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|130_option_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|125_Canvas_dimensions]]<BR>
