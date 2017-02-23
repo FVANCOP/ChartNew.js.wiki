@@ -361,7 +361,7 @@ __Description__ : specify the width of the lines with option datasetStrokeWidth
 
 Description: for some charts, you have to define the filling color. If you omit to specify a fillColor, thedefaultFillColor will be used.
 
-**Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar
+**Chart types** : line, Bubbles, bar, horizontalBar, stackeBar, horizontalStackedBar, radar
 
 **Values** : any valid color
 
@@ -409,7 +409,7 @@ Sample: extrapolateMissingData : false
 
 __Description__ : when option graphMax is specified, the maximum value of the Y axis is set by the value associated to graphMax even if the maximum value to be displayed is greater that this value. Is you set option forceGraphMax to false (default value is true), the maximum value of the axis will at least the value of graphMax but will be greater if the maximum of the value to be displayed is greater than graphMax. 
 
-**Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+**Chart types** : line, Bubbles, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
 **Values** : true or false
 
@@ -425,7 +425,7 @@ __Description__ : when option graphMax is specified, the maximum value of the Y 
 
 __Description__ : when option graphMin is specified, the minimum value of the Y axis is set by the value associated to graphMin even if the minimum value to be displayed is lower that this value. Is you set option forceGraphMin to false (default value is true), the minimum value of the axis will at most the value of graphMin but will be lower if the minimum of the value to be displayed is lower than graphMin. 
 
-**Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+**Chart types** : line, Bubbles, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
 **Values** : true or false
 
@@ -441,7 +441,7 @@ __Description__ : when option graphMin is specified, the minimum value of the Y 
 
 __Description__ : by default, the maximum value of the Y Axis is computed on basis of your data. You can forcethe maximum value with option graphMax.
 
-**Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+**Chart types** : line, Bubbles, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
 **Values** : any real value or [[an array or a function|085_option_array_func]]
 
@@ -458,7 +458,7 @@ __Description__ : by default, the maximum value of the Y Axis is computed on bas
 __Description__ : The chart part in radar charts is not maximized : it most of the case, it can be greater if it is not centered. With option graphMaximized, the chart is maximized (and not centered in the canvas). 
 For Line, Bar, StackedBar, HorizontalBar and StackedBar, the top and bottom of the chart are computed in order to be "round" values; In some cases, the top and bottom values are far-off the maximum and minimum data values. For those chart, you can reduce the lost space at the bottom (graphMaximized="bottom") or at the top (graphMaximized="top") or on both side (graphMaximized=true).
 
-**Chart types** : radar, line, bar, stackedBar, horizontalBar, horizontalStackedBar
+**Chart types** : radar, line, Bubbles, bar, stackedBar, horizontalBar, horizontalStackedBar
 
 **Values** : true, false, "bottom" or "top" ("bottom" and "top" are not valid for radar).
 
@@ -475,7 +475,7 @@ For Line, Bar, StackedBar, HorizontalBar and StackedBar, the top and bottom of t
 __Description__ : by default, the minimum value of the Y Axis is computed on basis of your data. You can force the minimum value with option graphMin.
 REMARK : By default, the minimum value is not forced to 0 in radar and polarArea (It was not the case in Nick’s version and has been kept so in these version). But I think that it should be set to 0 for those charts.
 
-**Chart types** : line, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
+**Chart types** : line, Bubbles, bar, horizontalBar, stackeBar, horizontalStackedBar, radar, polarArea
 
 **Values** : any real value or [[an array or a function|085_option_array_func]].
 
@@ -514,7 +514,7 @@ __Description__ : In line and radar charts, by default, a circle is displayed at
 ATTENTION : the option is used ONLY if makerShape is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - datasetstrokestyle - pointdotradius - pointstrokewidth]].
 
 
-**Chart types** : line, radar
+**Chart types** : line, Bubbles, radar
 
 **Values** : "diamon", "triangle", "square", "circle", "plus", "cross" or [[an array or a function|085_option_array_func]]
 
@@ -586,7 +586,7 @@ __Description__ : In line and radar charts, a circle is displayed at each (x,y) 
 ATTENTION : the option is used ONLY if pointDotRadius is not specified in the dataset himself - see [[Line datasets|070_010_Line#markershape - datasetstrokestyle - pointdotradius - pointstrokewidth]].
 .
 
-**Chart types** : line, radar
+**Chart types** : line, Bubbles, radar
 
 **Values** : any positive integer or [[an array or a function|085_option_array_func]]
 
@@ -605,7 +605,7 @@ ATTENTION : the option is used ONLY if pointDotRadius is not specified in the da
 __Description__ : In line and radar charts, a circle is displayed at each (x,y) value; specify the style of the line around the circle with option pointDotStrokeStyle.
 
 
-**Chart types** : line, radar
+**Chart types** : line, Bubbles, radar
 
 **Values** : [[any predefined value|190_Stroke_Styles]] or [[an array or a function|085_option_array_func]]
 
@@ -624,7 +624,7 @@ ATTENTION : the option is used ONLY if pointDotRadius is not specified in the da
 .
 
 
-**Chart types** : line, radar
+**Chart types** : line, Bubbles, radar
 
 **Values** : any positive integer or [[an array or a function|085_option_array_func]]
 
@@ -728,7 +728,7 @@ __Description__ : The labels on the X axis can be rotate. In following sample, t
 ![Line_5](http://fvancop.github.io/ChartNew.js/Canvas/100_070_Line_5.png)
 
 
-**Chart types** : line, bar, horizontalBar, stackedBar, horizontalStackedBar
+**Chart types** : line, Bubbles, bar, horizontalBar, stackedBar, horizontalStackedBar
 
 **Values** : any real value or “smart”. When value is “smart”, the labels are not rotate if there is space enough to display all labels horizontally; Otherwise, there are rotated with an angle of 45 or 90 degres.
 
