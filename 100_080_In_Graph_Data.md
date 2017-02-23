@@ -239,6 +239,89 @@ __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you 
 **See also** : 
 
 
+## In Graph (Chart) Data position for “Bubbles” chart
+
+
+![Line_2](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Line_2.png)
+ 
+
+Associated to each bubble, “in graph (chart) data” will be displayed. 
+First of all, through the options inGraphDataPaddingX and inGraphDataPaddingY, you specify a location in reference to the center of the bubble. This location will be called the “In Graph (Chart) Position”. This position is a pixel on your canvas.
+ 
+
+![Line_3](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Line_3.png)
+
+
+### inGraphDataPaddingX
+
+
+__Description__ : With option inGraphDataPaddingX, you can specify the space in pixel on the X axis between the border of the bubble and the “In Graph (Chart) Position”
+
+**Values** : any integer (positive or negative) or [[an array or a function|085_option_array_func]]
+
+**Default value** : 0 (<=> display at the center)
+
+**Sample** : `inGraphDataPaddingX : 6`
+
+**See also** : [inGraphDataPaddingY](#ingraphdatapaddingy)
+
+
+### inGraphDataPaddingY
+
+
+__Description__ : With option inGraphDataPaddingY, you can specify the space in pixel on the Y axis between the border of the bubbleand the “In Graph (Chart) Position”
+
+**Values** : any integer (positive or negative) or [[an array or a function|085_option_array_func]]
+
+**Default value** : 0 (<=> at the center of the bubble)
+
+**Sample** : `inGraphDataPaddingY : -6`
+
+**See also** : [inGraphDataPaddingX](#ingraphdatapaddingx)
+
+
+### inGraphDataRotate
+
+
+__Description__ : the “In graph (Chart) data” text can be rotated in the canvas. Use option inGraphDataRotate to specify the rotation angle.
+
+**Values** : any real value or [[an array or a function|085_option_array_func]]
+
+**Default value** : 0 ( no rotation)
+
+**Sample** : `inGraphDataRotate : 45`
+
+**See also** : 
+
+
+### inGraphDataAlign
+
+
+__Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph (Chart) Position”. Now with option inGraphDataAlign, you specify how to horizontally align the text to the “In Graph (Chart) Position”
+
+**Values** : "left", "center", "right" or [[an array or a function|085_option_array_func]]
+
+**Default value** : "center"
+
+**Sample** : `inGraphDataAlign : "center"`
+
+**See also** : 
+
+
+### inGraphDataVAlign
+
+
+__Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you determine the “In Graph (Chart) Position”. Now with option inGraphDataVAlign, you specify how to align vertically the text to the “In Graph (Chart) Position”
+
+**Values** : "top", "middle", "bottom" or [[an array or a function|085_option_array_func]]
+
+**Default value** : "middle"
+
+**Sample** : `inGraphDataVAlign : "middle"`
+
+**See also** : 
+
+
 ## In Graph (Chart) Data position for “Bar”/”HorizontalBar”/”StackedBar”/”HorizontalStackedBar” chart
 
 
