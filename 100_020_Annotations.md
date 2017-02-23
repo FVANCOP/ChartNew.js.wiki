@@ -317,9 +317,9 @@ __Description__ : Relocate the annotation if it exceeds the browser window.
 ## detectAnnotateOnFullLine
 
 
-__Description__ : For Line and Radar chart, you have to set the mouse around a point to display the annotation. If you prefer that the annotate is displayed when the mouse is on the "X-Axis" line, change option detectAnnotateOnFullLine to true (default value is false).
+__Description__ : For Line, Bubbles and Radar chart, you have to set the mouse around a point to display the annotation. If you prefer that the annotate is displayed when the mouse is on the "X-Axis" line, change option detectAnnotateOnFullLine to true (default value is false).
 
-**Chart types** : Line & Radar
+**Chart types** : Line, Bubbles, & Radar
 
 **Values** : true or false
 
@@ -333,9 +333,9 @@ __Description__ : For Line and Radar chart, you have to set the mouse around a p
 ## pointHitDetectionRadius
 
 
-__Description__ : For Line and Radar chart, you have to set the mouse around a point to display the annotation. The "pointHitDetectionRadius" option defines the radius (in pixels) around the points that determines the selection area.
+__Description__ : For Line, Bubbles and Radar chart, you have to set the mouse around a point to display the annotation. The "pointHitDetectionRadius" option defines the radius (in pixels) around the points that determines the selection area. For Bubbles, this value is the minimum value of the radius around the points that determines the selection area.
 
-**Chart types** : Line & Radar
+**Chart types** : Line, Bubbles & Radar
 
 **Values** : any positive integer
 
