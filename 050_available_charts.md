@@ -2,41 +2,45 @@
 
 # 4. Available chart types
 
-In current version, 9 chart types are available&nbsp;: 
+In current version, 10 chart types are available&nbsp;: 
 
 **1. [[Line|070_010_Line]]**                          
 
 ![Line](http://fvancop.github.io/ChartNew.js/Canvas/050_Line.png)
 
-**2. [[Bar|070_020_Bar]]** 
+**2. [[Bubbles|070_015_Bubbules]]**                          
+
+![Bubbles](http://fvancop.github.io/ChartNew.js/Canvas/050_Bubbles.png)
+
+**3. [[Bar|070_020_Bar]]** 
 
 ![Bar](http://fvancop.github.io/ChartNew.js/Canvas/050_Bar.png)
 
-**3. StackedBar**                      
+**4. StackedBar**                      
 
 ![StackedBar](http://fvancop.github.io/ChartNew.js/Canvas/050_Stackedbar.png)
 
-**4. HorizontalBar**
+**5. HorizontalBar**
 
 ![HorizontalBar](http://fvancop.github.io/ChartNew.js/Canvas/050_Horizontalbar.png)
 
-**5. HorizontalStackedBar**              
+**6. HorizontalStackedBar**              
 
 ![HorizontalStackedBarBar](http://fvancop.github.io/ChartNew.js/Canvas/050_Horizontalstackedbar.png)
 
-**6. [[Pie|070_030_Pie]]** 
+**7. [[Pie|070_030_Pie]]** 
 
 ![Pie](http://fvancop.github.io/ChartNew.js/Canvas/050_Pie.png)
 
-**7. Doughnut**                      
+**8. Doughnut**                      
 
 ![Doughnut](http://fvancop.github.io/ChartNew.js/Canvas/050_Doughnut.png)
 
-**8. [[Radar|070_040_Radar]]** 
+**9. [[Radar|070_040_Radar]]** 
 
 ![Radar](http://fvancop.github.io/ChartNew.js/Canvas/050_Radar.png)
 
-**9. PolarArea**
+**10. PolarArea**
 
 ![PolarArea](http://fvancop.github.io/ChartNew.js/Canvas/050_Polararea.png)
 
