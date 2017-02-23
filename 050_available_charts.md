@@ -8,7 +8,7 @@ In current version, 10 chart types are available&nbsp;:
 
 ![Line](http://fvancop.github.io/ChartNew.js/Canvas/050_Line.png)
 
-**2. [[Bubbles|070_015_Bubbules]]**                          
+**2. [[Bubbles|070_015_Bubbles]]**                          
 
 ![Bubbles](http://fvancop.github.io/ChartNew.js/Canvas/050_Bubbles.png)
 
