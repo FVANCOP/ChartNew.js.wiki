@@ -30,6 +30,12 @@ For the explanations of the  “In Graph (Chart) Data” options, we will procee
     * [inGraphDataRotate](#ingraphdatarotate)
     * [inGraphDataAlign](#ingraphdataalign)
     * [inGraphDataVAlign](#ingraphdatavalign)
+* [In Graph (Chart) Data position for “Bubbles” charts](#in-graph-data-position-for-bubbles-graph)
+    * [inGraphDataPaddingX](#ingraphdatapaddingx)
+    * [inGraphDataPaddingY](#ingraphdatapaddingy)
+    * [inGraphDataRotate](#ingraphdatarotate)
+    * [inGraphDataAlign](#ingraphdataalign)
+    * [inGraphDataVAlign](#ingraphdatavalign)
 * [In Graph (Chart) Data position for “Bar”/”HorizontalBar”/”StackedBar”/”HorizontalStackedBar” chart](#in-graph-data-position-for-barhorizontalbarstackedbarhorizontalstackedbar-graph)
     * [inGraphDataXPosition](#ingraphdataxposition)
     * [inGraphDataYPosition](#ingraphdatayposition)
@@ -242,14 +248,8 @@ __Description__ : with options inGraphDataPaddingX and inGraphDataPaddingY, you 
 ## In Graph (Chart) Data position for “Bubbles” chart
 
 
-![Line_2](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Line_2.png)
- 
-
 Associated to each bubble, “in graph (chart) data” will be displayed. 
 First of all, through the options inGraphDataPaddingX and inGraphDataPaddingY, you specify a location in reference to the center of the bubble. This location will be called the “In Graph (Chart) Position”. This position is a pixel on your canvas.
- 
-
-![Line_3](http://fvancop.github.io/ChartNew.js/Canvas/100_080_Line_3.png)
 
 
 ### inGraphDataPaddingX
