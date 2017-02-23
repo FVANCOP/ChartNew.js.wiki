@@ -130,7 +130,7 @@ See Samples/animation_pie.html, Samples/animation_doughnut.html and Samples/anim
 
 __Description__ : By default, all datasets (see your data) are displayed simultaniously during the animation. if you prefer to see the datasets one by one, set option animationByDataset to true.
 
-**Chart types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+**Chart types** : Line, Bubbles, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
 **Values** : true or false
 
@@ -194,7 +194,7 @@ __Description__ : in ChartNew.js, the way that the animation is managed is relat
 
 __Description__ : By default, in the animation, all data of a dataset (see your data) are displayed simultaniously during the animation. if you prefer that the data are displayed one by one (from the Left to the Right), set option animationLeftToRight to true.
 
-**Chart types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+**Chart types** : Line, Bubbles, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
 **Values** : true or false
 
@@ -258,7 +258,7 @@ __Description__ : By default, all data are animated - If want that the animation
 
 __Description__ : By default, all datasets are animated - If want that the animation starts at the 'x' dataset (and that the 'x-1' first datasets are not animated), set animationStartWithDataset value to 'x' .
 
-**Chart types** : Line, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+**Chart types** : Line, Bubbles, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
 **Values** : a positive integer.
 
