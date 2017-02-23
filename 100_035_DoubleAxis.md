@@ -85,7 +85,7 @@ Options associated to the second axis :
 
 __Description__ : the second axis Axis is computed on basis of the data associated to the second axis. If you don't have data associated to the second axis, the second axis will be identical to the first axis even if scaleOverride2 option is set to true. If you want to force the second axis to be displayed according the "override" options, you have to set option forceSecondScale to true.
 
-**Chart types** : line, bar, stackedBar, horizontalBar, horizontalStackedBar
+**Chart types** : line, Bubbles, bar, stackedBar, horizontalBar, horizontalStackedBar
 
 **Values** : true or false
 
