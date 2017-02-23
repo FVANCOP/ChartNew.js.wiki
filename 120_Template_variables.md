@@ -247,6 +247,10 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;radiusOffset : idem ext_radius
 * &nbsp;&nbsp;&nbsp;&nbsp;calculated_offset: distance between the point and the center
 * &nbsp;&nbsp;&nbsp;&nbsp;offsetX, offsetY : offset from the center to the point 
+
+##### variables for Bubbles chart only
+
+* &nbsp;&nbsp;&nbsp;&nbsp;vbubble : bubble value
 	
 
 ### Bar/StackedBar/HorizontalBar/HorizontalStackeBar
