@@ -43,7 +43,7 @@ __Description__ : When set to true, it highLight a piece of chart according a mo
 
 __Description__ : By default, only the hovered piece of chart is highLighted; If you set option highLightFullLine to true, all data associated with the hovered piece of chart are highLighted; If you set option highLightFullLine to 'group', all the 'group' data is highLighted.
 
-**Chart types** : Line, Radar, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
+**Chart types** : Line, Bubbles, Radar, Bar, StackedBar, HorizontalBar, HorizontalStackedBar
 
 **Values** : true, false or 'group'
 
