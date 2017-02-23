@@ -3,7 +3,7 @@
 
 # Bubbles
 
-![Bubbles](http://fvancop.github.io/ChartNew.js/Canvas/070_010_Bubbles.png)
+![Bubbles](http://fvancop.github.io/ChartNew.js/Canvas/070_015_Bubbles.png)
 
     var data = {
     labels : ["January","February","March","April","May","June","July"],
