@@ -12,27 +12,27 @@
             pointColor : "rgba(25,220,220,0.4)",
             pointStrokeColor : "#fff",
             data : [65,59,90,81,56,55,40],
-            bubble_data : [13,22,54,37,18,41,53],
+            pointDotRadius : [13,22,54,37,18,41,53],
             title : "Year 2014"
         },
         {
             pointColor : "rgba(220,220,25,0.4)",
             pointStrokeColor : "#fff",
             data : [28,48,40,19,96,27,100],
-            bubble_data : [32,27,51,33,17,31,43],
+            pointDotRadius : [32,27,51,33,17,31,43],
             title : "Year 2013"
         }
     ]
     }
 
-The data structure for the Bubble chart is very similar to the structure of the Line Chart. In fact, Bubble chart is just a variant of the Line Chart. For Bubble charts, you have to specify the ´bubble_data´ variable which characterise the radius of the bubble. 
+The data structure for the Bubble chart is very similar to the structure of the Line Chart. In fact, Bubble chart is just a variant of the Line Chart. For Bubble charts, you have to specify the ´pointDotRadius´ variable which characterise the radius of the bubble. 
 
 ## How is computed the radius of a point ?
 
 The radius is computed according 4 values : 
 
-1. The bubble_data value associated to the point;
-2. A maximum value (by default, the maximum of all bubble_data values - see option bubbleMaxVal)
+1. The pointDotRadius value associated to the point;
+2. A maximum value (by default, the maximum of all pointDotRadius values - see option bubbleMaxVal)
 3. A minimum value (by default, 0 - see option bubbleMinVal)
 4. A proportion value (by default 0.2 - see option bubbleMaxRadius)
 
@@ -61,7 +61,7 @@ In Bubbles chart, you can also draw lines.
             pointColor : "rgba(25,220,220,0.4)",
             pointStrokeColor : "#fff",
             data : [65,59,90,81,56,55,40],
-            bubble_data : [13,22,54,37,18,41,53],
+            pointDotRadius : 5,
             type: "Line",
             title : "Year 2014"
         },
@@ -69,7 +69,7 @@ In Bubbles chart, you can also draw lines.
             pointColor : "rgba(220,220,25,0.4)",
             pointStrokeColor : "#fff",
             data : [28,48,40,19,96,27,100],
-            bubble_data : [32,27,51,33,17,31,43],
+            pointDotRadius : [32,27,51,33,17,31,43],
             title : "Year 2013"
         }
     ]
