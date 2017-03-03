@@ -226,6 +226,8 @@ Associated to Sleeping for year 2013, the "in data (chart) data" displays follow
 
 ##### variables for Line chart only
 
+* &nbsp;&nbsp;&nbsp;&nbsp;graphMin : bottom value of Y axis 
+* &nbsp;&nbsp;&nbsp;&nbsp;graphMax : top value of Y axis 
 * &nbsp;&nbsp;&nbsp;&nbsp;xAxisPosY : position of the zero value on Y axis 
 * &nbsp;&nbsp;&nbsp;&nbsp;yAxisPosX : position of the left axis
 * &nbsp;&nbsp;&nbsp;&nbsp;yAxisPos : position of the bottom axis
@@ -333,6 +335,8 @@ Associated toFebruary for year 2013, the "in graph (chart) data" displays follow
 * &nbsp;&nbsp;&nbsp;&nbsp;yPosTop : idem v10 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;i: idem v11 but not formatted
 * &nbsp;&nbsp;&nbsp;&nbsp;j: idem v12 but not formatted
+* &nbsp;&nbsp;&nbsp;&nbsp;graphMin : bottom value of Y axis 
+* &nbsp;&nbsp;&nbsp;&nbsp;graphMax : top value of Y axis 
 * &nbsp;&nbsp;&nbsp;&nbsp;grandtotal : sum of all the data
 * &nbsp;&nbsp;&nbsp;&nbsp;minvalue : minimum on axis
 * &nbsp;&nbsp;&nbsp;&nbsp;lmaxvalue : max value on line
