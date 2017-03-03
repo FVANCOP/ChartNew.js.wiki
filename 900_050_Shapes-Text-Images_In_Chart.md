@@ -356,4 +356,16 @@ See following samples : <BR>
 * Samples\shapesInChart_for_LineChart.html 
 * Samples\shapesInChart_for_PolarAreaChart.html 
 
+## evaluated values
+
+In some cases, you want to associate to a parameter a value that is computed during the display of the chart. This can be done... 
+
+If, for a parameter, you associates a string starting with "%eval(", you can associate an evaluated value to a parameter. The evaluation of the value will be performed at the time the parameter is used.
+
+For instance, you want to associate the middle value of the y axis to y1. The minimum value is stored in statData[0][0].minGraph and the maximum in statData[0][0].maxGraph.
+If you set y1="%eval((statData[0][0].graphMin+statData[0][0].graphMax)/2)", y1 will be associated to the middle value of the y axis.
+
+ 
+
+
 [[Previous Chapter|170_Math_functions]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|900_040_drillDown.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|900_051_highLight_with_shapesInChart.js]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|900_050_Shapes/Text/Images_In_Chart]]<BR>
