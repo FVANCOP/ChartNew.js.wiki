@@ -73,7 +73,7 @@ Example  :
 
 
 
-* Associate the function "drawShapes" to at least one of the following options : initFunction, beforeDrawFunction, endDrawScaleFunction and/or endDrawDataFunction. See [[Other options|100_900_other_options]]
+* Associate the function "drawShapes" to at least one of the following options : initFunction, beforeLabelsFunction, afterLabelsFunction, beforeDrawFunction, endDrawScaleFunction and/or endDrawDataFunction. See [[Other options|100_900_other_options]]
 
 
 
@@ -97,9 +97,9 @@ Several variables can be specified for each element of shapesInChart; The variab
 ### Set of variables 1 : when should the shape be drawn ?
 
 #### when<BR>
-Allowed Value : "initFunction", "enddatafunction", "endscalefunction" or "always"<BR>
+Allowed Value : "initFunction", "beforeLabelsFunction", "afterLabelsFunction", "enddatafunction", "endscalefunction" or "always"<BR>
 Default Value :  "always"<BR>
-__Description__ : "when" is initialized with value "initFunction", this shape will be drawn only during the call of the initFunction; If "when" is initialized with value "enddatafunction", this shape will be drawn only during the call of the endDrawDataFunction; if "when" is initialized with value "endscalefunction", the shape will be drawn only during the call of the endDrawScaleFunction; if "when" is initialized with value "always", the shape will always be drawn regardless of the calling function.  
+__Description__ : "when" is initialized with value "initFunction", this shape will be drawn only during the call of the initFunction; If "when" is initialized with value "beforeLabelsFunction", this shape will be drawn only during the call of the beforeLabelsFunction; If "when" is initialized with value "afterLabelsFunction", this shape will be drawn only during the call of the afterLabelsFunction; If "When" is initialized with value "enddatafunction", this shape will be drawn only during the call of the endDrawDataFunction; if "when" is initialized with value "endscalefunction", the shape will be drawn only during the call of the endDrawScaleFunction; if "when" is initialized with value "always", the shape will always be drawn regardless of the calling function.  
 
 
 #### iter<BR> 
