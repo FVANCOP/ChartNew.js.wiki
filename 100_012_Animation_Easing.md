@@ -9,6 +9,10 @@ By default, the size of the chart, is the size defined in the canvas description
 REMARK : this option is not working when multiple charts are draw in a single canvas.
 
 ## Contents
+
+* [some explanations on animation](#some explanations on animation)
+* [some explanations on Easing Functions](#some explanations on easing functions)
+
 * [animationYAxis](#animationyaxis)
 * [animationRadius](#animationradius)
 * [animationRotate](#animationrotate)
@@ -16,6 +20,11 @@ REMARK : this option is not working when multiple charts are draw in a single ca
 * [animationYAxisEasing](#animationyaxiseasing)
 * [animationRadiusEasing](#animationradiuseasing)
 * [animationRotateEasing](#animationrotateeasing)
+
+## Some explanations on animation
+
+## Some explanations on easing functions
+
 
 ## animationYAxis
 
