@@ -2,11 +2,7 @@
 
 # Animation Easing
 
-UNDER CONSTRUCTION !!!!
-
-By default, the size of the chart, is the size defined in the canvas description (Width and Height values); When the "responsive" option is activated, the size of the chart is automatically adapted to fit the width of the window (or the width of the DIV in which it is included).  
-
-REMARK : this option is not working when multiple charts are draw in a single canvas.
+This chapter provides some explanations on how animation works and on how to produce special animations.
 
 ## Contents
 
@@ -14,6 +10,7 @@ REMARK : this option is not working when multiple charts are draw in a single ca
 * [some explanations on Easing Functions](#some_explanations_on_easing_functions)
 * [Animation_combination](#animation_combination)
 * [Animation_on_specific_data](#animation_on_specific_data)
+
 
 * [animationYAxis](#animationyaxis)
 * [animationRadius](#animationradius)
