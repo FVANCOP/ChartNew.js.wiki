@@ -10,8 +10,7 @@ This chapter provides some explanations on how animation works and on how to pro
 * [some explanations on Easing Functions](#some_explanations_on_easing_functions)
 * [Animation_combination](#animation_combination)
 * [Animation_on_specific_data](#animation_on_specific_data)
-
-
+<BR><BR>
 * [animationYAxis](#animationyaxis)
 * [animationRadius](#animationradius)
 * [animationRotate](#animationrotate)
