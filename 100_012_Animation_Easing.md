@@ -10,8 +10,8 @@ REMARK : this option is not working when multiple charts are draw in a single ca
 
 ## Contents
 
-* [some explanations on animation](#some explanations on animation)
-* [some explanations on Easing Functions](#some explanations on easing functions)
+* [some explanations on animation](#some_explanations_on_animation)
+* [some explanations on Easing Functions](#some_explanations_on_easing_functions)
 
 * [animationYAxis](#animationyaxis)
 * [animationRadius](#animationradius)
