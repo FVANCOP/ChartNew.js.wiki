@@ -21,9 +21,9 @@ REMARK : this option is not working when multiple charts are draw in a single ca
 * [animationRadiusEasing](#animationradiuseasing)
 * [animationRotateEasing](#animationrotateeasing)
 
-## Some explanations on animation
+## Some_explanations_on_animation
 
-## Some explanations on easing functions
+## Some_explanations_on_easing_functions
 
 
 ## animationYAxis
