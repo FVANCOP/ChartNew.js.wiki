@@ -9,17 +9,15 @@ By default, the size of the chart, is the size defined in the canvas description
 REMARK : this option is not working when multiple charts are draw in a single canvas.
 
 ## Contents
-* [responsive](#responsive)
-* [responsiveWindowInitialWidth](#responsivewindowinitialwidth)
-* [responsiveMaxHeight](#responsivemaxheight)
-* [responsiveMaxWidth](#responsivemaxwidth)
-* [responsiveMinHeight](#responsiveminheight)
-* [responsiveMinWidth](#responsiveminwidth)
-* [responsiveScaleContent](#responsivescalecontent)
-* [maintainAspectRatio](#maintainaspectratio)
-* [forceAspectRatio](#forcedaspectratio)
+* [animationYAxis](#animationyaxis)
+* [animationRadius](#animationradius)
+* [animationRotate](#animationrotate)
+* [animationEasing](#animationeasing)
+* [animationYAxisEasing](#animationyaxiseasing)
+* [animationRadiusEasing](#animationradiuseasing)
+* [animationRotateEasing](#animationrotateeasing)
 
-## responsive
+## animationYAxis
 
 __Description__ : make a chart responsive (<=> size is adapted automatically to the width of the window (or to the width of the DIV in which it is included)).
 
@@ -34,7 +32,7 @@ __Description__ : make a chart responsive (<=> size is adapted automatically to 
 **See also** : 
 
 
-## responsiveWindowInitialWidth
+## animationRadius
 
 __Description__ : when a chart is responsive and when responsiveScaleContent option is set to true, by default, the width of the canvas as defined in your program will be considered as the normal scale. 
 For instance, you define a canvas with a width of 1200 pixels in your program and a font size of 12 for the title. If your browser window has a width of 1200 pixels, the title will be drawn with a font size of 12. If your browser window has a width of 600 pixel, the title will be drawn with a font size of 6.
@@ -51,7 +49,7 @@ If you prefer that the font size defined for the title (12 in previous sample) i
 **See also** : responsiveScaleContent
 
 
-## responsiveMaxHeight
+## animationRotate
 
 __Description__ : when a chart is responsive, you can limit the maximum height of the chart with option responsiveMaxHeight.
 
@@ -66,7 +64,7 @@ __Description__ : when a chart is responsive, you can limit the maximum height o
 **See also** : 
 
 
-## responsiveMaxWidth
+## animationEasing
 
 __Description__ : when a chart is responsive, you can limit the maximum width of the chart with option responsiveMaxWidth.
 
