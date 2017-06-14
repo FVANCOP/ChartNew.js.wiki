@@ -47,7 +47,7 @@ Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeI
 Easing functions bring a nice effect to the charts, but ... you can do more with ChartNew.js
 
 If you want to have a blinking effect at the end of the animation (charts completely disappears and reappears several times), you would have to write your own easing function. <BR>
-Another request could be that the chart is completely displayed at the beginning and slowly disappears (<=> reverse animation).
+Another request could be that the chart is completely displayed at the beginning and slowly disappears (\<=\> reverse animation).
 
 Perhaps it is not difficult for you to write an new easing function to produce such effects, but it is not necessary with ChartNew.js. ChartNew.js provides a solution for such requests.
 
@@ -176,7 +176,7 @@ __Description__ : The table with the easing functions associated to the animatio
 
 **Values** : a table with easing functions.
 
-**Default value** : [<easingFunction option>]
+**Default value** : [\<easingFunction option\>]
 
 **Sample** : animationYAxisEasing : ["easeOutQuad","linear"]
 
