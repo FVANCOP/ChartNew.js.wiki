@@ -13,7 +13,6 @@ The chart can be displayed through an animation : the chart appears evolutively 
 * [animationByData](#animationbydata)
 * [animationByDataset](#animationbydataset)
 * [animationCount](#animationcount)
-* [animationEasing](#animationeasing)
 * [animationForceSetTimeOut](#animationforcesettimeout)
 * [animationLeftToRight](#animationlefttoright)
 * [animationPauseTime](#animationpausetime)
@@ -154,25 +153,6 @@ __Description__ : by default, the animation runs one time; If you want to run th
 
 **See also** : [onAnimationComplete](#onanimationcomplete)
 
-
-## animationEasing
-
-
-__Description__ : several animations are proposed by the application; select the animation that you want for your canvas.
-You can write your own animation; Look at the code for more details. 
-
-**Chart types** : All
-
-**Values** : one of the following values 
-Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeInOutCubic, easeInQuart, easeOutQuart, easeInOutQuart, easeInQuint, easeOutQuint, easeInOutQuint, easeInSine, easeOutSine, easeInOutSine, easeInExpo, easeOutExpo, easeInOutExpo, easeInCirc, easeOutCirc, easeInOutCirc, easeInElastic, easeOutElastic, easeInOutElastic, easeInBack, easeOutBack, easeInOutBack, easeInBounce, easeOutBounce, easeInOutBounce
-
-**Default value** : <BR>
-&nbsp;&nbsp;&nbsp;&nbsp;For Pie/Doughnut/polarArea : "easeOutBounce"<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;For the other charts : "easeOutQuart"
-
-**Sample** : `animationEasing : "easeOutQuart"`
-
-**See also** : 
 
 ## animationForceSetTimeOut
 
