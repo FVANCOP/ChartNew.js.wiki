@@ -191,7 +191,7 @@ __Description__ : The table with the easing functions associated to the animatio
 
 **Values** : a table with easing functions.
 
-**Default value** : [<easingFunction option>]
+**Default value** : [\<easingFunction option\>]
 
 **Sample** : animationYAxisEasing : ["easeOutQuad","linear"]
 
@@ -206,7 +206,7 @@ __Description__ : The table with the easing functions associated to the animatio
 
 **Values** : a table with easing functions.
 
-**Default value** : [<easingFunction option>]
+**Default value** : [\<easingFunction option\>]
 
 **Sample** : animationRotateEasing : ["easeOutQuad","linear"]
 
