@@ -46,19 +46,19 @@ Linear, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeI
 
 Easing functions bring a nice effect to the charts, but ... you can do more with ChartNew.js
 
-If you want to have a blinking effect at the end of the animation (charts completely disappears and reappears several times), you would have to write your own easing function. 
+If you want to have a blinking effect at the end of the animation (charts completely disappears and reappears several times), you would have to write your own easing function. <BR>
 Another request could be that the chart is completely displayed at the beginning and slowly disappears (<=> reverse animation).
 
 Perhaps it is not difficult for you to write an new easing function to produce such effects, but it is not necessary with ChartNew.js. ChartNew.js provides a solution for such requests.
 
-In chartNew.js, you can give a table of values through an option. This table will be interpreted as explained here.
+In chartNew.js, you can give a table of values through an option. We will call such a table the "Animation Triplet". The "Animation Triplet" will be interpreted as explained here.
 
 
-[a1,a2,a3,b1,b2,b3,c1,c2,c3, .... , n1, n2, n3]
+[a1,a2,a3,b1,b2,b3,c1,c2,c3, .... ,m1, m2, m3, n1, n2, n3]
 
 Restrictions : 
 - each value in the table must be a value between 0 and 1.
-- a1+b1+c1+...+n1 must be equal to 1;
+- a1+b1+c1+...+m1+n1 must be equal to 1;
 
 Example 1 : 
 [0.799,0,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.001,1,1]
@@ -71,14 +71,14 @@ When the animation value is between 0 and a1, the real animation value will evol
 When the animation value is between a1 and a1+b1, the real animation value will evoluate between b2 and b3. 
 When the animation value is between a1+b1 and a1+b1+c1, the real animation value will evoluate between c2 and c3. 
 ...
-When the animation value is between a1+b1+c1+.... and a1+b1+c1+...+n1, the real animation value will evoluate between n2 and n3. 
+When the animation value is between a1+b1+c1+...+m1 and a1+b1+c1+...+m1+n1, the real animation value will evoluate between n2 and n3. 
 
 In our sample, nothing is displayed when the animation value is 0 (a2=0) and the chart is fully displayed (a3=1) when the animation value is 0.799 (a1=0.799)
 When the animation value is between 0.799 (=a1) and 0.839 (=a1+b1), nothing is displayed (b2=b3=0);
 When the animation value is between 0.839 (=a1+b1) and 0.879 (=a1+b1+c1), the chart is fully displayed (c2=c3=1).
-Then again, the nothing is displayed when the animation value is between 0.879 and 0.919.
+Then again, nothing is displayed when the animation value is between 0.879 and 0.919.
 Then again, the chart is fully displayed when the animation value is between 0.919 and 0.959.
-Then again, the nothing is displayed when the animation value is between 0.959 and 0.999.
+Then again, nothing is displayed when the animation value is between 0.959 and 0.999.
 At last, the chart is fully displayed when the animation value is between 0.999 and 1.
 
 
@@ -90,75 +90,125 @@ This will produce a reverse animation : When the animation value is 0, the chart
 Example 3 : 
 [0.33,0,1,0.33,1,0,0.34,0,1]
 
-This will produce an animation where the chart evoluates from nothing to a full display, then a reverse animation and again a full animation.
+This will produce an animation where the chart evoluates from nothing to a full display, then a reverse animation is played and again a full animation.
 
-For each triplet, you can associate a specific easing function. In our last sample, you could specify that the first part of the animation is displayed according the "easeOutQuart" function; the reverse animation is "linear", and the last animation uses the "easeOutBounce" easing function.
+Once again, each of the range of animation (each triplet) can be associated to an easing function. 
+In our last sample, you could specify that the first part of the animation is displayed according the "easeOutQuart" function; the reverse animation is "linear", and the last animation uses the "easeOutBounce" easing function.
 
-How to specify ? Simply associates ["easeOutQuart","linear","easeOutBounce"] to the ad-hoc option.
+How to specify ? Simply associates ["easeOutQuad","linear","easeOutBounce"] to the ad-hoc option.
 
 
 ## Animation_on_specific_data
 
+The animation definitions applies to all part of the chart. But you could specify a specific definition for one or more piece of the chart. To do so, creates a 
 
+
+Here after, we list the options that can be defined for the animation.
+ 
 
 ## animationYAxis
 
-__Description__ : make a chart responsive (<=> size is adapted automatically to the width of the window (or to the width of the DIV in which it is included)).
+__Description__ : Specify the Animation Triplet for the animation of the chart.
 
-**Chart types** : All
+**Chart types** : Line, Bubble, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
 
-**Values** : true or false
+**Values** : An Animation triplet as defined at the beginning of this documentation.
 
-**Default value** : 'false'
+**Default value** : [1,0,1]
 
-**Sample** : responsive : true
+**Sample** : [0.799,0,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.001,1,1]
 
 **See also** : 
 
 
 ## animationRadius
 
-__Description__ : when a chart is responsive and when responsiveScaleContent option is set to true, by default, the width of the canvas as defined in your program will be considered as the normal scale. 
-For instance, you define a canvas with a width of 1200 pixels in your program and a font size of 12 for the title. If your browser window has a width of 1200 pixels, the title will be drawn with a font size of 12. If your browser window has a width of 600 pixel, the title will be drawn with a font size of 6.
-If you prefer that the font size defined for the title (12 in previous sample) is 12 if your browser has a width of 600 when the chart is first displayed, set option responsiveWindowInitialWidth to true.
+__Description__ : Specify the Animation Triplet for the radius animation of the chart.
 
-**Chart types** : All
+**Chart types** : PolarArea, Pie, Doughnut
 
-**Values** : true or false
+**Values** : An Animation triplet as defined at the beginning of this documentation.
 
-**Default value** : false
+**Default value** : [1,1,1]
 
-**Sample** : responsiveWindowInitialWidth : true
+**Sample** : [1,0,1]
 
 **See also** : responsiveScaleContent
 
 
 ## animationRotate
 
-__Description__ : when a chart is responsive, you can limit the maximum height of the chart with option responsiveMaxHeight.
+__Description__ : Specify the Animation Triplet for the rotation animation of the chart.
 
-**Chart types** : All
+**Chart types** : PolarArea, Pie, Doughnut
 
-**Values** : positive integer value
+**Values** : An Animation triplet as defined at the beginning of this documentation.
 
-**Default value** : 9999999 (<=> no maximum)
+**Default value** : [1,0,1]
 
-**Sample** : responsiveMaxHeight : 500
+**Sample** : [1,0,1]
 
 **See also** : 
 
 
 ## animationEasing
 
-__Description__ : when a chart is responsive, you can limit the maximum width of the chart with option responsiveMaxWidth.
+__Description__ : The animationEasing is the default animation value for the options animationYAxisEasing, animationRadiusEasing and animationRotateEasing.
 
 **Chart types** : All
 
-**Values** : positive integer value
+**Values** : any easing function.
 
-**Default value** : 9999999 (<=> no maximum)
+**Default value** : <BR>
+&nbsp;&nbsp;&nbsp;&nbsp;For Pie/Doughnut/polarArea : "easeOutBounce"<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;For the other charts : "easeOutQuart"
 
-**Sample** : responsiveMaxWidth : 500
+**Sample** : animationEasing : "linear"
+
+**See also** : 
+
+
+## animationYAxisEasing
+
+__Description__ : The table with the easing functions associated to the animationYAxis Animation Triplet.
+
+**Chart types** : Line, Bubble, Bar, StackedBar, HorizontalBar, HorizontalStackedBar, Radar
+
+**Values** : a table with easing functions.
+
+**Default value** : [<easingFunction option>]
+
+**Sample** : animationYAxisEasing : ["easeOutQuad","linear"]
+
+**See also** : 
+
+
+## animationRadiusEasing
+
+__Description__ : The table with the easing functions associated to the animationRadius Animation Triplet.
+
+**Chart types** : Pie, Doughnut, PolarArea
+
+**Values** : a table with easing functions.
+
+**Default value** : [<easingFunction option>]
+
+**Sample** : animationYAxisEasing : ["easeOutQuad","linear"]
+
+**See also** : 
+
+
+## animationRotateEasing
+
+__Description__ : The table with the easing functions associated to the animationRotate Animation Triplet.
+
+**Chart types** : Pie, Doughnut, PolarArea
+
+**Values** : a table with easing functions.
+
+**Default value** : [<easingFunction option>]
+
+**Sample** : animationRotateEasing : ["easeOutQuad","linear"]
 
 **See also** : 
 
