@@ -96,6 +96,8 @@ In our last sample, you could specify that the first part of the animation is di
 
 How to specify ? Simply associates ["easeOutQuad","linear","easeOutBounce"] to the ad-hoc option.
 
+Example : http://fvancop.github.io/ChartNew.js/Samples/animationEasing.html
+
 
 Here after, we list the options that can be defined for the animation.
  
@@ -240,6 +242,8 @@ How to specify the values of a piece of chart ? Specify the options for the piec
      }
      ]
      }       
+
+Example : http://fvancop.github.io/ChartNew.js/Samples/animationEasingStarEffect.html
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_010_Animation]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_015_ResponsiveChart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_012_Animation_Easing]]<BR>
