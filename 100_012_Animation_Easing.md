@@ -217,33 +217,29 @@ How to specify the values of a piece of chart ? Specify the options for the piec
 
 <u>Example where the last piece of chart will appear with a binking effect at the end :</u> 
 
-var mydata2 = {
-	labels : ["January","February","March","April","May","June","July"],
-	datasets : [
-		{
-			fillColor : "rgba(220,220,220,0.5)",
-			strokeColor : "rgba(220,220,220,1)",
-			pointColor : "rgba(220,220,220,1)",
-			pointstrokeColor : "yellow",
-			data : [95,53,99,,73,27,82],
-      animationYAxis : [,,,,,,[0.4,0,0,0.35,0,1,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.01,1,1]],
-      title : "2014"
-		},
-		{
-			fillColor : "rgba(151,187,205,0.5)",
-			strokeColor : "rgba(151,187,205,1)",
-			pointColor : "green",
-			pointstrokeColor : "yellow",
-			data : [35,43,59,,31,50,66],
-      animationYAxis : [,,,,,,[0.4,0,0,0.35,0,1,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.01,1,1]],
-      title : "2013"
-		}
-	]
-}       
-
-
-
-
+     var mydata2 = {
+     labels : ["January","February","March","April","May","June","July"],
+     datasets : [
+     {
+          fillColor : "rgba(220,220,220,0.5)",
+          strokeColor : "rgba(220,220,220,1)",
+          pointColor : "rgba(220,220,220,1)",
+          pointstrokeColor : "yellow",
+          data : [95,53,99,,73,27,82],
+          animationYAxis : [,,,,,,[0.4,0,0,0.35,0,1,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.01,1,1]],
+          title : "2014"
+     },
+     {
+          fillColor : "rgba(151,187,205,0.5)",
+          strokeColor : "rgba(151,187,205,1)",
+          pointColor : "green",
+          pointstrokeColor : "yellow",
+          data : [35,43,59,,31,50,66],
+          animationYAxis : [,,,,,,[0.4,0,0,0.35,0,1,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.01,1,1]],
+          title : "2013"
+     }
+     ]
+     }       
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_010_Animation]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_015_ResponsiveChart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_012_Animation_Easing]]<BR>
