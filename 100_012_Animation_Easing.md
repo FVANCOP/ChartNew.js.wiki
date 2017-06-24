@@ -9,7 +9,6 @@ This chapter provides some explanations on how animation works and on how to pro
 * [some explanations on animation](#some_explanations_on_animation)
 * [some explanations on Easing Functions](#some_explanations_on_easing_functions)
 * [Animation_combination](#animation_combination)
-* [Animation_on_specific_data](#animation_on_specific_data)
 <BR><BR>
 * [animationYAxis](#animationyaxis)
 * [animationRadius](#animationradius)
@@ -18,6 +17,8 @@ This chapter provides some explanations on how animation works and on how to pro
 * [animationYAxisEasing](#animationyaxiseasing)
 * [animationRadiusEasing](#animationradiuseasing)
 * [animationRotateEasing](#animationrotateeasing)
+<BR><BR>
+* [Animation_on_specific_data](#animation_on_specific_data)
 
 ## Some_explanations_on_animation
 
@@ -94,11 +95,6 @@ Once again, each of the range of animation (each triplet) can be associated to a
 In our last sample, you could specify that the first part of the animation is displayed according the "easeOutQuart" function; the reverse animation is "linear", and the last animation uses the "easeOutBounce" easing function.
 
 How to specify ? Simply associates ["easeOutQuad","linear","easeOutBounce"] to the ad-hoc option.
-
-
-## Animation_on_specific_data
-
-The animation definitions applies to all part of the chart. But you could specify a specific definition for one or more piece of the chart. To do so, creates a 
 
 
 Here after, we list the options that can be defined for the animation.
@@ -209,6 +205,45 @@ __Description__ : The table with the easing functions associated to the animatio
 **Sample** : animationRotateEasing : ["easeOutQuad","linear"]
 
 **See also** : 
+
+
+# Animation_on_specific_data
+
+What you specify for the full chart, you can specify for each single piece of the chart. You could for instance specify another easing function for the last bar of the chart, define a blinking effect for the last bar of the chart, display each part of the chart randomly, etc...
+
+The 6 options that can be defined globally for the chart, can be defined for each piece of chart and for each piece you can specify other values.
+
+How to specify the values of a piece of chart ? Specify the options for the piece of chart in the data section.
+
+<u>Example where the last piece of chart will appear with a binking effect at the end :</u> 
+
+var mydata2 = {
+	labels : ["January","February","March","April","May","June","July"],
+	datasets : [
+		{
+			fillColor : "rgba(220,220,220,0.5)",
+			strokeColor : "rgba(220,220,220,1)",
+			pointColor : "rgba(220,220,220,1)",
+			pointstrokeColor : "yellow",
+			data : [95,53,99,,73,27,82],
+      animationYAxis : [,,,,,,[0.4,0,0,0.35,0,1,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.01,1,1]],
+      title : "2014"
+		},
+		{
+			fillColor : "rgba(151,187,205,0.5)",
+			strokeColor : "rgba(151,187,205,1)",
+			pointColor : "green",
+			pointstrokeColor : "yellow",
+			data : [35,43,59,,31,50,66],
+      animationYAxis : [,,,,,,[0.4,0,0,0.35,0,1,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.04,1,1,0.04,0,0,0.01,1,1]],
+      title : "2013"
+		}
+	]
+}       
+
+
+
+
 
 
 [[Previous Chapter|090_change_options]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Previous Page|100_010_Animation]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Page|100_015_ResponsiveChart]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Next Chapter|110_Templates]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Top of Page|100_012_Animation_Easing]]<BR>
