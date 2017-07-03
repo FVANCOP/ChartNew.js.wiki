@@ -23,6 +23,7 @@
 [[9. Changing the default value of an option|090_change_options]]<BR>
 [[10. Available options|100.Available_options]]	
 * [[Animation|100_010_Animation]]
+* [[Animation Easing|100_012_Animation_Easing]]
 * [[Responsive Chart|100_015_ResponsiveChart]]
 * [[Annotations|100_020_Annotations]]
 * [[highLight|100_025_highLight]]
